@@ -19,11 +19,11 @@
     },
     {
       "tipo": "texto",
-      "foto": "fotos/foto01.jpeg",
+      "foto": "fotos/foto03.jpg",
       "encuadre": "45% center",
       "etiqueta": "Dato curioso",
       "texto": "Durante mucho tiempo se creyó que solo vivía en República Dominicana, hasta que se encontró una población en Haití.",
-      "credito": "Foto: iNaturalist (CC0)"
+      "credito": "Foto: sirhikesalot / iNaturalist (CC BY-NC)"
     },
     {
       "tipo": "mapa",
@@ -35,20 +35,20 @@
     },
     {
       "tipo": "texto",
-      "foto": "fotos/foto08.jpg",
-      "encuadre": "center 60%",
+      "foto": "fotos/foto12.jpeg",
+      "encuadre": "center 70%",
       "etiqueta": "Su hogar",
       "texto": "Bosques secos con cactus y suelos de roca caliza. Las hembras ponen sus huevos en zonas arenosas llamadas «fondos».",
-      "credito": "Foto: Alfred Delmonte / iNaturalist (CC BY-NC)"
+      "credito": "Foto: Cathy Pasterczyk / iNaturalist (CC BY-NC)"
     },
     {
       "tipo": "conservacion",
-      "foto": "fotos/foto03.jpg",
-      "encuadre": "45% center",
+      "foto": "fotos/foto08.jpg",
+      "encuadre": "center 60%",
       "estado": "EN",
       "etiqueta": "Estado de conservación",
       "texto": "La agricultura, el ganado, el carbón vegetal, la caza y el robo de huevos la han dejado con muy pocas poblaciones.",
-      "credito": "Foto: sirhikesalot / iNaturalist (CC BY-NC)"
+      "credito": "Foto: Alfred Delmonte / iNaturalist (CC BY-NC)"
     },
     {
       "tipo": "cierre",

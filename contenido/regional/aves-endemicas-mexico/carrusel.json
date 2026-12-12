@@ -1,0 +1,64 @@
+{
+  "especie": "Aves endémicas de México",
+  "pais": "México",
+  "idiomas": ["es"],
+  "handle": "@americaendemica",
+  "combinacion": "C004",
+  "no_comercial": true,
+  "slides": [
+    {
+      "tipo": "portada-lista",
+      "titulo": "Aves que solo viven",
+      "titulo2": "en México",
+      "fotos": [
+        {"foto": "chara-pinta/fotos/foto01.jpg", "cara": "17,30"},
+        {"foto": "cotorra-serrana/fotos/foto10.jpg", "cara": "37,35"},
+        {"foto": "gorrion-serrano/fotos/foto01.jpeg", "cara": "52,28"}
+      ],
+      "credito": "Fotos vía iNaturalist: F. Farriols Sarabia, D. Pino, J. H. Martínez Guerrero"
+    },
+    {
+      "tipo": "especie",
+      "foto": "chara-pinta/fotos/foto01.jpg",
+      "cara": "17,30",
+      "titulo": "Chara de Beechey",
+      "cientifico": "Cyanocorax beecheii",
+      "texto": "De joven tiene el pico amarillo; con los años se le vuelve negro. Anda en grupos ruidosos por el bosque seco del noroeste.",
+      "estado": "LC",
+      "credito": "Foto: Francisco Farriols Sarabia / iNaturalist (CC BY)"
+    },
+    {
+      "tipo": "especie",
+      "foto": "cotorra-serrana/fotos/foto10.jpg",
+      "cara": "37,35",
+      "titulo": "Cotorra serrana oriental",
+      "cientifico": "Rhynchopsitta terrisi",
+      "texto": "Anida en huecos de enormes paredes de roca caliza en la Sierra Madre Oriental. Quedan pocos miles.",
+      "estado": "EN",
+      "credito": "Foto: Diego Pino / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "especie",
+      "foto": "gorrion-serrano/fotos/foto01.jpeg",
+      "cara": "52,28",
+      "titulo": "Gorrión serrano",
+      "cientifico": "Xenospiza baileyi",
+      "texto": "Solo vive en pastizales altos de zacatón, en dos zonas de montaña separadas por más de 800 km.",
+      "estado": "EN",
+      "credito": "Foto: Jose Hugo Martínez Guerrero / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "cierre",
+      "foto": "cotorra-serrana/fotos/foto03.jpg",
+      "encuadre": "center 0%",
+      "etiqueta": "Por qué conservarlas",
+      "texto": "Dependen de bosques, acantilados y pastizales que solo existen aquí. Si los perdemos, las perdemos a ellas.",
+      "cta": [
+        "Guarda este post",
+        "Compártelo con alguien que ame la naturaleza",
+        "Síguenos: una especie nueva cada día"
+      ],
+      "credito": "Foto: Carlos Barreda Cárdenas / iNaturalist (CC BY-NC)"
+    }
+  ]
+}

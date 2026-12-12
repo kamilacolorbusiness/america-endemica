@@ -43,12 +43,13 @@
     },
     {
       "tipo": "conservacion",
-      "foto": "fotos/foto03.jpg",
-      "encuadre": "45% center",
+      "foto": "fotos/foto16.jpg",
+      "encuadre": "50% center",
       "estado": "CR",
       "etiqueta": "Estado de conservación",
       "texto": "En peligro crítico. La contaminación, la desecación de los canales, la ciudad y los peces introducidos acaban con él.",
-      "credito": "Foto: makitani / iNaturalist (CC BY-NC-SA)"
+      "credito": "Foto: Ruben Undheim / Wikimedia Commons (CC BY-SA 2.0)",
+      "posicion": "arriba"
     },
     {
       "tipo": "cierre",

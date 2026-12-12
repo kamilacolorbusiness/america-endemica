@@ -9,21 +9,21 @@
   "slides": [
     {
       "tipo": "portada",
-      "foto": "fotos/foto02.jpeg",
-      "encuadre": "85% center",
+      "foto": "fotos/foto17.jpg",
       "etiqueta": "México · Especie endémica",
       "titulo": "Un lagarto venenoso",
       "titulo2": "cubierto de «chaquiras»",
       "cientifico": "Escorpión · Heloderma horridum",
-      "credito": "Foto: conabio-pj010 / iNaturalist (CC BY-NC)"
+      "credito": "Foto: ojodelcielo / iNaturalist (CC BY-NC)",
+      "cara": "17,48"
     },
     {
       "tipo": "texto",
-      "foto": "fotos/foto05.jpeg",
-      "encuadre": "85% center",
+      "foto": "fotos/foto16.jpeg",
       "etiqueta": "Dato curioso",
       "texto": "Su piel tiene pequeños huesitos que parecen cuentas de chaquira. Por eso le dicen «enchaquirado».",
-      "credito": "Foto: conabio-pj010 / iNaturalist (CC BY-NC)"
+      "credito": "Foto: Francisco Farriols Sarabia / iNaturalist (CC BY)",
+      "cara": "75,48"
     },
     {
       "tipo": "mapa",
@@ -35,25 +35,24 @@
     },
     {
       "tipo": "texto",
-      "foto": "fotos/foto14.jpg",
-      "encuadre": "0% center",
+      "foto": "fotos/foto18.jpg",
       "etiqueta": "Su hogar",
       "texto": "Bosques secos y matorrales. Pasa mucho tiempo escondido en madrigueras y bajo las rocas.",
-      "credito": "Foto: Leonardo López / iNaturalist (CC BY-NC)"
+      "credito": "Foto: Nayelli Rivera / iNaturalist (CC BY-NC)",
+      "cara": "19,55"
     },
     {
       "tipo": "conservacion",
-      "foto": "fotos/foto15.jpeg",
-      "encuadre": "40% center",
+      "foto": "fotos/foto13.jpeg",
       "estado": "LC",
       "etiqueta": "Estado de conservación",
       "texto": "Para la UICN no está amenazado, pero en México está protegido por ley como especie amenazada. Lo matan por miedo y lo trafican.",
-      "credito": "Foto: Francisco Farriols Sarabia / iNaturalist (CC BY)"
+      "credito": "Foto: Francisco Farriols Sarabia / iNaturalist (CC BY)",
+      "cara": "75,35"
     },
     {
       "tipo": "cierre",
-      "foto": "fotos/foto13.jpeg",
-      "encuadre": "100% center",
+      "foto": "fotos/foto16.jpeg",
       "etiqueta": "Por qué conservarlo",
       "texto": "Es lento y tímido: solo muerde si lo molestan. Si lo ves, admíralo de lejos y déjalo seguir su camino.",
       "cta": [
@@ -61,7 +60,8 @@
         "Compártelo con alguien que ame la naturaleza",
         "Síguenos: una especie nueva cada día"
       ],
-      "credito": "Foto: Francisco Farriols Sarabia / iNaturalist (CC BY)"
+      "credito": "Foto: Francisco Farriols Sarabia / iNaturalist (CC BY)",
+      "cara": "75,48"
     }
   ]
 }

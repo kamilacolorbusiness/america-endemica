@@ -6,3 +6,9 @@
 - Estado UICN: Preocupación Menor (LC), vía GBIF (evaluación previa a la separación de 2013).
 - Comportamiento tímido / se refugia en madrigueras y bajo rocas; amenazas (matanza por miedo, tráfico): fuentes anteriores (tesis UABC).
 - Mapa: registros con coordenadas de GBIF.org (598).
+
+## Fotos (iNaturalist, animales silvestres en su hábitat, tomadas a su altura)
+- Portada: ojodelcielo, CC BY-NC, Nayarit — https://www.inaturalist.org/observations/22859670
+- Dato curioso y cierre: Francisco Farriols Sarabia, CC BY, Sinaloa — https://www.inaturalist.org/observations/37213128
+- Su hogar: Nayelli Rivera, CC BY-NC, Sinaloa — https://www.inaturalist.org/observations/94015728
+- Estado de conservación: Francisco Farriols Sarabia, CC BY, Sinaloa — https://www.inaturalist.org/observations/42538794

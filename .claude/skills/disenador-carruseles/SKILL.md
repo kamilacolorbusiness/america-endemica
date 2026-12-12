@@ -50,7 +50,7 @@ En slides bilingües el segundo idioma aparece debajo, más pequeño (lo hace la
      Reglas de portada de varios países: **no mencionar cuántas especies ni territorios, ni nombres de países** (sin `etiqueta` de conteo y sin `paises`/chips). El título dice el grupo y la región ("Mamíferos endémicos de Latinoamérica").
      **Rostro centrado:** cada foto lleva `"cara": "x,y"` (posición del centro de la cabeza en % de la foto, medida mirando la foto con una cuadrícula). `render.mjs` coloca ese punto en el centro de la parte visible de su hueco (la que no tapa el título) y acerca la foto si hace falta, sin ampliarla por encima de su resolución real. Revisar que ninguna cabeza (orejas incluidas) quede cortada; si una oreja toca el borde, bajar el valor `y` de `cara`.
      (Los estilos `portada-collage` e `portada-infografia` se descartaron.)
-  2. una slide `especie` por especie (máx. 8): `pais`, `titulo`, `cientifico`, `texto` (≤ 20 palabras), `estado` UICN. **Nunca numerar las especies.**
+  2. una slide `especie` por especie (máx. 8): `pais` (**solo si el carrusel mezcla territorios**; si todas las especies son del mismo país o isla, el país va únicamente en la portada y se omite `pais`), `titulo`, `cientifico`, `texto` (≤ 20 palabras), `estado` UICN. **Nunca numerar las especies.**
   3. `cierre`.
   **Sin slide de "Dónde viven"** cuando las especies son de varios países (el país va en la etiqueta `pais` de cada slide). Si todas son del mismo país, se puede añadir el mapa con un pin por especie, sin números.
   Series: mismo diseño y título en cada país, con "Parte 1/2/3…" en la portada. Versus: alternar especies de los dos territorios.
@@ -60,8 +60,10 @@ En slides bilingües el segundo idioma aparece debajo, más pequeño (lo hace la
 **Calidad (obligatorio):** solo carruseles. `render.mjs` renderiza a 2x y `herramientas/calidad.py` reduce a 1080×1350 con Lanczos, JPEG 95 sin submuestreo de color y perfil sRGB. Si el render muestra `AVISO calidad`, cambiar esa foto por una que cubra 1080×1350 sin ampliarse (`buscar_imagenes.py` marca las pequeñas como `[PEQUEÑA]`). Nunca publicar slides con avisos.
 
 **Animales (obligatorio, revisar cada slide a ojo):**
+- **Animales de frente:** priorizar siempre fotos con el animal de frente o de tres cuartos, con la cara y los ojos visibles. **Nunca usar planos cenitales** (foto tomada desde arriba, el animal visto por el lomo). Perfil solo si no hay foto de frente y la cara se reconoce. Decisión de la dueña, 12-dic-2026.
 - **Portadas: la cabeza del animal (ojos y hocico incluidos) se ve completa y por encima del texto**, en la mitad superior de la slide; nunca detrás del título, la etiqueta o el velo oscuro. Si la foto no lo permite, cambiar de foto (en fotos verticales, `encuadre: "center 100%"` sube al animal). Decisión de la dueña, 12-dic-2026.
 - **Nunca cortar la cabeza** de un animal: la cabeza entera (hocico, ojos y orejas) debe verse dentro de la slide, en fotos a sangre y en cada hueco del mosaico de portada. En slides de una foto también se puede usar `cara` en lugar de `encuadre`. Una foto 3:2 o 4:3 recortada a 4:5 solo deja ver ~53–60 % del ancho: ajustar `encuadre` (p. ej. `"12% center"` si la cabeza está a la izquierda). Si la cabeza ocupa más ancho del que cabe (primer plano lateral), cambiar de foto.
+- **Solo animales en su hábitat natural**: nunca fotos de animales en la mano de una persona, en laboratorio, acuario, terrario, jaula o zoológico. Si no hay fotos silvestres con licencia, no se publica la especie (o se pide permiso a un fotógrafo, ver Fotos). Decisión de la dueña, 12-dic-2026.
 - **Nunca usar fotos de animales muertos**, atropellados, inertes o con aspecto de estarlo (tendidos sin postura natural, ojos cerrados, cuerpo flácido), ni de excrementos, huellas o restos. Ante la duda, descartar la foto.
 - Después de renderizar, mirar el mosaico (`herramientas/vista_previa.py`) comprobando ambas reglas antes de pasar el post a la cola.
 

@@ -208,5 +208,16 @@
     "archivo": "contenido/mexico/ajolote/fotos/foto14.jpg",
     "credito": "Foto: Stan Shebs / iNaturalist (CC BY-SA)",
     "no_comercial": false
+  },
+  {
+    "fuente": "Wikimedia Commons",
+    "archivo": "contenido/mexico/ajolote/fotos/foto16.jpg",
+    "autor": "Ruben Undheim from Trondheim, Norway",
+    "licencia": "CC BY-SA 2.0",
+    "ancho": 3840,
+    "alto": 2560,
+    "enlace": "https://commons.wikimedia.org/wiki/File:Ambystoma_mexicanum_(6337858006).jpg",
+    "credito": "Foto: Ruben Undheim / Wikimedia Commons (CC BY-SA 2.0)",
+    "no_comercial": false
   }
 ]

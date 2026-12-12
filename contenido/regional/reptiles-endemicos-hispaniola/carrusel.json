@@ -1,0 +1,75 @@
+{
+  "especie": "Reptiles endémicos de República Dominicana/La Hispaniola",
+  "pais": "República Dominicana/La Hispaniola",
+  "idiomas": [
+    "es"
+  ],
+  "handle": "@americaendemica",
+  "combinacion": "C010",
+  "no_comercial": true,
+  "slides": [
+    {
+      "tipo": "portada-lista",
+      "titulo": "Reptiles que solo viven",
+      "titulo2": "en La Hispaniola",
+      "fotos": [
+        {
+          "foto": "culebra-verde/fotos/foto12.jpg",
+          "cara": "40,47"
+        },
+        {
+          "foto": "lagarto-cabezon/fotos/foto06.jpeg",
+          "cara": "88,40"
+        },
+        {
+          "foto": "jicotea/fotos/foto12.jpg",
+          "cara": "66,40"
+        }
+      ],
+      "credito": "Fotos vía iNaturalist: Isabel, H. Abreu Dominguez, P. G. Rodriguez"
+    },
+    {
+      "tipo": "especie",
+      "foto": "culebra-verde/fotos/foto12.jpg",
+      "encuadre": "center 30%",
+      "titulo": "Culebra verde",
+      "cientifico": "Uromacer catesbyi",
+      "texto": "Pasa casi toda su vida en los árboles, y hasta duerme enroscada en la punta de las ramas.",
+      "estado": "LC",
+      "credito": "Foto: Isabel / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "especie",
+      "foto": "lagarto-cabezon/fotos/foto06.jpeg",
+      "encuadre": "90% center",
+      "titulo": "Lagarto cabezón",
+      "cientifico": "Anolis cybotes",
+      "texto": "Un lagarto robusto y buen cazador que vive cerca del suelo. Se adapta incluso a jardines y ciudades.",
+      "estado": "LC",
+      "credito": "Foto: Henry Abreu Dominguez / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "especie",
+      "foto": "jicotea/fotos/foto09.jpg",
+      "encuadre": "80% center",
+      "titulo": "Jicotea",
+      "cientifico": "Trachemys decorata",
+      "texto": "Tortuga de agua dulce de las lagunas del suroeste de la isla. La captura para comerla la amenaza.",
+      "estado": "VU",
+      "credito": "Foto: Ramón Joel Espinal Acevedo / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "cierre",
+      "foto": "lagarto-cabezon/fotos/foto01.jpg",
+      "encuadre": "20% center",
+      "etiqueta": "Por qué conservarlos",
+      "texto": "Controlan insectos y son parte de la red de la vida de la isla. Si desaparecen de aquí, desaparecen del planeta.",
+      "cta": [
+        "Guarda este post",
+        "Compártelo con alguien que ame la naturaleza",
+        "Síguenos: una especie nueva cada día"
+      ],
+      "credito": "Foto: Stefan Gleissberg / iNaturalist (CC BY-NC)"
+    }
+  ]
+}

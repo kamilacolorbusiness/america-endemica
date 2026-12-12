@@ -1,0 +1,67 @@
+{
+  "especie": "Quetzal",
+  "pais": "México",
+  "idiomas": [
+    "es"
+  ],
+  "handle": "@americaendemica",
+  "no_comercial": true,
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "fotos/foto04.jpg",
+      "etiqueta": "México · Especie nativa",
+      "titulo": "El ave de las plumas",
+      "titulo2": "más preciadas",
+      "cientifico": "Quetzal · Pharomachrus mocinno",
+      "credito": "Foto: Giles Laurent / Wikimedia Commons (CC BY-SA 4.0)",
+      "encuadre": "center 0%"
+    },
+    {
+      "tipo": "texto",
+      "foto": "fotos/foto12.jpg",
+      "cara": "68,25",
+      "etiqueta": "Dato curioso",
+      "texto": "En náhuatl, «quetzalli» significaba pluma larga, verde y preciosa. Mayas y mexicas adornaban con ellas los penachos de sus gobernantes.",
+      "credito": "Foto: Don Marsille / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "mapa",
+      "mapa": "mapa.svg",
+      "etiqueta": "Dónde vive",
+      "titulo": "En las montañas de Chiapas",
+      "texto": "En la Sierra Madre de Chiapas, en reservas como El Triunfo. También vive en Centroamérica.",
+      "credito": "Ubicación según registros de GBIF.org"
+    },
+    {
+      "tipo": "texto",
+      "foto": "fotos/foto24.jpg",
+      "cara": "45,15",
+      "etiqueta": "Su hogar",
+      "texto": "El bosque de niebla. Come sobre todo aguacatillos, parientes silvestres del aguacate, y siembra sus semillas por el bosque.",
+      "credito": "Foto: wendyvb / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "conservacion",
+      "foto": "fotos/foto23.jpg",
+      "cara": "55,15",
+      "estado": "NT",
+      "etiqueta": "Estado de conservación",
+      "texto": "Para la UICN está casi amenazado; en México la ley lo protege como especie en peligro de extinción. Perder el bosque de niebla es su mayor amenaza.",
+      "credito": "Foto: Don Marsille / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "cierre",
+      "foto": "fotos/foto03.jpg",
+      "etiqueta": "Por qué conservarlo",
+      "texto": "Al comer frutos y dejar caer sus semillas, ayuda a que el bosque de niebla siga creciendo. Cuidarlo es cuidar el bosque.",
+      "cta": [
+        "Guarda este post",
+        "Compártelo con alguien que ame la naturaleza",
+        "Síguenos: una especie nueva cada día"
+      ],
+      "credito": "Foto: Giles Laurent / Wikimedia Commons (CC BY-SA 4.0)",
+      "encuadre": "center 0%"
+    }
+  ]
+}

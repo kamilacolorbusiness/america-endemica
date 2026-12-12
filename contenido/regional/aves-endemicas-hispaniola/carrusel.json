@@ -1,0 +1,103 @@
+{
+  "especie": "Aves endémicas de República Dominicana/La Hispaniola",
+  "pais": "República Dominicana/La Hispaniola",
+  "idiomas": [
+    "es"
+  ],
+  "handle": "@americaendemica",
+  "combinacion": "C007",
+  "no_comercial": true,
+  "slides": [
+    {
+      "tipo": "portada-lista",
+      "titulo": "Aves que solo viven",
+      "titulo2": "en La Hispaniola",
+      "fotos": [
+        {
+          "foto": "carpintero/fotos/foto01.jpg",
+          "cara": "60,12"
+        },
+        {
+          "foto": "pajaro-bobo/fotos/foto08.jpeg",
+          "cara": "65,25"
+        },
+        {
+          "foto": "barrancoli/fotos/foto05.jpg",
+          "cara": "45,22"
+        },
+        {
+          "foto": "gavilan/fotos/foto03.jpg",
+          "cara": "52,30"
+        },
+        {
+          "foto": "zumbador/fotos/foto06.jpeg",
+          "cara": "55,15"
+        }
+      ],
+      "credito": "Fotos vía iNaturalist: M. Allende, S. Keller, D. Chernack, G. Armenteros, A. Sankey"
+    },
+    {
+      "tipo": "especie",
+      "foto": "carpintero/fotos/foto01.jpg",
+      "encuadre": "center 0%",
+      "titulo": "Carpintero de La Hispaniola",
+      "cientifico": "Melanerpes striatus",
+      "texto": "Anida en colonias: en un solo árbol se han contado hasta 26 huecos hechos por el grupo.",
+      "estado": "LC",
+      "credito": "Foto: marcelo_allende / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "especie",
+      "foto": "barrancoli/fotos/foto05.jpg",
+      "encuadre": "center 0%",
+      "titulo": "Barrancolí",
+      "cientifico": "Priotelus roseigaster",
+      "texto": "Es el ave nacional de Haití. Anida en huecos de árboles, muchas veces los que dejan los carpinteros.",
+      "estado": "LC",
+      "credito": "Foto: David Chernack / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "especie",
+      "foto": "pajaro-bobo/fotos/foto08.jpeg",
+      "encuadre": "70% center",
+      "titulo": "Pájaro bobo",
+      "cientifico": "Coccyzus longirostris",
+      "texto": "Caza lagartijas e insectos grandes saltando entre las ramas. En Haití lo llaman «tako».",
+      "estado": "LC",
+      "credito": "Foto: Sandra Keller / iNaturalist (CC BY)"
+    },
+    {
+      "tipo": "especie",
+      "foto": "gavilan/fotos/foto09.jpg",
+      "encuadre": "center 20%",
+      "titulo": "Gavilán de La Hispaniola",
+      "cientifico": "Buteo ridgwayi",
+      "texto": "Una de las aves rapaces más amenazadas del mundo. Quedan unos pocos cientos, sobre todo en Los Haitises.",
+      "estado": "CR",
+      "credito": "Foto: Angela Skevington / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "especie",
+      "foto": "zumbador/fotos/foto06.jpeg",
+      "encuadre": "center 10%",
+      "titulo": "Zumbador esmeralda",
+      "cientifico": "Riccordia swainsonii",
+      "texto": "El único colibrí que solo existe en La Hispaniola. Brilla en verde esmeralda en los bosques de montaña.",
+      "estado": "LC",
+      "credito": "Foto: ALAN SANKEY / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "cierre",
+      "foto": "zumbador/fotos/foto10.jpg",
+      "encuadre": "35% center",
+      "etiqueta": "Por qué conservarlas",
+      "texto": "Si desaparecen de La Hispaniola, desaparecen del planeta. Cuidar sus bosques es cuidarlas a todas.",
+      "cta": [
+        "Guarda este post",
+        "Compártelo con alguien que ame la naturaleza",
+        "Síguenos: una especie nueva cada día"
+      ],
+      "credito": "Foto: Pedro Genaro Rodriguez / iNaturalist (CC BY-NC)"
+    }
+  ]
+}
