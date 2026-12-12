@@ -1,0 +1,65 @@
+{
+  "especie": "Teporingo",
+  "pais": "México",
+  "idiomas": [
+    "es"
+  ],
+  "handle": "@americaendemica",
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "fotos/foto01.jpg",
+      "encuadre": "12% center",
+      "etiqueta": "México · Especie endémica",
+      "titulo": "El conejo que solo vive",
+      "cientifico": "Teporingo · Romerolagus diazi",
+      "credito": "Foto: Annabelle Watts / iNaturalist (CC BY-NC)",
+      "titulo2": "entre volcanes"
+    },
+    {
+      "tipo": "texto",
+      "foto": "fotos/foto13.jpg",
+      "encuadre": "60% 40%",
+      "etiqueta": "Dato curioso",
+      "texto": "Es uno de los conejos más pequeños del mundo y tiene las orejas cortas y redondas.",
+      "credito": "Foto: Julio Cesar Torres Gomez / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "mapa",
+      "mapa": "mapa.svg",
+      "etiqueta": "Dónde vive",
+      "titulo": "Solo en el centro de México",
+      "texto": "En las sierras volcánicas Chichinautzin y Nevada, cerca del Popocatépetl y el Iztaccíhuatl.",
+      "credito": "Ubicación según registros de GBIF.org"
+    },
+    {
+      "tipo": "texto",
+      "foto": "fotos/foto02.jpg",
+      "encuadre": "60% center",
+      "etiqueta": "Su hogar",
+      "texto": "El zacatonal: pastos altos en bosques de pino de alta montaña, donde se esconde de sus depredadores.",
+      "credito": "Foto: Mario Castañeda / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "conservacion",
+      "foto": "fotos/foto06.jpg",
+      "estado": "EN",
+      "etiqueta": "Estado de conservación",
+      "texto": "Los incendios, el pastoreo, la tala y el crecimiento de la ciudad destruyen el zacatonal. En México está protegido por la ley.",
+      "credito": "Foto: Juan Cruzado Cortés / iNaturalist (CC BY-SA)",
+      "encuadre": "50% center"
+    },
+    {
+      "tipo": "cierre",
+      "foto": "fotos/foto08.jpeg",
+      "etiqueta": "Por qué conservarlo",
+      "texto": "Si cuidamos su bosque, cuidamos también a los coyotes, linces y aves que dependen de él.",
+      "cta": [
+        "Guarda este post",
+        "Compártelo con alguien que ame la naturaleza",
+        "Síguenos: una especie nueva cada día"
+      ],
+      "credito": "Foto: Bienes Comunales de San Miguel Topilejo 2025 / iNaturalist (CC BY-NC)"
+    }
+  ]
+}

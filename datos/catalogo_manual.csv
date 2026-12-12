@@ -1,0 +1,12 @@
+id,nombre_comun,nombre_cientifico,grupo,categoria,paises_iso,regiones,categoria_fuente,notas
+MX-005,Pino azul,Pinus maximartinezii,árbol,endémica,MX,Latinoamérica;Mesoamérica;Norteamérica,confirmado por la dueña (11-dic-2026); verificar dato,Fila del Excel sin nombre: el dato curioso estaba en la columna Especie. Endémico de Zacatecas (Sierra de Morones); piñones muy grandes.
+,,Beaucarnea recurvata,,endémica,MX,,conocimiento-confirmar,Registros fuera de MX son plantas cultivadas
+,,Amazona ventralis,,endémica de República Dominicana/La Hispaniola,"DO,HT",,conocimiento-confirmar,Registros en PR/EE. UU. son poblaciones introducidas
+,,Leuenbergeria quisqueyana,,endémica,DO,,conocimiento-confirmar,Flor nacional de RD; endémica de la costa sureste (Bayahíbe)
+,,Magnolia pallescens,,endémica de República Dominicana/La Hispaniola,"DO,HT",,conocimiento-confirmar,Confirmar si es exclusiva de RD
+,,Pseudophoenix vinifera,,endémica de República Dominicana/La Hispaniola,"DO,HT",,conocimiento-confirmar,Registros fuera de la isla: cultivadas
+,,Coccothrinax spissa,,endémica de República Dominicana/La Hispaniola,"DO,HT",,conocimiento-confirmar,Registros fuera de la isla: cultivadas
+,,Melocactus lemairei,,endémica de República Dominicana/La Hispaniola,"DO,HT",,conocimiento-confirmar,
+,,Tagetes erecta,,nativa,"MX,GT",,conocimiento-confirmar,Nativa de México y Centroamérica; cultivada en todo el mundo
+,,Euphorbia pulcherrima,,nativa,"MX,GT",,conocimiento-confirmar,Nativa de México y Guatemala; cultivada en todo el mundo
+,,Ambystoma mexicanum,,endémica,MX,,conocimiento-confirmar,Endémico de Xochimilco (registros fuera = cautiverio)

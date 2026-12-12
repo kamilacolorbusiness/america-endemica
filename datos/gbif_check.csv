@@ -1,0 +1,81 @@
+pais_hoja,especie,nombre_excel,match,confianza,estado,nombre_gbif,nombre_aceptado,reino,clase,familia,gbif_key,paises_registros
+México,Biznaga bola de hilo (Mammillaria herrerae),Mammillaria herrerae,EXACT,99,ACCEPTED,Mammillaria herrerae,Mammillaria herrerae,Plantae,Magnoliopsida,Cactaceae,7279962,MX:17
+México,Maguey Reina Victoria (Agave victoriae-reginae),Agave victoriae-reginae,EXACT,99,ACCEPTED,Agave victoriae-reginae,Agave victoriae-reginae,Plantae,Liliopsida,Asparagaceae,2766696,"MX:1125, US:9, BE:5, SE:4, CO:3, ZZ:3, IT:2, BR:1"
+México,Perrito de la pradera mexicano (Cynomys mexicanus),Cynomys mexicanus,EXACT,99,ACCEPTED,Cynomys mexicanus,Cynomys mexicanus,Animalia,Mammalia,Sciuridae,2437234,"MX:2653, GT:22, US:8"
+México,Teporingo / conejo de los volcanes (Romerolagus diazi),Romerolagus diazi,EXACT,98,ACCEPTED,Romerolagus diazi,Romerolagus diazi,Animalia,Mammalia,Leporidae,2436686,MX:378
+México,"Sus agujas tienen un tono azulado y produce piñones muy grandes.
+
+Sus piñas son de las mas grandes del mundo","Sus agujas tienen un tono azulado y produce piñones muy grandes.
+
+Sus piñas son de las mas grandes del mundo",HIGHERRANK,92,ACCEPTED,Sus,Sus,Animalia,Mammalia,Suidae,2441213,"NZ:724718, ES:627979, FR:207208, CH:99198, AU:40411, NL:35048, IL:27224, DE:23333"
+México,Ajolote (Ambystoma mexicanum),Ambystoma mexicanum,EXACT,99,ACCEPTED,Ambystoma mexicanum,Ambystoma mexicanum,Animalia,Amphibia,Ambystomatidae,2431950,"MX:498, GB:82, ZZ:11, US:6, CA:5, DE:4, BR:2, JP:2"
+México,Vaquita marina (Phocoena sinus),Phocoena sinus,EXACT,99,ACCEPTED,Phocoena sinus,Phocoena sinus,Animalia,Mammalia,Phocoenidae,2440665,"MX:527, US:3"
+México,Mapache de Cozumel (Procyon pygmaeus),Procyon pygmaeus,EXACT,99,ACCEPTED,Procyon pygmaeus,Procyon pygmaeus,Animalia,Mammalia,Procyonidae,5218818,MX:263
+México,Pata de elefante (Beaucarnea recurvata),Beaucarnea recurvata,EXACT,99,ACCEPTED,Beaucarnea recurvata,Beaucarnea recurvata,Plantae,Liliopsida,Asparagaceae,2768035,"MX:422, ZA:144, US:48, AU:30, BR:9, PT:9, IT:7, ES:6"
+México,Dalias silvestres (Dahlia spp.),Dahlia spp.,NONE,,,,,,,,,
+México,Lobo gris mexicano (Canis lupus baileyi),Canis lupus baileyi,EXACT,98,ACCEPTED,Canis lupus baileyi,Canis lupus baileyi,Animalia,Mammalia,Canidae,6164191,"US:2636, MX:670, ZZ:50, IN:1"
+México,Oyamel (Abies religiosa),Abies religiosa,EXACT,97,ACCEPTED,Abies religiosa,Abies religiosa,Plantae,Pinopsida,Pinaceae,2685527,"MX:3101, NZ:8, GB:5, US:5, ZA:2, ZZ:2, DE:1, FR:1"
+México,Ahuehuete (Taxodium mucronatum),Taxodium mucronatum,EXACT,99,ACCEPTED,Taxodium mucronatum,Taxodium mucronatum,Plantae,Pinopsida,Cupressaceae,2684192,"MX:4194, US:464, GT:33, BR:20, ES:20, SV:18, ZZ:12, NZ:10"
+México,Flor de cempasúchil (Tagetes erecta),Tagetes erecta,EXACT,99,ACCEPTED,Tagetes erecta,Tagetes erecta,Plantae,Magnoliopsida,Asteraceae,3088488,"MX:3244, SE:984, US:935, CN:633, GB:629, FR:608, BR:559, DE:548"
+México,Mariposa monarca (Danaus plexippus),Danaus plexippus,EXACT,99,ACCEPTED,Danaus plexippus,Danaus plexippus,Animalia,Insecta,Nymphalidae,5133088,"US:692654, CA:90722, MX:19839, AU:12225, ES:7983, NZ:4763, PT:4689, CO:1788"
+México,Totoaba (Totoaba macdonaldi),Totoaba macdonaldi,EXACT,99,ACCEPTED,Totoaba macdonaldi,Totoaba macdonaldi,Animalia,,Sciaenidae,2400452,MX:320
+México,Venado cola blanca (Odocoileus virginianus),Odocoileus virginianus,EXACT,99,ACCEPTED,Odocoileus virginianus,Odocoileus virginianus,Animalia,Mammalia,Cervidae,2440965,"US:289606, CA:41908, FI:14913, MX:14235, CO:8741, EC:4480, CR:2572, PA:498"
+México,Águila real (Aquila chrysaetos),Aquila chrysaetos,EXACT,99,ACCEPTED,Aquila chrysaetos,Aquila chrysaetos,Animalia,Aves,Accipitridae,2480506,"US:366838, SE:117826, FR:69225, FI:53981, ES:52353, CA:47657, NO:43563, DK:18650"
+México,Víbora de cascabel de Santa Catalina (Crotalus catalinensis),Crotalus catalinensis,EXACT,99,ACCEPTED,Crotalus catalinensis,Crotalus catalinensis,Animalia,Squamata,Viperidae,2444407,MX:109
+México,Lacandonia schismatica,Lacandonia schismatica,EXACT,99,ACCEPTED,Lacandonia schismatica,Lacandonia schismatica,Plantae,Liliopsida,Triuridaceae,2861430,MX:35
+México,Biznaga barril de acitrón (Echinocactus platyacanthus),Echinocactus platyacanthus,EXACT,99,ACCEPTED,Echinocactus platyacanthus,Echinocactus platyacanthus,Plantae,Magnoliopsida,Cactaceae,7279711,"MX:3479, US:5, BE:4, CH:2"
+México,Flor de nochebuena (Euphorbia pulcherrima),Euphorbia pulcherrima,EXACT,97,ACCEPTED,Euphorbia pulcherrima,Euphorbia pulcherrima,Plantae,Magnoliopsida,Euphorbiaceae,3066465,"MX:927, BR:488, IN:336, CO:230, US:197, CR:135, ES:130, AU:126"
+México,Iguana de cola espinosa (Ctenosaura pectinata),Ctenosaura pectinata,EXACT,99,ACCEPTED,Ctenosaura pectinata,Ctenosaura pectinata,Animalia,Squamata,Iguanidae,2459612,"MX:10199, US:65, PA:3, CR:2, NI:2, BZ:1, EC:1, HN:1"
+México,Lagarto alicante / enchaquirado (Heloderma horridum),Heloderma horridum,EXACT,99,ACCEPTED,Heloderma horridum,Heloderma horridum,Animalia,Squamata,Helodermatidae,2460820,"MX:1009, GT:16, US:8, CA:2, ZZ:1"
+México,Cacomixtle (Bassariscus astutus),Bassariscus astutus,EXACT,99,ACCEPTED,Bassariscus astutus,Bassariscus astutus,Animalia,Mammalia,Procyonidae,2433557,"MX:5148, US:4083, ZZ:16, DE:2, CA:1, CR:1"
+México,Chara pinta / de Beechey (Cyanocorax beecheii),Cyanocorax beecheii,EXACT,99,ACCEPTED,Cyanocorax beecheii,Cyanocorax beecheii,Animalia,Aves,Corvidae,2482570,"MX:3648, ZZ:6, US:5, DE:1, GT:1"
+México,Mofeta moteada pigmea (Spilogale pygmaea),Spilogale pygmaea,EXACT,99,ACCEPTED,Spilogale pygmaea,Spilogale pygmaea,Animalia,Mammalia,Mephitidae,2434821,"MX:190, US:1"
+México,Tortuga de caja acuática de Cuatro Ciénegas (Terrapene coahuila),Terrapene coahuila,EXACT,99,ACCEPTED,Terrapene coahuila,Terrapene coahuila,Animalia,Testudines,Emydidae,2443167,"MX:653, US:1"
+México,Xoloitzcuintle (Canis lupus familiaris),Canis lupus familiaris,EXACT,98,ACCEPTED,Canis lupus familiaris,Canis lupus familiaris,Animalia,Mammalia,Canidae,6164210,"AU:52841, FR:11645, CO:8149, IL:8141, CL:7335, US:4073, BE:3762, MX:3273"
+México,Calupoh,Calupoh,NONE,,,,,,,,,
+México,Ocelote (Leopardus pardalis),Leopardus pardalis,EXACT,99,ACCEPTED,Leopardus pardalis,Leopardus pardalis,Animalia,Mammalia,Felidae,2434982,"US:18051, CO:7238, MX:3889, BR:2466, EC:1638, CR:987, SR:892, GF:332"
+México,Tortuga laúd (Dermochelys coriacea),Dermochelys coriacea,EXACT,98,ACCEPTED,Dermochelys coriacea,Dermochelys coriacea,Animalia,Testudines,Dermochelyidae,9789983,"FR:24431, US:6761, ZA:2602, IE:2092, CO:1542, MZ:1225, GB:1146, AU:853"
+México,Cuitlacoche de Cozumel (Toxostoma guttatum),Toxostoma guttatum,EXACT,99,ACCEPTED,Toxostoma guttatum,Toxostoma guttatum,Animalia,Aves,Mimidae,5231709,MX:231
+México,Murciélago cabeza plana (Myotis planiceps),Myotis planiceps,EXACT,99,ACCEPTED,Myotis planiceps,Myotis planiceps,Animalia,Mammalia,Vespertilionidae,2432441,MX:14
+México,Rana fisgona (Eleutherodactylus nitidus),Eleutherodactylus nitidus,EXACT,99,ACCEPTED,Eleutherodactylus nitidus,Eleutherodactylus nitidus,Animalia,Amphibia,Eleutherodactylidae,2424233,MX:1751
+México,Lobo marino de Guadalupe (Arctocephalus townsendi),Arctocephalus townsendi,EXACT,98,SYNONYM,Arctocephalus townsendi,Arctocephalus philippii,Animalia,Mammalia,Otariidae,2433478,"US:800, MX:244, CA:3, GP:1, ZZ:1"
+México,Coatí (Nasua narica),Nasua narica,EXACT,99,ACCEPTED,Nasua narica,Nasua narica,Animalia,Mammalia,Procyonidae,2433531,"MX:11111, CR:10537, US:1813, PA:1681, GT:880, BZ:363, HN:113, NI:68"
+México,Tlacuache (Didelphis virginiana),Didelphis virginiana,EXACT,99,ACCEPTED,Didelphis virginiana,Didelphis virginiana,Animalia,Mammalia,Didelphidae,2439923,"US:58540, MX:7477, CA:2456, NI:240, GT:130, BR:100, HN:88, SV:83"
+México,Tuza de Colima (Cratogeomys fumosus),Cratogeomys fumosus,EXACT,99,ACCEPTED,Cratogeomys fumosus,Cratogeomys fumosus,Animalia,Mammalia,Geomyidae,4264557,MX:1573
+México,Correcaminos tropical (Geococcyx velox),Geococcyx velox,EXACT,99,ACCEPTED,Geococcyx velox,Geococcyx velox,Animalia,Aves,Cuculidae,2496460,"MX:6482, HN:1518, GT:1302, NI:284, SV:103, US:10, ZZ:2"
+México,Rata canguro de la Isla San José (Dipodomys insularis),Dipodomys insularis,EXACT,98,SYNONYM,Dipodomys insularis,Dipodomys merriami,Animalia,Mammalia,Heteromyidae,2439518,MX:50
+México,Gorrión serrano (Xenospiza baileyi),Xenospiza baileyi,EXACT,99,ACCEPTED,Xenospiza baileyi,Xenospiza baileyi,Animalia,Aves,Passerellidae,2491610,MX:1672
+México,Trogón orejón (Euptilotis neoxenus),Euptilotis neoxenus,EXACT,99,ACCEPTED,Euptilotis neoxenus,Euptilotis neoxenus,Animalia,Aves,Trogonidae,2496632,"US:1138, MX:1053"
+México,Liebre de Tehuantepec (Lepus flavigularis),Lepus flavigularis,EXACT,99,ACCEPTED,Lepus flavigularis,Lepus flavigularis,Animalia,Mammalia,Leporidae,2436717,MX:749
+México,"Chiles variados (jalapeño, serrano, poblano, güero, chilaca, habanero, chile de árbol)","jalapeño, serrano, poblano, güero, chilaca, habanero, chile de árbol",NONE,,,,,,,,,
+México,Quetzal (Pharomachrus mocinno),Pharomachrus mocinno,EXACT,99,ACCEPTED,Pharomachrus mocinno,Pharomachrus mocinno,Animalia,Aves,Trogonidae,2496723,"CR:33499, GT:4349, PA:4200, MX:1704, HN:1427, NI:329, SV:104, ZZ:27"
+República Dominicana,Boa de la Hispaniola (Chilabothrus striatus),Chilabothrus striatus,EXACT,99,ACCEPTED,Chilabothrus striatus,Chilabothrus striatus,Animalia,Squamata,Boidae,9265273,"DO:383, HT:249, BS:88, US:3, ZZ:2, FR:1, SR:1"
+República Dominicana,Cacata (Phormictopus cancerides),Phormictopus cancerides,EXACT,99,ACCEPTED,Phormictopus cancerides,Phormictopus cancerides,Animalia,Arachnida,Theraphosidae,2153759,"DO:63, HT:6, CU:1, DE:1"
+República Dominicana,Carpintero de la Hispaniola (Melanerpes striatus),Melanerpes striatus,EXACT,99,ACCEPTED,Melanerpes striatus,Melanerpes striatus,Animalia,Aves,Picidae,2478123,"DO:26940, HT:4382, ZZ:4, IN:1"
+República Dominicana,Cigua Palmera (Dulus dominicus),Dulus dominicus,EXACT,99,ACCEPTED,Dulus dominicus,Dulus dominicus,Animalia,Aves,Dulidae,2489266,"DO:23261, HT:2865, ZZ:3, BR:1, DM:1"
+República Dominicana,Cotorra de La Española / Cotorra Amazona (Amazona ventralis),Amazona ventralis,EXACT,99,ACCEPTED,Amazona ventralis,Amazona ventralis,Animalia,Aves,Psittacidae,2479661,"DO:4451, HT:104, PR:14, US:12, ZZ:11, DE:3, BR:2, BS:2"
+República Dominicana,Culebra verde (Uromacer catesbyi),Uromacer catesbyi,EXACT,99,ACCEPTED,Uromacer catesbyi,Uromacer catesbyi,Animalia,Squamata,Colubridae,2454008,"DO:489, HT:419, AU:1"
+República Dominicana,Ébano verde (Magnolia pallescens),Magnolia pallescens,EXACT,99,ACCEPTED,Magnolia pallescens,Magnolia pallescens,Plantae,Magnoliopsida,Magnoliaceae,3153192,"DO:87, JM:11, ZZ:2"
+República Dominicana,Gavilán de la Hispaniola (Buteo ridgwayi),Buteo ridgwayi,EXACT,99,ACCEPTED,Buteo ridgwayi,Buteo ridgwayi,Animalia,Aves,Accipitridae,2480523,"DO:1335, HT:67"
+República Dominicana,Guano barrigón (Coccothrinax spissa),Coccothrinax spissa,EXACT,99,ACCEPTED,Coccothrinax spissa,Coccothrinax spissa,Plantae,Liliopsida,Arecaceae,2735237,"DO:31, US:6, JM:4, GP:3, MQ:3, CN:1, CU:1"
+República Dominicana,Hutía de La Española / Jutía dominicana (Plagiodontia aedium),Plagiodontia aedium,EXACT,99,ACCEPTED,Plagiodontia aedium,Plagiodontia aedium,Animalia,Mammalia,Capromyidae,2437638,"HT:489, DO:80, ZZ:6"
+República Dominicana,Iguana de Ricord (Cyclura ricordii),Cyclura ricordii,FUZZY,96,ACCEPTED,Cyclura ricordi,Cyclura ricordi,Animalia,Squamata,Iguanidae,5960665,"DO:133, ZZ:2, HT:1"
+República Dominicana,Iguana rinoceronte (Cyclura cornuta),Cyclura cornuta,EXACT,99,ACCEPTED,Cyclura cornuta,Cyclura cornuta,Animalia,Squamata,Iguanidae,5960674,"DO:451, HT:79, PR:5, US:4, ZZ:4, CU:2, DE:2, BS:1"
+República Dominicana,Lagarto cabezón (Anolis cybotes),Anolis cybotes,EXACT,99,ACCEPTED,Anolis cybotes,Anolis cybotes,Animalia,Squamata,Dactyloidae,2467427,"DO:5158, HT:3866, US:90, CU:7, SR:5, ZZ:4"
+República Dominicana,Lagarto de tronco (Anolis distichus),Anolis distichus,EXACT,99,ACCEPTED,Anolis distichus,Anolis distichus,Animalia,Squamata,Dactyloidae,2467218,"DO:7632, US:3813, HT:2912, BS:1695, CR:24, BO:2, CA:2, BL:1"
+República Dominicana,"Lagarto verde (Anolis callainus, antes referido como A. chlorocyanus)","Anolis callainus, antes referido como A. chlorocyanus",EXACT,84,ACCEPTED,Anolis callainus,Anolis callainus,Animalia,Squamata,Dactyloidae,10694792,DO:369
+República Dominicana,Lechuza cara ceniza (Tyto glaucops),Tyto glaucops,EXACT,99,ACCEPTED,Tyto glaucops,Tyto glaucops,Animalia,Aves,Tytonidae,5232421,"DO:871, HT:139"
+República Dominicana,Melón espinoso (Melocactus lemairei),Melocactus lemairei,EXACT,97,ACCEPTED,Melocactus lemairei,Melocactus lemairei,Plantae,Magnoliopsida,Cactaceae,7280615,"DO:107, HT:7, JM:3, FR:1, US:1, VI:1"
+República Dominicana,Murciélago de La Española (Natalus major),Natalus major,EXACT,99,ACCEPTED,Natalus major,Natalus major,Animalia,Mammalia,Natalidae,4265598,"DO:49, BS:39, JM:9, HT:4, CU:3, ZZ:1"
+República Dominicana,Pájaro bobo (Coccyzus longirostris),Coccyzus longirostris,EXACT,98,SYNONYM,Coccyzus longirostris,Saurothera longirostris,Animalia,Aves,Cuculidae,7340216,"DO:11379, HT:1647, CO:1, GY:1"
+República Dominicana,Palma de vino de La Española (Pseudophoenix vinifera),Pseudophoenix vinifera,EXACT,99,ACCEPTED,Pseudophoenix vinifera,Pseudophoenix vinifera,Plantae,Liliopsida,Arecaceae,2737013,"DO:31, HT:14, US:9, JM:2, BS:1, CM:1, CN:1, CU:1"
+República Dominicana,Pino criollo (Pinus occidentalis),Pinus occidentalis,EXACT,97,ACCEPTED,Pinus occidentalis,Pinus occidentalis,Plantae,Pinopsida,Pinaceae,5285286,"DO:269, HT:79, JM:31, CU:13, ZZ:6, US:5, BR:3, PR:3"
+República Dominicana,Rana Calcalí (Eleutherodactylus abbotti),Eleutherodactylus abbotti,EXACT,99,ACCEPTED,Eleutherodactylus abbotti,Eleutherodactylus abbotti,Animalia,Amphibia,Eleutherodactylidae,2424191,"DO:1369, HT:635"
+República Dominicana,Rosa de Bayahibe (Leuenbergeria quisqueyana),Leuenbergeria quisqueyana,EXACT,99,ACCEPTED,Leuenbergeria quisqueyana,Leuenbergeria quisqueyana,Plantae,Magnoliopsida,Cactaceae,10985379,"DO:47, JM:3, PR:1"
+República Dominicana,Solenodonte (Solenodon paradoxus),Solenodon paradoxus,EXACT,99,ACCEPTED,Solenodon paradoxus,Solenodon paradoxus,Animalia,Mammalia,Solenodontidae,5219470,"DO:196, HT:145, ZZ:12, US:1"
+República Dominicana,Tortuga Carey (Eretmochelys imbricata),Eretmochelys imbricata,EXACT,99,ACCEPTED,Eretmochelys imbricata,Eretmochelys imbricata,Animalia,Testudines,Cheloniidae,8841716,"AU:9255, MX:2606, BR:1762, RE:1540, CO:1354, ID:1352, PR:1192, JM:793"
+República Dominicana,Tortuga Jicotea (Trachemys decorata),Trachemys decorata,EXACT,99,ACCEPTED,Trachemys decorata,Trachemys decorata,Animalia,Testudines,Emydidae,2442962,"HT:97, DO:37, DM:3, CU:2, ZZ:1"
+República Dominicana,Trogón de La Española / Barrancolí (Priotelus roseigaster),Priotelus roseigaster,EXACT,99,ACCEPTED,Priotelus roseigaster,Priotelus roseigaster,Animalia,Aves,Trogonidae,5232030,"DO:1839, HT:191, CR:1"
+República Dominicana,Zumbador esmeralda (Chlorostilbon swainsonii),Chlorostilbon swainsonii,EXACT,98,SYNONYM,Chlorostilbon swainsonii,Riccordia swainsonii,Animalia,Aves,Trochilidae,2476100,"DO:3612, HT:1114, CU:1"
+República Dominicana,Rana amarilla (Osteopilus pulchrilineatus),Osteopilus pulchrilineatus,EXACT,99,ACCEPTED,Osteopilus pulchrilineatus,Osteopilus pulchrilineatus,Animalia,Amphibia,Hylidae,2428078,"DO:497, HT:94"
+República Dominicana,Rana de las rocas de Barahona (Eleutherodactylus alcoae),Eleutherodactylus alcoae,EXACT,99,ACCEPTED,Eleutherodactylus alcoae,Eleutherodactylus alcoae,Animalia,Amphibia,Eleutherodactylidae,2424232,"DO:86, HT:4"

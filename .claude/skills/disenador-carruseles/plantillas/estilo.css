@@ -1,0 +1,144 @@
+/* América Endémica · plantilla de slides 1080x1350
+   Estilo documental (ref. National Geographic) + paleta del logo (jaguar) en fondos y elementos.
+   Los colores de LETRA se mantienen (blanco + amarillo de titular), salvo sobre fondo crema (marrón). */
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;0,900;1,400&family=Fraunces:ital,opsz,wght@0,9..144,800;1,9..144,800&family=Playfair+Display:wght@500;600&family=Oswald:wght@400;500;600;700&display=block');
+
+:root {
+  /* Paleta de marca (extraída de marca/logo.png): fondos y elementos */
+  --crema: #FDF6ED;
+  --crema-calida: #FDE9B9;
+  --crema-oscura: #F1E4CC;
+  --verde: #2B691B;
+  --verde-oscuro: #17400F;
+  --verde-noche: 14, 36, 10;          /* rgb para velos sobre las fotos */
+  --amarillo: #FEB316;
+  --ambar: #F29F0D;
+  --marron: #37230E;
+  --rojo: #D8402A;                     /* flor de hibisco: solo detalles puntuales */
+  /* Letras (sin cambios) */
+  --texto: #FFFFFF;
+  --texto-suave: rgba(255,255,255,.82);
+  --texto-acento: #FFD100;
+  --texto-sobre-crema: #37230E;
+  --f-titulo: 'Lato', 'Inter', sans-serif;
+  --f-cuerpo: 'Lato', 'Inter', sans-serif;
+  --f-etiqueta: 'Lato', 'Inter', sans-serif;
+  --f-serie: 'Fraunces', Georgia, serif;
+  --margen: 84px;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1080px; height: 1350px; background: var(--verde-oscuro); color: var(--texto); overflow: hidden; }
+.slide { position: relative; width: 1080px; height: 1350px; overflow: hidden; }
+.foto { position: absolute; inset: 0; background-size: cover; background-position: center; }
+.velo-abajo { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(var(--verde-noche),0) 38%, rgba(var(--verde-noche),.55) 62%, rgba(var(--verde-noche),.93) 100%); }
+.velo-total { position: absolute; inset: 0; background: rgba(var(--verde-noche),.68); }
+.contenido { position: absolute; left: var(--margen); right: var(--margen); bottom: 150px; }
+.centro { top: 50%; bottom: auto; transform: translateY(-50%); }
+.arriba { top: 120px; bottom: auto; }
+
+/* Elementos de marca */
+.etiqueta { font-family: var(--f-etiqueta); font-weight: 700; font-size: 25px; letter-spacing: .2em; text-transform: uppercase; color: var(--texto-acento); margin-bottom: 24px; display: flex; align-items: center; gap: 18px; }
+.etiqueta::before { content: ''; width: 46px; height: 5px; border-radius: 3px; background: var(--amarillo); display: inline-block; }
+h1 { font-family: var(--f-titulo); font-weight: 900; font-size: 104px; line-height: 1; }
+h2 { font-family: var(--f-titulo); font-weight: 900; font-size: 70px; line-height: 1.02; }
+.cientifico { font-family: var(--f-cuerpo); font-style: italic; font-size: 34px; color: var(--texto-suave); margin-top: 14px; }
+.texto { font-family: var(--f-cuerpo); font-weight: 400; font-size: 46px; line-height: 1.32; }
+.texto.mediano { font-size: 40px; }
+.traduccion { font-family: var(--f-etiqueta); font-size: 30px; line-height: 1.38; color: var(--texto-suave); margin-top: 28px; padding-top: 24px; border-top: 3px solid var(--amarillo); }
+
+.pie { position: absolute; left: var(--margen); right: var(--margen); bottom: 56px; display: flex; justify-content: space-between; align-items: flex-end; font-family: var(--f-etiqueta); font-size: 20px; color: rgba(255,255,255,.7); }
+.marca { display: flex; align-items: center; gap: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #fff; font-size: 22px; }
+.marca img { height: 46px; width: 46px; border-radius: 50%; background: var(--crema); }
+.credito { text-align: right; max-width: 62%; }
+.paginador { position: absolute; top: 60px; right: var(--margen); font-family: var(--f-etiqueta); font-weight: 700; font-size: 22px; letter-spacing: .1em; color: var(--marron); background: var(--amarillo); padding: 8px 16px; border-radius: 30px; }
+.desliza { font-family: var(--f-etiqueta); font-weight: 700; font-size: 26px; letter-spacing: .18em; text-transform: uppercase; color: var(--texto-acento); margin-top: 36px; }
+
+/* Portada documental (ref. 01 y 02): título centrado, línea 1 blanca + línea 2 amarilla */
+.portada-centro { left: 70px; right: 70px; bottom: 175px; text-align: center; }
+.portada-centro .etiqueta { justify-content: center; font-size: 24px; }
+.portada-centro .etiqueta::after { content: ''; width: 46px; height: 5px; border-radius: 3px; background: var(--amarillo); display: inline-block; }
+.titulo-doc { font-family: var(--f-titulo); font-weight: 700; font-size: 80px; line-height: 1.08; text-shadow: 0 2px 14px rgba(0,0,0,.5); }
+.titulo-doc .l1 { color: var(--texto); display: block; }
+.titulo-doc .l2 { color: var(--texto-acento); display: block; }
+.titulo-doc.invertido .l1 { color: var(--texto-acento); }
+.titulo-doc.invertido .l2 { color: var(--texto); }
+.portada-centro .cientifico { margin-top: 22px; text-shadow: 0 2px 10px rgba(0,0,0,.6); }
+.portada-centro .traduccion { border: 0; padding: 0; margin-top: 12px; font-size: 34px; }
+.logo-esquina { position: absolute; right: 50px; bottom: 44px; width: 118px; height: 118px; border-radius: 50%; background: var(--crema); border: 4px solid var(--amarillo); object-fit: cover; box-shadow: 0 4px 18px rgba(0,0,0,.35); }
+
+/* Portada de lista / colección (varias especies): mosaico de fotos */
+.mosaico { position: absolute; inset: 0; display: grid; gap: 6px; background: var(--crema); }
+.mosaico.n2 { grid-template-columns: 1fr 1fr; }
+.mosaico.n3 { grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; }
+.mosaico.n3 div:first-child { grid-row: span 2; }
+.mosaico.n4 { grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; }
+.mosaico.n5 { grid-template-columns: repeat(6, 1fr); grid-template-rows: 1fr 1fr; }
+.mosaico.n5 div { grid-column: span 2; }
+.mosaico.n5 div:nth-child(-n+2) { grid-column: span 3; }
+.mosaico.n6 { grid-template-columns: 1fr 1fr 1fr; grid-template-rows: 1fr 1fr; }
+.mosaico div { background-size: cover; background-position: center; }
+.chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 26px; }
+.chip { font-family: var(--f-etiqueta); font-weight: 700; font-size: 24px; color: var(--marron); background: var(--crema); border: 3px solid var(--amarillo); padding: 8px 18px; border-radius: 40px; }
+
+/* Slide de especie dentro de una lista */
+.num { position: absolute; top: 56px; left: var(--margen); width: 92px; height: 92px; border-radius: 50%; background: var(--amarillo); color: var(--marron); font-family: var(--f-titulo); font-weight: 900; font-size: 50px; display: flex; align-items: center; justify-content: center; border: 4px solid var(--crema); }
+.pais { font-family: var(--f-etiqueta); font-weight: 700; font-size: 28px; color: var(--texto); background: rgba(var(--verde-noche),.55); border-left: 6px solid var(--amarillo); padding: 10px 18px; display: inline-block; margin-bottom: 22px; }
+.uicn-chip { display: inline-flex; align-items: center; gap: 12px; margin-top: 26px; font-family: var(--f-etiqueta); font-weight: 700; font-size: 26px; background: var(--amarillo); color: var(--marron); padding: 8px 18px; border-radius: 40px; }
+.uicn-chip b { background: var(--marron); color: var(--amarillo); padding: 2px 10px; border-radius: 20px; }
+
+/* Mapa: fondo crema, países con los colores de su bandera */
+.slide.crema { background: var(--crema); color: var(--texto-sobre-crema); }
+.slide.crema .etiqueta { color: var(--verde); }
+.slide.crema .pie { color: rgba(55,35,14,.65); }
+.slide.crema .marca { color: var(--marron); }
+.slide.crema .traduccion { color: rgba(55,35,14,.75); }
+.mapa { position: absolute; left: 0; right: 0; top: 150px; height: 760px; display: flex; justify-content: center; }
+.mapa img { width: 1080px; height: 760px; object-fit: contain; -webkit-mask-image: radial-gradient(ellipse 58% 56% at 50% 50%, #000 70%, transparent 100%); mask-image: radial-gradient(ellipse 58% 56% at 50% 50%, #000 70%, transparent 100%); }
+.mapa-texto { bottom: 150px; }
+.leyenda { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 30px; font-family: var(--f-etiqueta); font-size: 27px; margin-top: 18px; }
+.leyenda div { display: flex; align-items: center; gap: 12px; }
+.leyenda span { flex: none; width: 40px; height: 40px; border-radius: 50%; background: var(--amarillo); border: 3px solid var(--marron); font-weight: 900; display: flex; align-items: center; justify-content: center; font-size: 22px; }
+
+/* Escala UICN */
+.uicn { display: flex; gap: 10px; margin: 34px 0 40px; }
+.uicn div { flex: 1; text-align: center; font-family: var(--f-etiqueta); font-weight: 700; font-size: 30px; padding: 18px 0; border: 2px solid rgba(253,233,185,.45); border-radius: 10px; color: rgba(255,255,255,.55); }
+.uicn div.activo { background: var(--amarillo); border-color: var(--amarillo); color: var(--marron); transform: scale(1.12); }
+.uicn-nombre { font-family: var(--f-titulo); font-weight: 900; font-size: 64px; color: var(--texto-acento); line-height: 1; }
+
+/* Cierre */
+.cierre-cta { font-family: var(--f-etiqueta); font-weight: 700; font-size: 34px; letter-spacing: .04em; margin-top: 46px; display: flex; flex-direction: column; gap: 18px; }
+.cierre-cta span { color: var(--amarillo); }
+.logo-cierre { width: 170px; height: 170px; border-radius: 50%; background: var(--crema); border: 5px solid var(--amarillo); object-fit: cover; margin-bottom: 30px; }
+
+/* ---- Portada collage (ref. 04): recortes sobre crema + título serif grande ---- */
+.fondo-crema { position: absolute; inset: 0; background: var(--crema); }
+.recorte { position: absolute; display: flex; align-items: center; justify-content: center; }
+.recorte img { max-width: 100%; max-height: 100%; object-fit: contain; filter: drop-shadow(0 10px 18px rgba(55,35,14,.22)); }
+.titulo-collage { position: absolute; left: 150px; right: 150px; top: 50%; transform: translateY(-52%); z-index: 5; text-align: center;
+  font-family: 'Playfair Display', Georgia, serif; font-weight: 600; font-size: 104px; line-height: .98; text-transform: uppercase; color: var(--texto-sobre-crema);
+  text-shadow: 0 0 18px var(--crema), 0 0 34px var(--crema), 0 0 50px var(--crema); }
+.traduccion-collage { position: absolute; left: 150px; right: 150px; top: 72%; z-index: 5; text-align: center; font-family: var(--f-etiqueta); font-size: 32px; color: var(--verde); }
+.handle-collage { position: absolute; left: 0; right: 0; bottom: 34px; z-index: 6; text-align: center; font-family: var(--f-etiqueta); font-size: 30px; color: var(--marron);
+  text-shadow: 0 0 10px var(--crema), 0 0 20px var(--crema); }
+
+/* ---- Portada infografía (ref. 03, sin mapa): cinta + especies con etiqueta ---- */
+.fondo-info { position: absolute; inset: 0; background: linear-gradient(180deg, var(--crema) 0%, var(--crema-calida) 100%); }
+.cinta { position: absolute; left: 100px; right: 100px; top: 58px; height: 124px; white-space: nowrap; padding: 0 20px; background: var(--verde); color: #fff; z-index: 3;
+  display: flex; align-items: center; justify-content: center; gap: 18px; font-family: 'Oswald', sans-serif; font-size: 54px; line-height: 1; box-shadow: 0 6px 0 var(--verde-oscuro); }
+.cinta::before, .cinta::after { content: ''; position: absolute; top: 30px; width: 90px; height: 128px; background: #3E8A2A; z-index: -1; }
+.cinta::before { left: -64px; clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%, 28% 50%); }
+.cinta::after { right: -64px; clip-path: polygon(0 0, 100% 0, 72% 50%, 100% 100%, 0 100%); }
+.cinta .fuerte { font-weight: 700; }
+.cinta .suave { font-weight: 400; }
+.info-item { position: absolute; display: flex; flex-direction: column; align-items: center; text-align: center; }
+.info-item .info-img + .info-tag { margin-top: -18px; position: relative; z-index: 2; }
+.info-img { width: 100%; display: flex; align-items: flex-end; justify-content: center; }
+.info-img img { max-width: 100%; max-height: 100%; object-fit: contain;
+  filter: drop-shadow(4px 0 0 #fff) drop-shadow(-4px 0 0 #fff) drop-shadow(0 4px 0 #fff) drop-shadow(0 -4px 0 #fff) drop-shadow(0 10px 14px rgba(55,35,14,.25)); }
+.info-tag { margin-top: 10px; background: var(--ambar); color: #fff; font-family: 'Oswald', sans-serif; font-weight: 600; font-size: 34px; letter-spacing: .02em; padding: 4px 22px; }
+.info-txt { margin-top: 6px; font-family: 'Oswald', sans-serif; font-weight: 500; font-size: 28px; line-height: 1.15; white-space: nowrap; color: var(--verde-oscuro); max-width: 440px; }
+.cinta-baja { position: absolute; left: 40px; right: 40px; bottom: 104px; height: 60px; background: rgba(254,179,22,.35); display: flex; align-items: center; justify-content: center;
+  font-family: 'Oswald', sans-serif; font-weight: 500; font-size: 34px; color: var(--marron); }
+.firma-info { position: absolute; left: 0; right: 0; bottom: 26px; display: flex; align-items: center; justify-content: center; gap: 14px;
+  font-family: var(--f-etiqueta); font-weight: 700; font-size: 26px; letter-spacing: .1em; text-transform: uppercase; color: var(--marron); }
+.firma-info img { width: 66px; height: 66px; border-radius: 50%; border: 3px solid var(--amarillo); background: var(--crema); }

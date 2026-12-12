@@ -1,0 +1,36 @@
+---
+name: publicador-instagram
+description: Gestiona la cola de publicación de América Endémica y publica carruseles en Instagram mediante la API oficial, dos veces al día (10:00 y 18:00). Controla las aprobaciones, sube las imágenes a una URL pública y registra cada publicación. Usar cuando se pida publicar, programar, aprobar posts, revisar la cola o configurar la publicación automática.
+---
+
+# Publicador de Instagram · América Endémica
+
+Archivos:
+- `publicacion/cola.csv` — `id, fecha_hora, pais, slug, formato, estado, permalink, notas`
+- `publicacion/config.json` — zona horaria, horarios (`10:00`, `18:00`), modo de aprobación, `img_base_url`
+- `publicacion/registro.log` — historial
+- Script: `.claude/skills/publicador-instagram/scripts/publicar_siguiente.py` (usa `herramientas/ig_api.py`)
+- Requisitos de conexión: `docs/guia-conexion-instagram.md`
+
+## Estados
+`borrador` → (aprobación) → `aprobado` → `publicado` | `error`
+
+## Regla de aprobación
+- Mientras `config.json` tenga `"aprobacion_manual": true`, **solo la dueña de la cuenta** pasa un post a `aprobado`, diciéndolo explícitamente en el chat ("apruebo el post 3"). Antes de pedir aprobación, enseñarle las slides (mosaico de vista previa) y el caption completo.
+- Al aprobar, sumar 1 a `posts_aprobados_manualmente`. Cuando llegue a `posts_para_autonomia` (5), **preguntar** si quiere activar la publicación automática; solo con su "sí" explícito cambiar `aprobacion_manual` a `false`.
+- Con `aprobacion_manual: false`, los posts que el diseñador termina y revisa visualmente pasan directamente a `aprobado`. Aun así, **nunca** aprobar automáticamente: posts con dudas de verificación (⚠️), fotos sin licencia clara o temas sensibles.
+
+## Programar
+- Asignar `fecha_hora` a los posts en orden, rellenando los huecos de 10:00 y 18:00 (zona de `config.json`).
+- Alternar países y formatos según `investigacion/playbook-formatos.md`. No poner dos posts seguidos del mismo país si hay alternativa.
+- Mantener al menos **6 posts aprobados** (3 días) por delante. Si quedan menos, avisar y pedir al diseñador más contenido.
+
+## Publicar
+1. Las imágenes tienen que estar accesibles por HTTPS público: hacer commit y push de `contenido/<pais>/<slug>/slides/` al repositorio público de medios configurado en `img_base_url`, y comprobar con `curl -I` que una URL responde 200 antes de publicar.
+2. Ensayo: `python3 .claude/skills/publicador-instagram/scripts/publicar_siguiente.py --simular`
+3. Publicar: el mismo comando sin `--simular`. Muestra el enlace al post.
+4. Si falla: el post queda en `error` con el mensaje. Errores típicos: token revocado o sin permisos (comprobar con `python3 herramientas/ig_api.py permisos`; si falla, la dueña genera otro en Usuarios del sistema → claude-publicador), URL de imagen no pública, imagen no JPEG o con proporción fuera de 4:5–1.91:1, límite diario de la API (`ig_api.py limite`).
+5. Después de publicar, hacer commit de `cola.csv` y `registro.log`.
+
+## Automatización 2 veces al día
+Una tarea programada de Claude (scheduled task) a las 10:00 y a las 18:00 abre una sesión nueva en la nube con el repositorio del proyecto y ejecuta esta skill: publicar el siguiente post aprobado, hacer commit y, si la cola está baja, avisar. El token de Instagram se guarda como secreto del entorno para `graph.facebook.com` (token de usuario del sistema del portafolio "América Endémica", no caduca), nunca en el repositorio.

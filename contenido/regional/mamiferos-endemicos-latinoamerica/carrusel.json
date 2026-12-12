@@ -1,0 +1,107 @@
+{
+  "especie": "Mamíferos endémicos de Latinoamérica",
+  "pais": "Latinoamérica",
+  "idiomas": [
+    "es"
+  ],
+  "handle": "@americaendemica",
+  "combinacion": "C004",
+  "slides": [
+    {
+      "tipo": "portada-lista",
+      "titulo": "Mamíferos endémicos",
+      "titulo2": "de Latinoamérica",
+      "fotos": [
+        {
+          "foto": "perrito-pradera/fotos/foto02.jpg",
+          "cara": "25,42"
+        },
+        {
+          "foto": "mapache-cozumel/fotos/foto07.jpeg",
+          "cara": "44,35"
+        },
+        {
+          "foto": "../../mexico/conejo-zacatuche/fotos/foto01.jpg",
+          "cara": "32,30"
+        },
+        {
+          "foto": "solenodonte/fotos/foto01.jpg",
+          "cara": "40,44"
+        },
+        {
+          "foto": "jutia/fotos/foto11.jpeg",
+          "cara": "31,36"
+        }
+      ],
+      "credito": "Fotos vía iNaturalist: C. Velazco, R. Hoyer, A. Watts, Royle Safaris, C. Pasterczyk"
+    },
+    {
+      "tipo": "especie",
+      "foto": "../../mexico/conejo-zacatuche/fotos/foto01.jpg",
+      "encuadre": "12% center",
+      "pais": "México",
+      "titulo": "Teporingo",
+      "cientifico": "Romerolagus diazi",
+      "texto": "Uno de los conejos más pequeños del mundo. Solo vive entre los volcanes del centro de México.",
+      "estado": "EN",
+      "credito": "Foto: Annabelle Watts / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "especie",
+      "foto": "mapache-cozumel/fotos/foto07.jpeg",
+      "encuadre": "55% center",
+      "pais": "México · Isla Cozumel",
+      "titulo": "Mapache de Cozumel",
+      "cientifico": "Procyon pygmaeus",
+      "texto": "Es mucho más pequeño que el mapache común y solo vive en la isla de Cozumel.",
+      "estado": "CR",
+      "credito": "Foto: Rich Hoyer / iNaturalist (CC BY-NC-SA)"
+    },
+    {
+      "tipo": "especie",
+      "foto": "perrito-pradera/fotos/foto02.jpg",
+      "encuadre": "0% center",
+      "pais": "México",
+      "titulo": "Perrito de la pradera mexicano",
+      "cientifico": "Cynomys mexicanus",
+      "texto": "Vive en grandes colonias con madrigueras bajo los pastizales del noreste de México.",
+      "estado": "EN",
+      "credito": "Foto: CARLOS VELAZCO / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "especie",
+      "foto": "solenodonte/fotos/foto01.jpg",
+      "encuadre": "30% center",
+      "pais": "República Dominicana/La Hispaniola",
+      "titulo": "Solenodonte",
+      "cientifico": "Solenodon paradoxus",
+      "texto": "Es uno de los pocos mamíferos venenosos del mundo: su saliva tóxica le ayuda a cazar.",
+      "estado": "NT",
+      "credito": "Foto: Royle Safaris / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "especie",
+      "foto": "jutia/fotos/foto11.jpeg",
+      "encuadre": "15% center",
+      "pais": "República Dominicana/La Hispaniola",
+      "titulo": "Jutía de La Hispaniola",
+      "cientifico": "Plagiodontia aedium",
+      "texto": "Un roedor que trepa a los árboles y se alimenta de hojas y corteza.",
+      "estado": "NT",
+      "credito": "Foto: Cathy Pasterczyk / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "cierre",
+      "foto": "solenodonte/fotos/foto06.jpg",
+      "etiqueta": "Por qué conservarlos",
+      "texto": "Si una especie endémica desaparece de su hogar, desaparece del planeta para siempre.",
+      "cta": [
+        "¿Cuál no conocías?",
+        "Guarda y comparte",
+        "Síguenos: una especie nueva cada día"
+      ],
+      "credito": "Foto: Amiel Hopkins / iNaturalist (CC BY-NC)",
+      "encuadre": "35% center"
+    }
+  ]
+}
