@@ -32,5 +32,8 @@ Archivos:
 4. Si falla: el post queda en `error` con el mensaje. Errores típicos: token revocado o sin permisos (comprobar con `python3 herramientas/ig_api.py permisos`; si falla, la dueña genera otro en Usuarios del sistema → claude-publicador), URL de imagen no pública, imagen no JPEG o con proporción fuera de 4:5–1.91:1, límite diario de la API (`ig_api.py limite`).
 5. Después de publicar, hacer commit de `cola.csv` y `registro.log`.
 
+## Etiquetas y colaboraciones
+Si el post tiene `etiquetas.json` (ver `marca/etiquetas.md`), el script etiqueta esas cuentas en las slides indicadas e invita a los `colaboradores`. `--simular` las muestra. Si Instagram rechaza una etiqueta, el post se publica igual sin etiquetas y queda un AVISO en `registro.log`.
+
 ## Automatización 2 veces al día
 Una tarea programada de Claude (scheduled task) a las 10:00 y a las 18:00 abre una sesión nueva en la nube con el repositorio del proyecto y ejecuta esta skill: publicar el siguiente post aprobado, hacer commit y, si la cola está baja, avisar. El token de Instagram se guarda como secreto del entorno para `graph.facebook.com` (token de usuario del sistema del portafolio "América Endémica", no caduca), nunca en el repositorio.

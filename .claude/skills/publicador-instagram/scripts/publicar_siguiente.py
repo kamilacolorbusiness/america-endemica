@@ -53,6 +53,21 @@ def caption_de(carpeta):
     return "\n".join(l for l in txt.splitlines() if not l.strip().startswith("<!--")).strip()
 
 
+def etiquetas_de(carpeta):
+    """Lee etiquetas.json del post (opcional):
+    {"etiquetas": [{"slide": 1, "usuario": "conanp_mx", "x": 0.5, "y": 0.85}], "colaboradores": []}
+    slide empieza en 1. x, y: posición de la etiqueta en la foto (0–1)."""
+    ruta = os.path.join(carpeta, "etiquetas.json")
+    if not os.path.exists(ruta):
+        return {}, []
+    d = json.load(open(ruta, encoding="utf-8"))
+    tags = {}
+    for e in d.get("etiquetas", []):
+        tags.setdefault(int(e["slide"]) - 1, []).append(
+            {"username": e["usuario"].lstrip("@"), "x": float(e.get("x", 0.5)), "y": float(e.get("y", 0.85))})
+    return tags, [c.lstrip("@") for c in d.get("colaboradores", [])]
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--simular", action="store_true")
@@ -87,12 +102,24 @@ def main():
     if True:  # solo carruseles
         slides = sorted(x for x in os.listdir(os.path.join(carpeta, "slides")) if x.endswith(".jpg"))
         urls = [url_publica(base, os.path.join(rel, "slides", s)) for s in slides]
+        tags, colabs = etiquetas_de(carpeta)
         print("CARRUSEL", *urls, sep="\n  ")
+        for i, t in sorted(tags.items()):
+            print(f"  etiquetas slide {i + 1}: " + ", ".join("@" + x["username"] for x in t))
+        if colabs:
+            print("  colaboradores invitados: " + ", ".join("@" + c for c in colabs))
         if a.simular:
             print("\n--- caption ---\n" + caption)
             return
         try:
-            res = ig_api.publicar_carrusel(urls, caption)
+            try:
+                res = ig_api.publicar_carrusel(urls, caption, tags, colabs)
+            except ig_api.IGError as e:
+                if not (tags or colabs):
+                    raise
+                # Una etiqueta inválida no debe frenar la publicación: se reintenta sin etiquetas.
+                open(LOG, "a").write(f"{ahora:%Y-%m-%d %H:%M} AVISO id={post['id']} etiquetas rechazadas: {e}\n")
+                res = ig_api.publicar_carrusel(urls, caption)
         except ig_api.IGError as e:
             post["estado"], post["notas"] = "error", str(e)[:300]
             guardar(filas)

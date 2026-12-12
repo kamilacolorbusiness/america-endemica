@@ -97,18 +97,25 @@ def _esperar_contenedor(cid, max_s=300):
     raise IGError(f"contenedor {cid} no terminó en {max_s}s")
 
 
-def publicar_carrusel(urls, caption):
-    """urls: 2-10 URLs públicas HTTPS de imágenes JPEG (1080x1350 recomendado)."""
+def publicar_carrusel(urls, caption, etiquetas=None, colaboradores=None):
+    """urls: 2-10 URLs públicas HTTPS de imágenes JPEG (1080x1350 recomendado).
+    etiquetas: {indice_slide (0..n-1): [{"username": "...", "x": 0.5, "y": 0.9}, ...]}  (personas etiquetadas en la foto)
+    colaboradores: ["usuario", ...] (máx. 3): invitación a post en colaboración; la otra cuenta debe aceptar."""
     if not 2 <= len(urls) <= 10:
         raise IGError("un carrusel necesita entre 2 y 10 imágenes")
+    etiquetas = etiquetas or {}
     uid = user_id()
     hijos = []
-    for u in urls:
-        c = _req("POST", f"{uid}/media", image_url=u, is_carousel_item="true")
+    for i, u in enumerate(urls):
+        extra = {}
+        if etiquetas.get(i):
+            extra["user_tags"] = json.dumps(etiquetas[i])
+        c = _req("POST", f"{uid}/media", image_url=u, is_carousel_item="true", **extra)
         hijos.append(c["id"])
     for h in hijos:
         _esperar_contenedor(h)
-    car = _req("POST", f"{uid}/media", media_type="CAROUSEL", children=",".join(hijos), caption=caption)
+    extra = {"collaborators": json.dumps(colaboradores[:3])} if colaboradores else {}
+    car = _req("POST", f"{uid}/media", media_type="CAROUSEL", children=",".join(hijos), caption=caption, **extra)
     _esperar_contenedor(car["id"])
     pub = _req("POST", f"{uid}/media_publish", creation_id=car["id"])
     return _req("GET", pub["id"], fields="id,permalink,timestamp")
