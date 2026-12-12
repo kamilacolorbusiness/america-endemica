@@ -19,11 +19,11 @@
     },
     {
       "tipo": "texto",
-      "foto": "fotos/foto02.jpeg",
-      "encuadre": "50% center",
+      "foto": "fotos/foto08.jpg",
+      "encuadre": "center",
       "etiqueta": "Dato curioso",
       "texto": "Varias parejas construyen juntas un gran nido en la palma real. Cada una tiene su propio cuarto y su propia entrada.",
-      "credito": "Foto: Andrew Block / iNaturalist (CC BY-NC)"
+      "credito": "Foto: Aitor / iNaturalist (CC BY)"
     },
     {
       "tipo": "mapa",

@@ -1,14 +1,14 @@
 id,fecha_hora,pais,slug,formato,estado,permalink,notas
 1,2026-12-12 10:00,mexico,conejo-zacatuche,carrusel,publicado,https://www.instagram.com/p/Dg2yqE9jXW8/,post de prueba; fotos CC BY-NC; aprobado por la dueña 12-dic-2026
 2,2026-12-12 18:00,regional,mamiferos-endemicos-latinoamerica,carrusel,aprobado,,combinación C004; aprobado por la dueña 11-dic-2026 (portada mosaico)
-3,2026-12-13 10:00,mexico,nochebuena,carrusel,borrador,,"fotos CC BY-NC (no comercial); etiquetas en etiquetas.json; pendiente de aprobación de la dueña"
-4,2026-12-13 18:00,republica-dominicana,cigua-palmera,carrusel,borrador,,"fotos CC BY-NC (no comercial); etiquetas en etiquetas.json; pendiente de aprobación de la dueña"
-5,2026-12-14 10:00,mexico,mariposa-monarca,carrusel,borrador,,"fotos CC BY-NC (no comercial); etiquetas en etiquetas.json; pendiente de aprobación de la dueña"
-6,2026-12-14 18:00,republica-dominicana,iguana-ricord,carrusel,borrador,,"fotos CC BY-NC (no comercial); etiquetas en etiquetas.json; pendiente de aprobación de la dueña"
-7,2026-12-15 10:00,mexico,lagarto-enchaquirado,carrusel,borrador,,"fotos CC BY-NC (no comercial); etiquetas en etiquetas.json; pendiente de aprobación de la dueña"
-8,2026-12-15 18:00,regional,aves-endemicas-hispaniola,carrusel,borrador,,"fotos CC BY-NC (no comercial); etiquetas en etiquetas.json; pendiente de aprobación de la dueña"
-9,2026-12-16 10:00,mexico,quetzal,carrusel,borrador,,"fotos CC BY-NC (no comercial); etiquetas en etiquetas.json; pendiente de aprobación de la dueña"
-10,2026-12-16 18:00,republica-dominicana,cotorra-hispaniola,carrusel,borrador,,"fotos CC BY-NC (no comercial); etiquetas en etiquetas.json; pendiente de aprobación de la dueña"
-11,2026-12-17 10:00,regional,aves-endemicas-mexico,carrusel,borrador,,"fotos CC BY-NC (no comercial); etiquetas en etiquetas.json; pendiente de aprobación de la dueña"
-12,2026-12-17 18:00,regional,reptiles-endemicos-hispaniola,carrusel,borrador,,"fotos CC BY-NC (no comercial); etiquetas en etiquetas.json; pendiente de aprobación de la dueña"
-13,2026-12-18 10:00,mexico,ajolote,carrusel,borrador,,"foto de portada propia (excepción aprobada); resto CC BY-SA; pendiente de aprobación de la dueña"
+3,2026-12-13 10:00,mexico,nochebuena,carrusel,aprobado,,fotos CC BY-NC (no comercial); etiquetas en etiquetas.json; aprobado por la dueña 12-dic-2026
+4,2026-12-13 18:00,republica-dominicana,cigua-palmera,carrusel,aprobado,,fotos CC BY-NC (no comercial); etiquetas en etiquetas.json; aprobado por la dueña 12-dic-2026
+5,2026-12-14 10:00,mexico,mariposa-monarca,carrusel,aprobado,,fotos CC BY-NC (no comercial); etiquetas en etiquetas.json; aprobado por la dueña 12-dic-2026
+6,2026-12-14 18:00,republica-dominicana,iguana-ricord,carrusel,aprobado,,fotos CC BY-NC (no comercial); etiquetas en etiquetas.json; aprobado por la dueña 12-dic-2026
+7,2026-12-15 10:00,mexico,lagarto-enchaquirado,carrusel,aprobado,,fotos CC BY-NC (no comercial); etiquetas en etiquetas.json; aprobado por la dueña 12-dic-2026
+8,2026-12-15 18:00,regional,aves-endemicas-hispaniola,carrusel,aprobado,,fotos CC BY-NC (no comercial); etiquetas en etiquetas.json; aprobado por la dueña 12-dic-2026
+9,2026-12-16 10:00,mexico,quetzal,carrusel,aprobado,,fotos CC BY-NC (no comercial); etiquetas en etiquetas.json; aprobado por la dueña 12-dic-2026
+10,2026-12-16 18:00,republica-dominicana,cotorra-hispaniola,carrusel,aprobado,,fotos CC BY-NC (no comercial); etiquetas en etiquetas.json; aprobado por la dueña 12-dic-2026
+11,2026-12-17 10:00,regional,aves-endemicas-mexico,carrusel,aprobado,,fotos CC BY-NC (no comercial); etiquetas en etiquetas.json; aprobado por la dueña 12-dic-2026
+12,2026-12-17 18:00,regional,reptiles-endemicos-hispaniola,carrusel,aprobado,,fotos CC BY-NC (no comercial); etiquetas en etiquetas.json; aprobado por la dueña 12-dic-2026
+13,2026-12-18 10:00,mexico,ajolote,carrusel,borrador,,foto de portada propia (excepción aprobada); resto CC BY-SA; pendiente de aprobación de la dueña

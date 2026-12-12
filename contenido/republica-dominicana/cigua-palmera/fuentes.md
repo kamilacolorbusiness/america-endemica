@@ -5,3 +5,6 @@
 - Estado UICN: Preocupación Menor (LC), vía GBIF (iucnRedListCategory).
 - Hábitat abierto con palmas, incluidas zonas urbanas; dieta de frutos y flores: Birds of the World (misma ficha).
 - Mapa: registros con coordenadas de GBIF.org (600 registros).
+
+## Cambio de foto (12-dic-2026)
+- Slide 2 (dato curioso): Aitor, CC BY — https://www.inaturalist.org/observations/103102628. La foto anterior (Andrew Block) mostraba solo el nido, sin el ave.

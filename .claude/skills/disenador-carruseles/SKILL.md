@@ -61,6 +61,7 @@ En slides bilingües el segundo idioma aparece debajo, más pequeño (lo hace la
 
 **Animales (obligatorio, revisar cada slide a ojo):**
 - **Animales de frente:** priorizar siempre fotos con el animal de frente o de tres cuartos, con la cara y los ojos visibles. **Nunca usar planos cenitales** (foto tomada desde arriba, el animal visto por el lomo). Perfil solo si no hay foto de frente y la cara se reconoce. Decisión de la dueña, 12-dic-2026.
+- **La especie siempre en la foto:** cada slide con foto muestra al animal o la planta del post. Nunca usar paisajes ni fotos del hábitat sin la especie (decisión de la dueña, 12-dic-2026).
 - **Excepciones al hábitat:** solo las que apruebe la dueña (fotos propias que ella aporte, como la del ajolote; el teporingo ya publicado). Si la foto propia muestra un animal de acuario con colores que no son silvestres, el texto lo aclara.
 - **Portada con la cabeza en la parte baja de la foto:** usar `"posicion": "arriba"` en la portada (título arriba y velo superior) para que la cabeza se vea completa sin texto encima.
 - **Portadas: la cabeza del animal (ojos y hocico incluidos) se ve completa y por encima del texto**, en la mitad superior de la slide; nunca detrás del título, la etiqueta o el velo oscuro. Si la foto no lo permite, cambiar de foto (en fotos verticales, `encuadre: "center 100%"` sube al animal). Decisión de la dueña, 12-dic-2026.
