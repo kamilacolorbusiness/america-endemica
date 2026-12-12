@@ -7,7 +7,8 @@ Estados UICN confirmados vía GBIF (iucnRedListCategory, 12-dic-2026): chara de 
 - Gorrión serrano (Xenospiza baileyi): endémico; pastizales de zacatón de alta montaña; poblaciones en la frontera CDMX–Morelos y en Durango/Jalisco, separadas por más de 800 km (BirdLife https://datazone.birdlife.org/species/factsheet/sierra-madre-sparrow-xenospiza-baileyi).
 - Cuitlacoche de Cozumel: descartado (solo hay fotos de ejemplares de museo).
 - Fotos (iNaturalist, todas de aves silvestres en su hábitat):
-  - Chara de Beechey, portada y slide 2: Francisco Farriols Sarabia, CC BY — https://www.inaturalist.org/photos/1285178
+  - Chara de Beechey, portada: Francisco Farriols Sarabia, CC BY, Mazatlán — https://www.inaturalist.org/observations/9418645
+  - Chara de Beechey, slide 2: Ricardo Arredondo T., CC BY-NC, San Ignacio, Sin. — https://www.inaturalist.org/observations/78102619
   - Cotorra serrana, portada y slide 3: Diego Pino, CC BY-NC — https://www.inaturalist.org/observations/396977648
   - Gorrión serrano, portada y slide 4: Jose Hugo Martínez Guerrero, CC BY-NC — https://www.inaturalist.org/photos/202570119
   - Cierre: Carlos Barreda Cárdenas, CC BY-NC — https://www.inaturalist.org/observations/343674674

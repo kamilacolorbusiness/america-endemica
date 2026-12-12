@@ -1,7 +1,9 @@
 {
   "especie": "Aves endémicas de México",
   "pais": "México",
-  "idiomas": ["es"],
+  "idiomas": [
+    "es"
+  ],
   "handle": "@americaendemica",
   "combinacion": "C004",
   "no_comercial": true,
@@ -11,21 +13,30 @@
       "titulo": "Aves que solo viven",
       "titulo2": "en México",
       "fotos": [
-        {"foto": "chara-pinta/fotos/foto01.jpg", "cara": "17,30"},
-        {"foto": "cotorra-serrana/fotos/foto10.jpg", "cara": "37,35"},
-        {"foto": "gorrion-serrano/fotos/foto01.jpeg", "cara": "52,28"}
+        {
+          "foto": "chara-pinta/fotos/foto13.jpeg",
+          "cara": "52,32"
+        },
+        {
+          "foto": "cotorra-serrana/fotos/foto10.jpg",
+          "cara": "37,35"
+        },
+        {
+          "foto": "gorrion-serrano/fotos/foto01.jpeg",
+          "cara": "52,28"
+        }
       ],
       "credito": "Fotos vía iNaturalist: F. Farriols Sarabia, D. Pino, J. H. Martínez Guerrero"
     },
     {
       "tipo": "especie",
-      "foto": "chara-pinta/fotos/foto01.jpg",
-      "cara": "17,30",
+      "foto": "chara-pinta/fotos/foto14.jpg",
+      "cara": "35,30",
       "titulo": "Chara de Beechey",
       "cientifico": "Cyanocorax beecheii",
-      "texto": "De joven tiene el pico amarillo; con los años se le vuelve negro. Anda en grupos ruidosos por el bosque seco del noroeste.",
+      "texto": "De joven tiene el pico amarillo; de adulto, negro. Anda en grupos ruidosos por el bosque seco del noroeste.",
       "estado": "LC",
-      "credito": "Foto: Francisco Farriols Sarabia / iNaturalist (CC BY)"
+      "credito": "Foto: Ricardo Arredondo T. / iNaturalist (CC BY-NC)"
     },
     {
       "tipo": "especie",

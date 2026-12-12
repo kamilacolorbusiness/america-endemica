@@ -5,3 +5,6 @@
 - Estado UICN: Vulnerable (VU), confirmado vía GBIF.
 - Plumas azules en las alas y frente blanca: fotos de la especie (iNaturalist) y BirdLife.
 - Mapa: registros con coordenadas de GBIF.org (600).
+
+## Cambio de foto (12-dic-2026)
+- Su hogar (slide 4): Brayan Morillo, CC BY-NC, República Dominicana — https://www.inaturalist.org/observations/337252550 (foto de más calidad, fondo desenfocado).

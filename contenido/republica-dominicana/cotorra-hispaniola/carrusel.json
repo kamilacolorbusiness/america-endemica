@@ -35,11 +35,10 @@
     },
     {
       "tipo": "texto",
-      "foto": "fotos/foto18.jpg",
-      "encuadre": "50% center",
+      "foto": "fotos/foto20.jpg",
       "etiqueta": "Su hogar",
       "texto": "Bosques, zonas agrícolas con árboles y parques urbanos. Anida en huecos de árboles.",
-      "credito": "Foto: Tatiana Svidskaia / iNaturalist (CC BY-NC)"
+      "credito": "Foto: Brayan Morillo / iNaturalist (CC BY-NC)"
     },
     {
       "tipo": "conservacion",

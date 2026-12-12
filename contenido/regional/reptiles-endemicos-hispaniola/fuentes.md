@@ -10,4 +10,4 @@ Estados UICN confirmados vía GBIF: culebra verde LC, lagarto cabezón LC, iguan
 ## Fotos nuevas (12-dic-2026)
 - Culebra verde (portada y slide 2): TOUROULT Julien, CC BY, Cabral (RD) — https://www.inaturalist.org/observations/170525065
 - Iguana rinoceronte, slide 4: Zsombor Károlyi, CC BY-NC, RD — https://www.inaturalist.org/observations/200541997
-- Iguana rinoceronte, portada: madshollensen, CC BY-NC, RD — https://www.inaturalist.org/observations/110230779
+- Iguana rinoceronte, portada: Henry Abreu Dominguez, CC BY-NC — https://www.inaturalist.org/photos/14676066

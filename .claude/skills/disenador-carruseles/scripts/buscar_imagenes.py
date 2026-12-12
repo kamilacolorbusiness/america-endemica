@@ -20,9 +20,13 @@ import time
 import json
 import os
 import re
+import sys
 import urllib.parse
 
 import requests
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import calidad_foto  # noqa: E402
 
 PERMITIR_NC = False
 UA = {"User-Agent": "america-endemica-content/1.0"}
@@ -130,6 +134,9 @@ def hoja_contacto(elegidas, salida, w=360):
         hoja.paste(im, (x, y))
         d.rectangle([x, y, x + 44, y + 30], fill="black")
         d.text((x + 8, y + 8), os.path.basename(elegidas_ok[i]["archivo"])[4:6], fill="white")
+        if "calidad" in elegidas_ok[i]:
+            d.rectangle([x, y + 30, x + 70, y + 54], fill="black")
+            d.text((x + 6, y + 36), f"Q {elegidas_ok[i]['calidad']}", fill="yellow")
     hoja.save(salida, quality=85)
     print("hoja de contacto:", salida)
 
@@ -164,7 +171,7 @@ def main():
     i = 0
     bloqueadas = set()  # fuentes que responden 429: no insistir
     for c in cands:
-        if len(elegidas) >= a.n:
+        if len(elegidas) >= a.n * 2:  # se bajan el doble y se quedan las de mejor calidad
             break
         if c["fuente"] in bloqueadas:
             continue
@@ -197,8 +204,25 @@ def main():
         c["archivo"] = f
         c["credito"] = f"Foto: {c['autor']} / {c['fuente']} ({c['licencia']})"
         c["no_comercial"] = "NC" in (c["licencia"] or "").upper()
+        try:
+            c.update(calidad_foto.medir(f))
+        except Exception:
+            c.update(calidad=0, nitidez=0, fondo_borroso=0)
         elegidas.append(c)
-        print(f"{f}  {c['ancho']}x{c['alto']}  {c['credito']}{'  [NC]' if c['no_comercial'] else ''}{'  [destacada]' if c.get('destacada') else ''}{'' if c['apta_fondo'] else '  [PEQUEÑA: solo para recorte o mosaico]'}")
+    # Prioridad: fotos profesionales (animal nítido, fondo borroso) que cubren la slide sin ampliarse
+    elegidas.sort(key=lambda c: (c["apta_fondo"], c["calidad"]), reverse=True)
+    for c in elegidas[a.n:]:
+        os.remove(c["archivo"])
+    elegidas = elegidas[:a.n]
+    for k, c in enumerate(elegidas, start=1):  # renumerar: foto01 = la mejor
+        nuevo = os.path.join(dest, f"tmp{k:02d}{os.path.splitext(c['archivo'])[1]}")
+        os.rename(c["archivo"], nuevo)
+        c["archivo"] = nuevo
+    for c in elegidas:
+        final = os.path.join(dest, "foto" + os.path.basename(c["archivo"])[3:])
+        os.rename(c["archivo"], final)
+        c["archivo"] = final
+        print(f"{final}  {c['ancho']}x{c['alto']}  calidad {c['calidad']} ({calidad_foto.etiqueta(c)})  {c['credito']}{'  [NC]' if c['no_comercial'] else ''}{'' if c['apta_fondo'] else '  [PEQUEÑA: solo para recorte o mosaico]'}")
     hoja_contacto(elegidas, os.path.join(dest, "hoja_contacto.jpg"))
     json.dump(elegidas, open(os.path.join(dest, "creditos.json"), "w"), ensure_ascii=False, indent=2)
     if not elegidas:
