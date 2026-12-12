@@ -67,8 +67,9 @@ const tituloDoc = (s) => `
 
 const PLANTILLAS = {
   // Una especie: foto a sangre + título en 2 líneas (blanco + amarillo)
-  portada: (s) => `${fondo(s)}
-    <div class="contenido portada-centro">
+  // posicion "arriba": título arriba y velo superior, para fotos con la cabeza en la parte baja
+  portada: (s) => `${fondo(s, s.posicion === 'arriba' ? 'velo-arriba' : 'velo-abajo')}
+    <div class="contenido portada-centro ${s.posicion === 'arriba' ? 'arriba' : ''}">
       ${t(s, 'etiqueta') ? `<div class="etiqueta">${esc(t(s, 'etiqueta'))}</div>` : ''}
       ${tituloDoc(s)}
       ${s.cientifico ? `<p class="cientifico">${esc(s.cientifico)}</p>` : ''}

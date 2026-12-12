@@ -5,25 +5,26 @@
     "es"
   ],
   "handle": "@americaendemica",
-  "no_comercial": true,
+  "no_comercial": false,
   "slides": [
     {
       "tipo": "portada",
-      "foto": "fotos/foto01.jpeg",
-      "encuadre": "center 100%",
+      "foto": "fotos/propia01.jpg",
+      "encuadre": "center",
       "etiqueta": "México · Especie endémica",
       "titulo": "Nunca deja de ser",
       "titulo2": "una larva",
       "cientifico": "Ajolote · Ambystoma mexicanum",
-      "credito": "Foto: fbarry591 / iNaturalist (CC BY-NC)"
+      "credito": "Foto: América Endémica",
+      "posicion": "arriba"
     },
     {
       "tipo": "texto",
-      "foto": "fotos/foto05.jpg",
-      "encuadre": "50% center",
+      "foto": "fotos/xochi02.jpg",
+      "encuadre": "center",
       "etiqueta": "Dato curioso",
       "texto": "Puede regenerar sus patas, su cola y hasta partes de órganos como el corazón. Por eso la ciencia lo estudia en todo el mundo.",
-      "credito": "Foto: carnifex82 / iNaturalist (CC BY-NC-SA)"
+      "credito": "Foto: EmyPheebs / Wikimedia Commons (CC BY-SA 4.0)"
     },
     {
       "tipo": "mapa",
@@ -35,26 +36,26 @@
     },
     {
       "tipo": "texto",
-      "foto": "fotos/foto10.jpg",
-      "encuadre": "0% center",
+      "foto": "fotos/xochi01.jpg",
+      "encuadre": "center 30%",
       "etiqueta": "Su hogar",
-      "texto": "Los canales y chinampas de agua dulce. En libertad es oscuro: los rosados que conoces nacen en acuarios.",
-      "credito": "Foto: Vivian Alderete / iNaturalist (CC BY-NC)"
+      "texto": "Los canales y chinampas de agua dulce. En libertad es oscuro: los blancos y rosados que conoces nacen en acuarios.",
+      "credito": "Foto: EmyPheebs / Wikimedia Commons (CC BY-SA 4.0)"
     },
     {
       "tipo": "conservacion",
-      "foto": "fotos/foto16.jpg",
-      "encuadre": "50% center",
+      "foto": "fotos/xochi03.jpg",
+      "encuadre": "center",
       "estado": "CR",
       "etiqueta": "Estado de conservación",
       "texto": "En peligro crítico. La contaminación, la desecación de los canales, la ciudad y los peces introducidos acaban con él.",
-      "credito": "Foto: Ruben Undheim / Wikimedia Commons (CC BY-SA 2.0)",
+      "credito": "Foto: LBM1948 / Wikimedia Commons (CC BY-SA 4.0)",
       "posicion": "arriba"
     },
     {
       "tipo": "cierre",
-      "foto": "fotos/foto04.jpg",
-      "encuadre": "100% center",
+      "foto": "fotos/propia01.jpg",
+      "encuadre": "center",
       "etiqueta": "Por qué conservarlo",
       "texto": "Si el ajolote vive, el agua de Xochimilco está sana. Cuidarlo es cuidar lo que queda de los antiguos lagos del Valle de México.",
       "cta": [
@@ -62,7 +63,7 @@
         "Compártelo con alguien que ame la naturaleza",
         "Síguenos: una especie nueva cada día"
       ],
-      "credito": "Foto: Ruben Undheim / iNaturalist (CC BY-SA)"
+      "credito": "Foto: América Endémica"
     }
   ]
 }

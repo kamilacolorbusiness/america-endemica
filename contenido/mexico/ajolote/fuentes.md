@@ -6,4 +6,9 @@
 - Neotenia (conserva branquias externas toda la vida) y coloración oscura de los silvestres; los leucísticos/dorados son de cautiverio: AmphibiaWeb (misma ficha).
 - Mapa: registros con coordenadas de GBIF.org (241 registros).
 
-Fotos: ver `fotos/creditos.json`. Post con fotos CC BY-NC (no comercial): revisar antes de lanzar los libros.
+## Fotos (12-dic-2026)
+- Portada y cierre: foto propia de la dueña de la cuenta (América Endémica), ajolote leucístico de acuario. Excepción a la regla de hábitat aprobada por la dueña el 12-dic-2026; el texto aclara que en libertad son oscuros.
+- Dato curioso: EmyPheebs, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Camalotes_peque%C3%B1os_y_enormes_ra%C3%ADces_en_el_agua_del_canal..JPG
+- Su hogar: EmyPheebs, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Lago_del_Conservatorio_Natural_Zona_de_Chinampas.JPG
+- Estado de conservación: LBM1948, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Xochimilco,_canales_18.jpg
+- Todas las fotos permiten uso comercial (propia + CC BY-SA).

@@ -143,3 +143,7 @@ h2 { font-family: var(--f-titulo); font-weight: 900; font-size: 70px; line-heigh
 .firma-info { position: absolute; left: 0; right: 0; bottom: 26px; display: flex; align-items: center; justify-content: center; gap: 14px;
   font-family: var(--f-etiqueta); font-weight: 700; font-size: 26px; letter-spacing: .1em; text-transform: uppercase; color: var(--marron); }
 .firma-info img { width: 66px; height: 66px; border-radius: 50%; border: 3px solid var(--amarillo); background: var(--crema); }
+
+/* Portada con el título arriba (cabeza del animal en la parte baja de la foto) */
+.velo-arriba { position: absolute; inset: 0; background: linear-gradient(0deg, rgba(var(--verde-noche),0) 45%, rgba(var(--verde-noche),.55) 68%, rgba(var(--verde-noche),.93) 100%); }
+.portada-centro.arriba { top: 110px; bottom: auto; }
