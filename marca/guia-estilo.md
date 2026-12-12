@@ -42,3 +42,4 @@ Cercano pero educativo. Frases cortas. Primero la sorpresa (dato curioso), luego
 - La cabeza del animal siempre completa dentro de la slide (nunca cortada por el borde ni por el encuadre).
 - Nunca animales muertos o que lo parezcan; tampoco excrementos, huellas o restos.
 - Portadas de varias especies/países: mosaico de fotos (`portada-lista`) con el rostro de cada animal centrado, sin conteos ni nombres de países.
+- La raya amarilla junto a las etiquetas ("DATO CURIOSO", "POR QUÉ CONSERVARLO"…) **solo va en las portadas** (una a cada lado de la etiqueta). Nunca en las demás slides.
