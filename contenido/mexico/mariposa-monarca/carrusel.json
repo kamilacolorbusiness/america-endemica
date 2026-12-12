@@ -1,0 +1,67 @@
+{
+  "especie": "Mariposa monarca",
+  "pais": "México",
+  "idiomas": [
+    "es"
+  ],
+  "handle": "@americaendemica",
+  "no_comercial": true,
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "fotos/foto02.jpg",
+      "encuadre": "75% center",
+      "etiqueta": "México · Especie nativa",
+      "titulo": "Viaja miles de kilómetros",
+      "titulo2": "para pasar el invierno aquí",
+      "cientifico": "Mariposa monarca · Danaus plexippus",
+      "credito": "Foto: Terence Gui / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "texto",
+      "foto": "fotos/foto24.jpg",
+      "encuadre": "50% center",
+      "etiqueta": "Dato curioso",
+      "texto": "Las que llegan a México son una «súper generación»: viven hasta 8 o 9 meses. Sus padres y abuelos vivieron solo unas semanas.",
+      "credito": "Foto: Vivian / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "mapa",
+      "mapa": "mapa.svg",
+      "etiqueta": "Dónde pasa el invierno",
+      "titulo": "Michoacán y Edomex",
+      "texto": "Llega desde Canadá y Estados Unidos a los bosques de oyamel de la Reserva de la Biosfera Mariposa Monarca.",
+      "credito": "Ubicación según registros de GBIF.org"
+    },
+    {
+      "tipo": "texto",
+      "foto": "fotos/foto20.jpg",
+      "encuadre": "40% center",
+      "etiqueta": "Su hogar de invierno",
+      "texto": "Millones se agrupan en racimos sobre los oyameles, en lo alto de las montañas, de noviembre a marzo.",
+      "credito": "Foto: James Adney Zehr / iNaturalist (CC0)"
+    },
+    {
+      "tipo": "conservacion",
+      "foto": "fotos/foto23.jpeg",
+      "encuadre": "50% center",
+      "estado": "VU",
+      "etiqueta": "Estado de conservación",
+      "texto": "La monarca migratoria es Vulnerable. La tala del bosque, la pérdida del algodoncillo del que comen sus orugas y el clima la amenazan.",
+      "credito": "Foto: Adrian Romo / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "cierre",
+      "foto": "fotos/foto05.jpg",
+      "encuadre": "55% center",
+      "etiqueta": "Por qué conservarla",
+      "texto": "Une a tres países con su viaje y poliniza flores en su camino. Cuidar el bosque y plantar algodoncillo nativo la ayuda.",
+      "cta": [
+        "Guarda este post",
+        "Compártelo con alguien que ame la naturaleza",
+        "Síguenos: una especie nueva cada día"
+      ],
+      "credito": "Foto: vogelbild / iNaturalist (CC BY-NC)"
+    }
+  ]
+}

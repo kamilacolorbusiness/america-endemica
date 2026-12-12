@@ -1,0 +1,67 @@
+{
+  "especie": "Nochebuena",
+  "pais": "México",
+  "idiomas": [
+    "es"
+  ],
+  "handle": "@americaendemica",
+  "no_comercial": true,
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "fotos/foto04.jpg",
+      "encuadre": "center 30%",
+      "etiqueta": "México · Especie nativa",
+      "titulo": "La flor de Navidad",
+      "titulo2": "nació en México",
+      "cientifico": "Nochebuena · Euphorbia pulcherrima",
+      "credito": "Foto: Maci_Paci / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "texto",
+      "foto": "fotos/foto02.jpg",
+      "encuadre": "center 40%",
+      "etiqueta": "Dato curioso",
+      "texto": "Lo rojo no son pétalos: son hojas de colores llamadas brácteas. Sus flores verdaderas son los botoncitos amarillos del centro.",
+      "credito": "Foto: zacsf / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "mapa",
+      "mapa": "mapa.svg",
+      "etiqueta": "Dónde vive",
+      "titulo": "Silvestre en el Pacífico",
+      "texto": "Crece de forma natural en bosques tropicales de México, como en Guerrero, Morelos y Chiapas.",
+      "credito": "Ubicación según registros de GBIF.org"
+    },
+    {
+      "tipo": "texto",
+      "foto": "fotos/foto09.jpeg",
+      "encuadre": "35% center",
+      "etiqueta": "Su hogar",
+      "texto": "En libertad es un arbusto alto que vive en barrancas húmedas y sombreadas de los bosques tropicales.",
+      "credito": "Foto: nmoorhatch / iNaturalist (CC BY)"
+    },
+    {
+      "tipo": "conservacion",
+      "foto": "fotos/foto03.jpg",
+      "encuadre": "center 40%",
+      "estado": "LC",
+      "etiqueta": "Estado de conservación",
+      "texto": "No está amenazada, pero solo el 30 % de sus poblaciones silvestres está en áreas protegidas. La deforestación las pone en riesgo.",
+      "credito": "Foto: Dennis Rios / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "cierre",
+      "foto": "fotos/foto11.jpeg",
+      "encuadre": "center 40%",
+      "etiqueta": "Por qué conservarla",
+      "texto": "Sus poblaciones silvestres guardan la diversidad genética de la planta que hoy adorna casas en todo el mundo.",
+      "cta": [
+        "Guarda este post",
+        "Compártelo con alguien que ame la naturaleza",
+        "Síguenos: una especie nueva cada día"
+      ],
+      "credito": "Foto: reyyyna / iNaturalist (CC BY-NC)"
+    }
+  ]
+}

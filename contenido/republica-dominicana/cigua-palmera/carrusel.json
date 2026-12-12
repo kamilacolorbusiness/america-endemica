@@ -1,0 +1,67 @@
+{
+  "especie": "Cigua palmera",
+  "pais": "República Dominicana",
+  "idiomas": [
+    "es"
+  ],
+  "handle": "@americaendemica",
+  "no_comercial": true,
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "fotos/foto11.jpg",
+      "encuadre": "center 20%",
+      "etiqueta": "Rep. Dominicana/La Hispaniola · Endémica",
+      "titulo": "El ave nacional que vive",
+      "titulo2": "en edificios de ramas",
+      "cientifico": "Cigua palmera · Dulus dominicus",
+      "credito": "Foto: Aitor / iNaturalist (CC BY)"
+    },
+    {
+      "tipo": "texto",
+      "foto": "fotos/foto02.jpeg",
+      "encuadre": "50% center",
+      "etiqueta": "Dato curioso",
+      "texto": "Varias parejas construyen juntas un gran nido en la palma real. Cada una tiene su propio cuarto y su propia entrada.",
+      "credito": "Foto: Andrew Block / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "mapa",
+      "mapa": "mapa.svg",
+      "etiqueta": "Dónde vive",
+      "titulo": "Solo en La Hispaniola",
+      "texto": "Vive en toda la isla, en República Dominicana y Haití, y en islas cercanas como Saona.",
+      "credito": "Ubicación según registros de GBIF.org"
+    },
+    {
+      "tipo": "texto",
+      "foto": "fotos/foto07.jpeg",
+      "encuadre": "55% center",
+      "etiqueta": "Su hogar",
+      "texto": "Zonas abiertas con palmas: sabanas, campos, parques y hasta las ciudades. Come frutos y flores.",
+      "credito": "Foto: Annie Bélair / iNaturalist (CC BY)"
+    },
+    {
+      "tipo": "conservacion",
+      "foto": "fotos/foto01.jpeg",
+      "encuadre": "45% center",
+      "estado": "LC",
+      "etiqueta": "Estado de conservación",
+      "texto": "Hoy es común, pero depende de las palmas reales para anidar. Si se talan las palmas, se queda sin casa.",
+      "credito": "Foto: Martingloor / iNaturalist (CC BY-SA)"
+    },
+    {
+      "tipo": "cierre",
+      "foto": "fotos/foto05.png",
+      "encuadre": "55% center",
+      "etiqueta": "Por qué conservarla",
+      "texto": "Es tan única que forma sola una familia de aves. Y es el ave nacional dominicana: cuidarla es cuidar nuestra identidad.",
+      "cta": [
+        "Guarda este post",
+        "Compártelo con alguien que ame la naturaleza",
+        "Síguenos: una especie nueva cada día"
+      ],
+      "credito": "Foto: Pedro Genaro Rodriguez / iNaturalist (CC BY-NC)"
+    }
+  ]
+}

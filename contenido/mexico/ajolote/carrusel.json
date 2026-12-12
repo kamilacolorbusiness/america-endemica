@@ -1,0 +1,67 @@
+{
+  "especie": "Ajolote",
+  "pais": "México",
+  "idiomas": [
+    "es"
+  ],
+  "handle": "@americaendemica",
+  "no_comercial": true,
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "fotos/foto01.jpeg",
+      "encuadre": "center 100%",
+      "etiqueta": "México · Especie endémica",
+      "titulo": "Nunca deja de ser",
+      "titulo2": "una larva",
+      "cientifico": "Ajolote · Ambystoma mexicanum",
+      "credito": "Foto: fbarry591 / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "texto",
+      "foto": "fotos/foto05.jpg",
+      "encuadre": "50% center",
+      "etiqueta": "Dato curioso",
+      "texto": "Puede regenerar sus patas, su cola y hasta partes de órganos como el corazón. Por eso la ciencia lo estudia en todo el mundo.",
+      "credito": "Foto: carnifex82 / iNaturalist (CC BY-NC-SA)"
+    },
+    {
+      "tipo": "mapa",
+      "mapa": "mapa.svg",
+      "etiqueta": "Dónde vive",
+      "titulo": "Solo en Xochimilco",
+      "texto": "En libertad solo sobrevive en los canales de Xochimilco y Chalco, en la Ciudad de México.",
+      "credito": "Ubicación según registros de GBIF.org"
+    },
+    {
+      "tipo": "texto",
+      "foto": "fotos/foto10.jpg",
+      "encuadre": "0% center",
+      "etiqueta": "Su hogar",
+      "texto": "Los canales y chinampas de agua dulce. En libertad es oscuro: los rosados que conoces nacen en acuarios.",
+      "credito": "Foto: Vivian Alderete / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "conservacion",
+      "foto": "fotos/foto03.jpg",
+      "encuadre": "45% center",
+      "estado": "CR",
+      "etiqueta": "Estado de conservación",
+      "texto": "En peligro crítico. La contaminación, la desecación de los canales, la ciudad y los peces introducidos acaban con él.",
+      "credito": "Foto: makitani / iNaturalist (CC BY-NC-SA)"
+    },
+    {
+      "tipo": "cierre",
+      "foto": "fotos/foto04.jpg",
+      "encuadre": "100% center",
+      "etiqueta": "Por qué conservarlo",
+      "texto": "Si el ajolote vive, el agua de Xochimilco está sana. Cuidarlo es cuidar lo que queda de los antiguos lagos del Valle de México.",
+      "cta": [
+        "Guarda este post",
+        "Compártelo con alguien que ame la naturaleza",
+        "Síguenos: una especie nueva cada día"
+      ],
+      "credito": "Foto: Ruben Undheim / iNaturalist (CC BY-SA)"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "especie": "Cotorra de La Hispaniola",
+  "pais": "República Dominicana",
+  "idiomas": [
+    "es"
+  ],
+  "handle": "@americaendemica",
+  "no_comercial": true,
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "fotos/foto13.jpg",
+      "encuadre": "center 0%",
+      "etiqueta": "Rep. Dominicana/La Hispaniola · Endémica",
+      "titulo": "Su mayor amenaza",
+      "titulo2": "es terminar en una jaula",
+      "cientifico": "Cotorra · Amazona ventralis",
+      "credito": "Foto: jimburger / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "texto",
+      "foto": "fotos/foto04.png",
+      "encuadre": "50% center",
+      "etiqueta": "Dato curioso",
+      "texto": "Al abrir las alas luce plumas de un azul intenso. Y hoy es cada vez más fácil verla en parques de Santo Domingo.",
+      "credito": "Foto: Pedro Genaro Rodriguez / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "mapa",
+      "mapa": "mapa.svg",
+      "etiqueta": "Dónde vive",
+      "titulo": "Solo en La Hispaniola",
+      "texto": "En República Dominicana, Haití y sus islas cercanas.",
+      "credito": "Ubicación según registros de GBIF.org"
+    },
+    {
+      "tipo": "texto",
+      "foto": "fotos/foto18.jpg",
+      "encuadre": "50% center",
+      "etiqueta": "Su hogar",
+      "texto": "Bosques, zonas agrícolas con árboles y parques urbanos. Anida en huecos de árboles.",
+      "credito": "Foto: Tatiana Svidskaia / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "conservacion",
+      "foto": "fotos/foto24.jpg",
+      "encuadre": "50% center",
+      "estado": "VU",
+      "etiqueta": "Estado de conservación",
+      "texto": "La captura para venderla como mascota, el robo de pichones (que destruye los nidos) y la tala reducen sus poblaciones.",
+      "credito": "Foto: Tatiana Svidskaia / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "cierre",
+      "foto": "fotos/foto23.jpg",
+      "encuadre": "center 30%",
+      "etiqueta": "Por qué conservarla",
+      "texto": "Cada cotorra en una jaula es una menos en el bosque. No la compres ni la tengas como mascota: su lugar es volar libre.",
+      "cta": [
+        "Guarda este post",
+        "Compártelo con alguien que ame la naturaleza",
+        "Síguenos: una especie nueva cada día"
+      ],
+      "credito": "Foto: Pedro Genaro Rodriguez / iNaturalist (CC BY-NC)"
+    }
+  ]
+}

@@ -13,6 +13,10 @@ Licencias NC (no comercial) se excluyen: la cuenta promocionará libros, así qu
 es uso comercial.
 """
 import argparse
+import glob
+import html
+import io
+import time
 import json
 import os
 import re
@@ -75,17 +79,21 @@ def inaturalist(nombre, n):
 def commons(nombre, n):
     r = requests.get("https://commons.wikimedia.org/w/api.php", headers=UA, timeout=30, params={
         "action": "query", "format": "json", "generator": "search", "gsrsearch": f"{nombre} filetype:bitmap",
-        "gsrnamespace": 6, "gsrlimit": 30, "prop": "imageinfo", "iiprop": "url|size|extmetadata"}).json()
+        "gsrnamespace": 6, "gsrlimit": 30, "prop": "imageinfo", "iiprop": "url|size|extmetadata",
+        "iiurlwidth": 3000}).json()
     out = []
     for pg in (r.get("query", {}).get("pages") or {}).values():
         ii = pg["imageinfo"][0]
         md = ii.get("extmetadata", {})
         lic = (md.get("LicenseShortName", {}).get("value") or "").lower()
+        if ii.get("thumbwidth"):
+            ii["width"], ii["height"] = ii["thumbwidth"], ii["thumbheight"]
         if "nc" in lic or not any(k in lic for k in ("cc0", "cc by", "public domain", "pd")):
             continue
-        autor = re.sub("<[^>]+>", "", md.get("Artist", {}).get("value", "")).strip()
+        autor = html.unescape(re.sub("<[^>]+>", "", md.get("Artist", {}).get("value", ""))).strip()
         out.append({
-            "fuente": "Wikimedia Commons", "url": ii["url"], "ancho": ii.get("width"), "alto": ii.get("height"),
+            # Miniatura grande (≤3000 px): Wikimedia limita mucho la descarga de originales (error 429).
+            "fuente": "Wikimedia Commons", "url": ii.get("thumburl") or ii["url"], "ancho": ii.get("width"), "alto": ii.get("height"),
             "autor": autor or "desconocido", "licencia": md.get("LicenseShortName", {}).get("value"),
             "enlace": ii.get("descriptionurl"), "favoritos": 0, "titulo": pg.get("title"),
         })
@@ -102,12 +110,13 @@ def puntuar(c):
 def hoja_contacto(elegidas, salida, w=360):
     """Miniaturas numeradas para revisar visualmente las fotos antes de elegir."""
     from PIL import Image, ImageDraw
-    ims = []
+    ims, elegidas_ok = [], []
     for c in elegidas:
         try:
             im = Image.open(c["archivo"]).convert("RGB")
             im.thumbnail((w, w))
             ims.append(im)
+            elegidas_ok.append(c)
         except OSError:
             pass
     if not ims:
@@ -120,7 +129,7 @@ def hoja_contacto(elegidas, salida, w=360):
         x, y = (i % cols) * w, (i // cols) * w
         hoja.paste(im, (x, y))
         d.rectangle([x, y, x + 44, y + 30], fill="black")
-        d.text((x + 8, y + 8), f"{i + 1:02d}", fill="white")
+        d.text((x + 8, y + 8), os.path.basename(elegidas_ok[i]["archivo"])[4:6], fill="white")
     hoja.save(salida, quality=85)
     print("hoja de contacto:", salida)
 
@@ -148,16 +157,43 @@ def main():
     cands.sort(key=lambda c: (c["apta_fondo"], puntuar(c)), reverse=True)
     dest = os.path.join(a.carpeta, "fotos")
     os.makedirs(dest, exist_ok=True)
+    for viejo in glob.glob(os.path.join(dest, "foto*")):  # no mezclar con búsquedas anteriores
+        os.remove(viejo)
+    from PIL import Image
     elegidas = []
-    for i, c in enumerate(cands[: a.n], 1):
-        ext = os.path.splitext(urllib.parse.urlparse(c["url"]).path)[1].lower() or ".jpg"
-        f = os.path.join(dest, f"foto{i:02d}{ext}")
-        try:
-            data = requests.get(c["url"], headers=UA, timeout=60).content
-            open(f, "wb").write(data)
-        except requests.RequestException as e:
-            print("  fallo al descargar", c["url"], e)
+    i = 0
+    bloqueadas = set()  # fuentes que responden 429: no insistir
+    for c in cands:
+        if len(elegidas) >= a.n:
+            break
+        if c["fuente"] in bloqueadas:
             continue
+        ext = os.path.splitext(urllib.parse.urlparse(c["url"]).path)[1].lower() or ".jpg"
+        data = None
+        r = None
+        for espera in (0, 5):
+            time.sleep(espera)
+            try:
+                r = requests.get(c["url"], headers=UA, timeout=60)
+            except requests.RequestException:
+                continue
+            if r.status_code == 200:
+                data = r.content
+                break
+            if r.status_code != 429:
+                break
+        else:
+            if r is not None and r.status_code == 429:
+                bloqueadas.add(c["fuente"])
+                print(f"  {c['fuente']} limita las descargas (429): se omite en esta búsqueda")
+        try:
+            Image.open(io.BytesIO(data or b"")).verify()  # descarta páginas de error guardadas como .jpg
+        except Exception:
+            print("  no se pudo descargar (o no es imagen):", c["url"][:100])
+            continue
+        i += 1
+        f = os.path.join(dest, f"foto{i:02d}{ext}")
+        open(f, "wb").write(data)
         c["archivo"] = f
         c["credito"] = f"Foto: {c['autor']} / {c['fuente']} ({c['licencia']})"
         c["no_comercial"] = "NC" in (c["licencia"] or "").upper()
