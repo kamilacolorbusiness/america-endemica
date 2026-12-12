@@ -31,6 +31,7 @@ Cada publicación muestra: la especie, el país, su ecosistema, un dato curioso 
 5. `optimizador-perfil` → bio, destacados, captions y hashtags → `marca/perfil.md`, `caption.md` de cada post
 6. `publicador-instagram` → publica 2 veces al día desde `publicacion/cola.csv`
 7. `community-manager` → responde comentarios y DMs, prepara la interacción con otras cuentas
+8. `crecimiento-seguidores` → evalúa cuentas afines (API, solo lectura), prepara a diario dónde comentar a mano, colaboraciones y métricas de calidad → `comunidad/`
 
 ## Archivos de marca
 - `marca/guia-estilo.md` — tipografías, colores, tono de voz (la escribe el diseñador a partir de las referencias).

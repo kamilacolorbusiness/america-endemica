@@ -24,6 +24,8 @@ Uso por línea de comandos:
   python3 herramientas/ig_api.py enviar-dm IGSID "texto"
   python3 herramientas/ig_api.py limite
   python3 herramientas/ig_api.py insights MEDIA_ID
+  python3 herramientas/ig_api.py descubrir USUARIO [n_posts]   (solo cuentas Business/Creador)
+  python3 herramientas/ig_api.py insights-cuenta
 """
 import json
 import os
@@ -167,6 +169,33 @@ def insights_post(media_id):
     return _req("GET", f"{media_id}/insights", metric="reach,likes,comments,saved,shares,total_interactions")
 
 
+def descubrir(usuario, n=12):
+    """Datos públicos de otra cuenta Business/Creador (business_discovery). Solo lectura."""
+    usuario = usuario.lstrip("@")
+    campos = (f"business_discovery.username({usuario}){{username,name,biography,website,followers_count,"
+              f"follows_count,media_count,media.limit({n}){{id,caption,media_type,permalink,timestamp,"
+              f"like_count,comments_count}}}}")
+    return _req("GET", user_id(), fields=campos)["business_discovery"]
+
+
+def insights_cuenta():
+    """Métricas diarias de nuestra cuenta (últimas 24 h) + totales actuales."""
+    out = {k: v for k, v in yo().items() if k in ("followers_count", "follows_count", "media_count")}
+    for m in ("reach", "profile_views", "accounts_engaged", "follows_and_unfollows", "website_clicks"):
+        try:
+            d = _req("GET", f"{user_id()}/insights", metric=m, period="day", metric_type="total_value")
+            for item in d.get("data", []):
+                tv = item.get("total_value", {})
+                if tv.get("breakdowns"):
+                    for b in tv["breakdowns"]:
+                        for r in b.get("results", []):
+                            out[f"{m}_{'_'.join(r.get('dimension_values', []))}".lower()] = r.get("value")
+                out[m] = tv.get("value")
+        except IGError:
+            out[m] = None
+    return out
+
+
 def _cli():
     a = sys.argv[1:]
     if not a:
@@ -187,6 +216,8 @@ def _cli():
         "enviar-dm": lambda: enviar_dm(args[0], args[1]),
         "limite": lambda: limite_publicacion(),
         "insights": lambda: insights_post(args[0]),
+        "descubrir": lambda: descubrir(args[0], int(args[1]) if len(args) > 1 else 12),
+        "insights-cuenta": lambda: insights_cuenta(),
     }
     if cmd not in acciones:
         sys.exit(f"comando desconocido: {cmd}\n{__doc__}")

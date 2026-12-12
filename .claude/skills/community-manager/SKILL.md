@@ -28,6 +28,8 @@ Herramientas: `herramientas/ig_api.py` (`posts`, `comentarios`, `responder-comen
 4. Nunca pedir datos personales ni prometer nada en nombre de la cuenta.
 
 ## 3. Crecimiento orgánico: a quién seguir y cómo interactuar (manual)
+> La estrategia completa de crecimiento (evaluación de cuentas con la API, oportunidades diarias, colaboraciones y métricas de calidad) está en la skill `crecimiento-seguidores`. Esta sección es el resumen.
+
 Cada lunes escribir `comunidad/plan-interaccion-semana.md` con:
 - **15–20 cuentas para seguir e interactuar** (verificar por búsqueda web que existen y están activas): instituciones (CONABIO, CONANP, ministerios de ambiente, jardines botánicos, museos de historia natural), ONGs de conservación, divulgadores científicos hispanohablantes, fotógrafos de naturaleza de los países que estamos publicando, cuentas de educación infantil y homeschooling (público de los libros para colorear), cuentas de turismo de naturaleza.
 - **Por qué** cada una (comparte público con nosotros) y **cómo** interactuar: 5–10 comentarios al día con valor (un dato extra, una pregunta genuina; nada de "nice pic"), responder historias, mencionar a las instituciones en posts de sus especies, proponer colaboraciones (posts en colaboración, "collab").
