@@ -39,7 +39,7 @@ En slides bilingües el segundo idioma aparece debajo, más pequeño (lo hace la
    - Cifras y afirmaciones solo si están verificadas (con fuente en `fuentes.md`).
    - Categoría correcta en la etiqueta de portada: "Especie endémica", "Especie nativa" o "Especie emblemática" (+ "flor/ave/árbol nacional" si aplica).
 4. **Render**: `node .claude/skills/disenador-carruseles/scripts/render.mjs contenido/<post>` → `slides/01.jpg…`. Vista previa: `python3 herramientas/vista_previa.py contenido/<post>` y **revisarla visualmente** (abrir con Read): texto legible sobre la foto, nada tapado, sin cortes raros. Ajustar `encuadre` (p. ej. `"30% center"`) o `posicion` (`"arriba"`, `"centro"`) y volver a renderizar.
-5. **Caption**: escribir `caption.md` con la skill `optimizador-perfil` (o siguiendo su guía): gancho, 2–4 párrafos cortos, pregunta para comentarios, créditos de fotos, fuentes y hashtags.
+5. **Caption**: escribir `caption.md` con la skill `optimizador-perfil` (o siguiendo su guía): gancho, 2–4 párrafos cortos, pregunta para comentarios, fuentes y hashtags. **Nunca poner los créditos de las fotos en el caption**: van solo en cada slide.
 6. Dejar `fuentes.md` (fuentes de cada dato) y añadir el post a `publicacion/cola.csv` con estado `borrador` (ver skill `publicador-instagram`).
 
 ## Formatos

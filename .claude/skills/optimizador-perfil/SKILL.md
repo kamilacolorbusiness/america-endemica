@@ -25,7 +25,7 @@ Estructura:
 3. **Pregunta para comentar** ("¿Lo conocías?", "¿Qué otra especie de tu país quieres ver?").
 4. CTA: "Guárdalo y compártelo con alguien que ame la naturaleza 💚".
 5. Bilingüe según el país (ver tabla de idiomas en `disenador-carruseles`): bloque en español, línea separadora `—`, bloque 🇺🇸/EN o 🇧🇷/PT.
-6. **Créditos**: `📸 Fotos: Autor1 (CC BY-NC), Autor2 (CC BY) vía iNaturalist`.
+6. **Sin créditos de fotos en el caption** (decisión de la dueña): el autor y la licencia de cada foto van solo en la slide donde aparece la foto (y en `fuentes.md`).
 7. **Fuentes**: `📚 Fuentes: UICN, CONANP` (cortas).
 8. **Hashtags**: 3–5 al final, específicos y relevantes (Instagram recomienda pocos y relevantes): 1 de la especie (#teporingo), 1 del país (#faunamexicana / #faunadominicana), 1–2 del nicho (#especiesendemicas #biodiversidad), 1 de marca (#AmericaEndemica). Rotar; no repetir el mismo bloque en todos los posts.
 9. SEO: incluir nombre común, nombre científico y país en texto normal (Instagram indexa el caption).

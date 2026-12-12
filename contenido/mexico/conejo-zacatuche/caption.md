@@ -9,7 +9,6 @@ Hoy está En Peligro de extinción 🔴 Los incendios, el pastoreo, la tala y el
 ¿Lo conocías? Cuéntanos en los comentarios 👇
 Guárdalo y compártelo con alguien que ame la naturaleza 💚
 
-📸 Fotos: Annabelle Watts, Julio Cesar Torres Gomez, Mario Castañeda, Bienes Comunales de San Miguel Topilejo vía iNaturalist (CC BY-NC) y Juan Cruzado Cortés (CC BY-SA)
 📚 Fuentes: UICN, CONANP (PACE Zacatuche), SEMARNAT (NOM-059)
 
 #teporingo #faunamexicana #especiesendemicas #biodiversidad #AmericaEndemica

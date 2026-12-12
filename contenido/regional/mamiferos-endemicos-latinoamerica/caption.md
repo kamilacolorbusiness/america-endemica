@@ -13,7 +13,6 @@ Si una especie endémica desaparece de su hogar, desaparece del planeta para sie
 Cuéntanos en los comentarios: ¿qué mamífero único de tu país quieres ver aquí? 👇
 Guárdalo y compártelo con alguien que ame la naturaleza.
 
-📸 Fotos vía iNaturalist: Annabelle Watts, Rich Hoyer, CARLOS VELAZCO, Royle Safaris, Cathy Pasterczyk, Amiel Hopkins (licencias CC)
 📚 Fuentes: UICN, CONANP, Durrell Wildlife Conservation Trust
 
 #mamiferos #especiesendemicas #faunalatinoamericana #biodiversidad #AmericaEndemica

@@ -38,7 +38,7 @@ Cada publicación muestra: la especie, el país, su ecosistema, un dato curioso 
 - `marca/perfil.md` — bio, nombre, destacados, hashtags base.
 
 ## Reglas del proyecto
-- **Fotos:** preferir CC0 / CC BY / CC BY-SA (iNaturalist, Wikimedia Commons, GBIF). Se admite CC BY-NC mientras la cuenta no venda nada (marcar el post). Fotos de Google solo si la página de origen indica una licencia reutilizable o hay permiso del autor. Siempre acreditar al autor en el carrusel y en el caption.
+- **Fotos:** preferir CC0 / CC BY / CC BY-SA (iNaturalist, Wikimedia Commons, GBIF). Se admite CC BY-NC mientras la cuenta no venda nada (marcar el post). Fotos de Google solo si la página de origen indica una licencia reutilizable o hay permiso del autor. Siempre acreditar al autor en la slide donde aparece su foto (y en `fuentes.md`). **Nunca poner los créditos de las fotos en el caption.**
 - **Datos:** no publicar una especie cuyo endemismo o dato curioso no esté verificado con al menos una fuente institucional o científica.
 - **Idioma:** español como idioma principal; el `Fun Fact (English)` puede ir en el caption para alcance internacional.
 - **Credenciales:** los tokens de Instagram/Meta van en variables de entorno o en los secretos del entorno, nunca en archivos del proyecto.
