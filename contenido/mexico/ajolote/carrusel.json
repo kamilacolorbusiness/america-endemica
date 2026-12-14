@@ -1,0 +1,66 @@
+{
+  "especie": "Ajolote",
+  "pais": "México",
+  "idiomas": [
+    "es"
+  ],
+  "handle": "@americaendemica",
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "fotos/foto01.jpeg",
+      "cara": "50,58",
+      "etiqueta": "México · Especie endémica",
+      "titulo": "El anfibio que puede",
+      "titulo2": "regenerar su cuerpo",
+      "cientifico": "Ajolote · Ambystoma mexicanum",
+      "credito": "Foto: fbarry591 / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "texto",
+      "foto": "fotos/foto04.jpg",
+      "etiqueta": "Dato curioso",
+      "texto": "Puede regenerar sus patas, su cola y hasta partes de su corazón y de su cerebro.",
+      "credito": "Foto: Ruben Undheim / iNaturalist (CC BY-SA)",
+      "encuadre": "92% center"
+    },
+    {
+      "tipo": "mapa",
+      "mapa": "mapa.svg",
+      "etiqueta": "Dónde vive",
+      "titulo": "Solo en Xochimilco",
+      "texto": "En los canales de Xochimilco, al sur de la Ciudad de México. El lago de Chalco, su otro hogar, fue desecado.",
+      "credito": "Ubicación según registros de GBIF.org"
+    },
+    {
+      "tipo": "texto",
+      "foto": "fotos/foto09.jpg",
+      "etiqueta": "Su hogar",
+      "texto": "Canales y chinampas de agua dulce. Respira con las branquias en forma de plumas que tiene a los lados de la cabeza.",
+      "credito": "Foto: F. Gual-Suarez / iNaturalist (CC BY-NC)",
+      "encuadre": "center"
+    },
+    {
+      "tipo": "conservacion",
+      "foto": "fotos/foto03.jpg",
+      "estado": "CR",
+      "etiqueta": "Estado de conservación",
+      "texto": "La contaminación del agua, los peces introducidos como la tilapia y el crecimiento de la ciudad lo tienen al borde de la extinción.",
+      "credito": "Foto: makitani / iNaturalist (CC BY-NC-SA)",
+      "encuadre": "48% center"
+    },
+    {
+      "tipo": "cierre",
+      "foto": "fotos/foto01.jpeg",
+      "etiqueta": "Por qué conservarlo",
+      "texto": "Si recuperamos los canales y las chinampas de Xochimilco, el ajolote puede volver a prosperar.",
+      "cta": [
+        "Guarda este post",
+        "Compártelo con alguien que ame la naturaleza",
+        "Síguenos: una especie nueva cada día"
+      ],
+      "credito": "Foto: fbarry591 / iNaturalist (CC BY-NC)",
+      "encuadre": "50% 35%"
+    }
+  ]
+}

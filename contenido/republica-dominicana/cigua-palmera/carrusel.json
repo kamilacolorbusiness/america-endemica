@@ -1,0 +1,66 @@
+{
+  "especie": "Cigua palmera",
+  "pais": "República Dominicana/La Hispaniola",
+  "idiomas": [
+    "es"
+  ],
+  "handle": "@americaendemica",
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "fotos/foto01.jpeg",
+      "encuadre": "65% center",
+      "etiqueta": "República Dominicana/La Hispaniola",
+      "titulo": "El ave nacional que",
+      "titulo2": "vive en condominio",
+      "cientifico": "Especie endémica · Cigua palmera · Dulus dominicus",
+      "credito": "Foto: Martingloor / iNaturalist (CC BY-SA)"
+    },
+    {
+      "tipo": "texto",
+      "foto": "fotos/foto02.jpeg",
+      "encuadre": "50% center",
+      "etiqueta": "Dato curioso",
+      "texto": "Construye nidos gigantes de ramitas en las palmas. Cada pareja tiene su propia cámara y su propia entrada, como un condominio.",
+      "credito": "Foto: Andrew Block / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "mapa",
+      "mapa": "mapa.svg",
+      "etiqueta": "Dónde vive",
+      "titulo": "Única en el mundo",
+      "texto": "Vive en toda República Dominicana/La Hispaniola, desde la costa hasta las montañas, y en ningún otro lugar del planeta.",
+      "credito": "Ubicación según registros de GBIF.org"
+    },
+    {
+      "tipo": "texto",
+      "foto": "fotos/foto19.jpeg",
+      "encuadre": "40% center",
+      "etiqueta": "Su hogar",
+      "texto": "Bosques, campos, parques y ciudades, casi siempre cerca de las palmas reales, donde anida y descansa.",
+      "credito": "Foto: Annie Bélair / iNaturalist (CC BY)"
+    },
+    {
+      "tipo": "conservacion",
+      "foto": "fotos/foto08.jpg",
+      "encuadre": "60% center",
+      "estado": "LC",
+      "etiqueta": "Estado de conservación",
+      "texto": "Por ahora es común, pero depende de las palmas para anidar: si desaparecen las palmas, pierde su hogar.",
+      "credito": "Foto: Aitor / iNaturalist (CC BY)"
+    },
+    {
+      "tipo": "cierre",
+      "foto": "fotos/foto21.jpg",
+      "encuadre": "50% 10%",
+      "etiqueta": "Por qué conservarla",
+      "texto": "Cuidar las palmas reales es cuidar el hogar de nuestra ave nacional.",
+      "cta": [
+        "Guarda este post",
+        "Compártelo con alguien que ame la naturaleza",
+        "Síguenos: una especie nueva cada día"
+      ],
+      "credito": "Foto: Frances Tackaberry / iNaturalist (CC BY-NC)"
+    }
+  ]
+}
