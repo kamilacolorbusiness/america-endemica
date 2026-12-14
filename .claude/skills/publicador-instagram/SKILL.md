@@ -12,6 +12,10 @@ Archivos:
 - Script: `.claude/skills/publicador-instagram/scripts/publicar_siguiente.py` (usa `herramientas/ig_api.py`)
 - Requisitos de conexión: `docs/guia-conexion-instagram.md`
 
+## Calendario y antelación (regla de la dueña)
+- Cada día, una tarea programada genera los **2 carruseles de dentro de 2 días** (10:00 y 18:00 MT), los deja en `borrador` en la cola y envía a la dueña una notificación (SendUserFile con `status: proactive`) con la vista previa de cada uno y su caption, para que los apruebe o pida cambios.
+- Las tareas de las 10:00 y 18:00 MT publican solo posts `aprobado` cuya hora ya llegó. Si a esa hora el post sigue en `borrador`, no se publica y se le recuerda a la dueña que está pendiente de revisión.
+
 ## Estados
 `borrador` → (aprobación) → `aprobado` → `publicado` | `error`
 
