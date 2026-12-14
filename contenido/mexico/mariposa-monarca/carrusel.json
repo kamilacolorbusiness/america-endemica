@@ -1,0 +1,66 @@
+{
+  "especie": "Mariposa monarca",
+  "pais": "México",
+  "idiomas": [
+    "es"
+  ],
+  "handle": "@americaendemica",
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "fotos/foto01.jpg",
+      "encuadre": "50% center",
+      "etiqueta": "México",
+      "titulo": "La mariposa que viaja",
+      "titulo2": "hasta 4,000 km",
+      "cientifico": "Especie nativa · Mariposa monarca · Danaus plexippus",
+      "credito": "Foto: Virginia Rivers / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "texto",
+      "foto": "fotos/foto03.jpg",
+      "encuadre": "60% center",
+      "etiqueta": "Dato curioso",
+      "texto": "Cada otoño viaja desde Canadá y Estados Unidos hasta México, guiándose por el sol y el campo magnético de la Tierra.",
+      "credito": "Foto: vogelbild / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "mapa",
+      "mapa": "mapa.svg",
+      "etiqueta": "Dónde pasa el invierno",
+      "titulo": "Su destino: México",
+      "texto": "Millones de monarcas llegan cada invierno a las montañas de Michoacán y el Estado de México.",
+      "credito": "Ubicación según registros de GBIF.org"
+    },
+    {
+      "tipo": "texto",
+      "foto": "fotos/foto13.jpeg",
+      "encuadre": "50% center",
+      "etiqueta": "Su hogar",
+      "texto": "Los bosques de oyamel, donde se agrupan por miles en las ramas para protegerse del frío.",
+      "credito": "Foto: Dave West / iNaturalist (CC0)"
+    },
+    {
+      "tipo": "conservacion",
+      "foto": "fotos/foto16.jpeg",
+      "encuadre": "50% center",
+      "estado": "VU",
+      "etiqueta": "Estado de conservación",
+      "texto": "La tala de los bosques, los pesticidas, la pérdida del algodoncillo que comen sus orugas y el cambio climático la ponen en riesgo.",
+      "credito": "Foto: Sue Stutzman / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "cierre",
+      "foto": "fotos/foto28.jpeg",
+      "encuadre": "0% center",
+      "etiqueta": "Por qué conservarla",
+      "texto": "Al visitar flores durante su viaje, ayuda a polinizar plantas de todo el continente.",
+      "cta": [
+        "Guarda este post",
+        "Compártelo con alguien que ame la naturaleza",
+        "Síguenos: una especie nueva cada día"
+      ],
+      "credito": "Foto: Peeter Poldre / iNaturalist (CC BY-NC)"
+    }
+  ]
+}

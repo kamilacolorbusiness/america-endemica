@@ -1,0 +1,66 @@
+{
+  "especie": "Iguana rinoceronte",
+  "pais": "República Dominicana/La Hispaniola",
+  "idiomas": [
+    "es"
+  ],
+  "handle": "@americaendemica",
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "fotos/foto07.jpg",
+      "encuadre": "50% center",
+      "etiqueta": "República Dominicana/La Hispaniola",
+      "titulo": "La iguana que tiene",
+      "titulo2": "cuernos de rinoceronte",
+      "cientifico": "Especie endémica · Iguana rinoceronte · Cyclura cornuta",
+      "credito": "Foto: Zsombor Károlyi / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "texto",
+      "foto": "fotos/foto05.jpeg",
+      "encuadre": "30% center",
+      "etiqueta": "Dato curioso",
+      "texto": "Tiene unas protuberancias en el hocico que parecen el cuerno de un rinoceronte. En los machos son más grandes.",
+      "credito": "Foto: Henry Abreu Dominguez / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "mapa",
+      "mapa": "mapa.svg",
+      "etiqueta": "Dónde vive",
+      "titulo": "Única en el mundo",
+      "texto": "Solo vive en República Dominicana/La Hispaniola y algunas islas cercanas, como Isla Cabritos y Beata.",
+      "credito": "Ubicación según registros de GBIF.org"
+    },
+    {
+      "tipo": "texto",
+      "foto": "fotos/foto08.jpeg",
+      "encuadre": "90% center",
+      "etiqueta": "Su hogar",
+      "texto": "Bosques secos de terreno rocoso y caluroso, donde pasa la noche refugiada en las grietas de la roca caliza.",
+      "credito": "Foto: madshollensen / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "conservacion",
+      "foto": "fotos/foto13.jpg",
+      "encuadre": "50% 30%",
+      "estado": "EN",
+      "etiqueta": "Estado de conservación",
+      "texto": "La pérdida de su hábitat, la caza y los animales introducidos, como perros, gatos y cerdos, la tienen en peligro.",
+      "credito": "Foto: perribrook / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "cierre",
+      "foto": "fotos/foto01.jpeg",
+      "encuadre": "85% center",
+      "etiqueta": "Por qué conservarla",
+      "texto": "Al comer frutos y esparcir sus semillas, ayuda a que el bosque seco siga creciendo.",
+      "cta": [
+        "Guarda este post",
+        "Compártelo con alguien que ame la naturaleza",
+        "Síguenos: una especie nueva cada día"
+      ],
+      "credito": "Foto: Kristof Zyskowski / iNaturalist (CC BY)"
+    }
+  ]
+}
