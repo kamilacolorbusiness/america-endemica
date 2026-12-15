@@ -38,3 +38,8 @@ Archivos:
 
 ## Automatización 2 veces al día
 Una tarea programada de Claude (scheduled task) a las 10:00 y a las 18:00 abre una sesión nueva en la nube con el repositorio del proyecto y ejecuta esta skill: publicar el siguiente post aprobado, hacer commit y, si la cola está baja, avisar. El token de Instagram se guarda como secreto del entorno para `graph.facebook.com` (token de usuario del sistema del portafolio "América Endémica", no caduca), nunca en el repositorio.
+
+## Nunca publicar duplicados (regla de la dueña, 15-dic-2026)
+- `publicar_siguiente.py` comprueba antes de publicar que el slug no esté ya `publicado` en la cola y que en los últimos 50 posts de la cuenta no haya uno con la misma primera línea del caption ni con el mismo nombre científico. Si lo hay, no publica, marca el post como `duplicado` y sale con código 2: avisar a la dueña.
+- Solo debe existir **una** tarea programada de publicación, que trabaja en la rama `main`. Antes de crear otra, revisar las existentes (list_triggers).
+- Al planificar (`planificador-contenido`), no elegir especies o combinaciones que ya estén publicadas.

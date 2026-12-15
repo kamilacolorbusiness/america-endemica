@@ -53,6 +53,37 @@ def caption_de(carpeta):
     return "\n".join(l for l in txt.splitlines() if not l.strip().startswith("<!--")).strip()
 
 
+def _norm(t):
+    import re, unicodedata
+    t = unicodedata.normalize("NFKD", t or "").encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[^a-z0-9]+", " ", t).strip()
+
+
+def _clave(caption):
+    """Primera línea del caption y primer nombre científico entre paréntesis."""
+    import re
+    primera = _norm(caption.strip().splitlines()[0] if caption.strip() else "")
+    m = re.search(r"\(([A-Z][a-z]+ [a-z]+)\)", caption or "")
+    return primera, (m.group(1).lower() if m else None)
+
+
+def duplicado(post, filas, caption):
+    """Regla de la dueña: nunca publicar carruseles duplicados.
+    Devuelve el motivo si el post ya está publicado (en la cola o en la cuenta)."""
+    for f in filas:
+        if f is not post and f["slug"] == post["slug"] and f["estado"] == "publicado":
+            return f"el slug {post['slug']} ya se publicó: {f['permalink']}"
+    primera, cient = _clave(caption)
+    publicados = ig_api.posts(50)
+    for m in publicados:
+        p1, c1 = _clave(m.get("caption", ""))
+        if primera and p1 == primera:
+            return f"ya hay un post con la misma primera línea: {m.get('permalink')}"
+        if cient and c1 == cient:
+            return f"ya hay un post de {cient}: {m.get('permalink')}"
+    return None
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--simular", action="store_true")
@@ -88,6 +119,14 @@ def main():
         slides = sorted(x for x in os.listdir(os.path.join(carpeta, "slides")) if x.endswith(".jpg"))
         urls = [url_publica(base, os.path.join(rel, "slides", s)) for s in slides]
         print("CARRUSEL", *urls, sep="\n  ")
+        motivo = duplicado(post, filas, caption)
+        if motivo:
+            print("NO SE PUBLICA (duplicado):", motivo)
+            if not a.simular:
+                post["estado"], post["notas"] = "duplicado", motivo[:300]
+                guardar(filas)
+                open(LOG, "a").write(f"{ahora:%Y-%m-%d %H:%M} DUPLICADO id={post['id']} {motivo}\n")
+            sys.exit(2)
         if a.simular:
             print("\n--- caption ---\n" + caption)
             return
