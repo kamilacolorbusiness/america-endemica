@@ -9,7 +9,7 @@ Pero no es un villano: es lento, tímido y pasa mucho tiempo escondido en madrig
 En México está protegido por ley como especie amenazada (NOM-059). Muchas veces lo matan por miedo y también lo trafican. Si lo ves, admíralo de lejos y déjalo seguir su camino 💚
 
 ¿Sabías que en México había un lagarto venenoso? 👇
-Guárdalo y compártelo con alguien que ame la naturaleza 💚
+Guárdalo y compártelo con alguien que ame la naturaleza
 
 @conabiomx @profepa_mx
 
