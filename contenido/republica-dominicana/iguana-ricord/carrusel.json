@@ -1,0 +1,67 @@
+{
+  "especie": "Iguana de Ricord",
+  "pais": "República Dominicana/La Hispaniola",
+  "idiomas": [
+    "es"
+  ],
+  "handle": "@americaendemica",
+  "no_comercial": true,
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "fotos/foto02.jpg",
+      "encuadre": "75% center",
+      "etiqueta": "República Dominicana/La Hispaniola",
+      "titulo": "La iguana de ojos rojos",
+      "titulo2": "que casi desaparece",
+      "cientifico": "Especie endémica · Iguana de Ricord · Cyclura ricordii",
+      "credito": "Foto: Pedro Genaro Rodriguez / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "texto",
+      "foto": "fotos/foto03.jpg",
+      "encuadre": "45% center",
+      "etiqueta": "Dato curioso",
+      "texto": "Comparte su hogar con otra iguana gigante y endémica: la iguana rinoceronte. Pocos lugares del mundo tienen dos iguanas así juntas.",
+      "credito": "Foto: sirhikesalot / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "mapa",
+      "mapa": "mapa.svg",
+      "etiqueta": "Dónde vive",
+      "titulo": "Única en el mundo",
+      "texto": "Solo vive en el suroeste de República Dominicana/La Hispaniola: alrededor del Lago Enriquillo, en la Isla Cabritos y en Pedernales.",
+      "credito": "Ubicación según registros de GBIF.org"
+    },
+    {
+      "tipo": "texto",
+      "foto": "fotos/foto12.jpeg",
+      "encuadre": "center 70%",
+      "etiqueta": "Su hogar",
+      "texto": "Bosques secos con cactus y suelos de roca caliza. Las hembras ponen sus huevos en zonas arenosas llamadas «fondos».",
+      "credito": "Foto: Cathy Pasterczyk / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "conservacion",
+      "foto": "fotos/foto08.jpg",
+      "encuadre": "center 60%",
+      "estado": "CR",
+      "etiqueta": "Estado de conservación",
+      "texto": "La agricultura, el ganado, el carbón vegetal, la caza y el robo de huevos la tienen en peligro crítico de extinción.",
+      "credito": "Foto: Alfred Delmonte / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "cierre",
+      "foto": "fotos/foto04.jpg",
+      "encuadre": "15% center",
+      "etiqueta": "Por qué conservarla",
+      "texto": "Es una de las iguanas más amenazadas del mundo. Proteger el bosque seco del suroeste es su única oportunidad.",
+      "cta": [
+        "Guarda este post",
+        "Compártelo con alguien que ame la naturaleza",
+        "Síguenos: una especie nueva cada día"
+      ],
+      "credito": "Foto: Wayne / iNaturalist (CC BY-NC)"
+    }
+  ]
+}
