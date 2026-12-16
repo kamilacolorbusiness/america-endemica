@@ -1,3 +1,5 @@
 2026-12-12 10:00 OK id=1 conejo-zacatuche https://www.instagram.com/p/Dg2yqE9jXW8/
 2026-12-12 18:00 OK id=2 mamiferos-endemicos-latinoamerica https://www.instagram.com/p/Dg3pmycDHnH/
 2026-12-15 10:00 OK id=3 ajolote https://www.instagram.com/p/Dg-hEZmjPYl/
+2026-12-15 18:07 ERROR id=4 {"message": "Application request limit reached", "code": 4, "type": "OAuthException", "error_subcode": 2207051, "is_transient": false, "error_user_msg": "Restringimos ciertas actividades para proteger a nuestra comunidad. Avísanos si crees que cometimos un error.", "error_user_title": "Se bloqueó la acción", "fbtrace_id": "ASrrphjFfE9Qn3c0caVjmjq"}
+2026-12-15 18:08 OK id=4 cigua-palmera https://www.instagram.com/p/Dg_Yvdnn3tC/ (verificado en la cuenta tras el error 2207051)

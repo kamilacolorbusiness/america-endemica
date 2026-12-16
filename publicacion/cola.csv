@@ -2,7 +2,7 @@ id,fecha_hora,pais,slug,formato,estado,permalink,notas
 1,2026-12-12 10:00,mexico,conejo-zacatuche,carrusel,publicado,https://www.instagram.com/p/Dg2yqE9jXW8/,post de prueba; fotos CC BY-NC; aprobado por la dueña 12-dic-2026
 2,2026-12-12 18:00,regional,mamiferos-endemicos-latinoamerica,carrusel,publicado,https://www.instagram.com/p/Dg8HxdvjVSV/,combinación C004; aprobado por la dueña 11-dic-2026 (portada mosaico)
 3,2026-12-15 10:00,mexico,ajolote,carrusel,publicado,https://www.instagram.com/p/Dg-hEZmjPYl/,fotos CC BY-NC
-4,2026-12-15 18:00,republica-dominicana,cigua-palmera,carrusel,aprobado,,fotos CC BY-NC
+4,2026-12-15 18:00,republica-dominicana,cigua-palmera,carrusel,publicado,https://www.instagram.com/p/Dg_Yvdnn3tC/,"fotos CC BY-NC; la API devolvió ""acción bloqueada"" (2207051) pero el post sí se publicó"
 5,2026-12-16 10:00,republica-dominicana,iguana-rinoceronte,carrusel,aprobado,,fotos CC BY-NC
 6,2026-12-16 18:00,mexico,mariposa-monarca,carrusel,aprobado,,fotos CC BY-NC
 7,2026-12-17 10:00,republica-dominicana,cotorra-hispaniola,carrusel,borrador,,fotos CC BY-NC
