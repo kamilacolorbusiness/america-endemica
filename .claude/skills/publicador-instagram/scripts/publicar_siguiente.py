@@ -133,6 +133,19 @@ def main():
         try:
             res = ig_api.publicar_carrusel(urls, caption)
         except ig_api.IGError as e:
+            # A veces la API da error pero el post sí se publica: comprobarlo antes de marcar error
+            # (y nunca reintentar a ciegas, para no duplicar).
+            import time
+            time.sleep(20)
+            primera, _ = _clave(caption)
+            hecho = next((m for m in ig_api.posts(5) if _clave(m.get("caption", ""))[0] == primera), None)
+            if hecho:
+                post["estado"], post["permalink"] = "publicado", hecho.get("permalink", "")
+                post["notas"] = (post.get("notas", "") + f"; la API dio error ({str(e)[:80]}) pero se publicó").strip("; ")
+                guardar(filas)
+                open(LOG, "a").write(f"{ahora:%Y-%m-%d %H:%M} OK id={post['id']} {post['slug']} {post['permalink']} (tras error de la API)\n")
+                print("Publicado (pese al error de la API):", post["permalink"])
+                return
             post["estado"], post["notas"] = "error", str(e)[:300]
             guardar(filas)
             open(LOG, "a").write(f"{ahora:%Y-%m-%d %H:%M} ERROR id={post['id']} {e}\n")
