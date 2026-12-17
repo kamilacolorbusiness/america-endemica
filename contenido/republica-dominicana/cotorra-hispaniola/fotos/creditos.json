@@ -1,21 +1,6 @@
 [
   {
     "fuente": "iNaturalist",
-    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/52555355/original.jpg",
-    "ancho": 1365,
-    "alto": 2048,
-    "autor": "Franklin Howley-Dumit Serulle",
-    "licencia": "CC BY-NC",
-    "enlace": "https://www.inaturalist.org/photos/52555355",
-    "favoritos": 30,
-    "destacada": true,
-    "apta_fondo": true,
-    "archivo": "contenido/republica-dominicana/cotorra-hispaniola/fotos/foto01.jpg",
-    "credito": "Foto: Franklin Howley-Dumit Serulle / iNaturalist (CC BY-NC)",
-    "no_comercial": true
-  },
-  {
-    "fuente": "iNaturalist",
     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/57727676/original.jpeg",
     "ancho": 1902,
     "alto": 1471,
@@ -451,17 +436,18 @@
   },
   {
     "fuente": "iNaturalist",
-    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/52555355/original.jpg",
-    "ancho": 1365,
-    "alto": 2048,
-    "autor": "Franklin Howley-Dumit Serulle",
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/249599183/original.png",
+    "ancho": 1800,
+    "alto": 1200,
+    "autor": "Pedro Genaro Rodriguez",
     "licencia": "CC BY-NC",
-    "enlace": "https://www.inaturalist.org/photos/52555355",
-    "favoritos": 30,
-    "destacada": true,
-    "apta_fondo": true,
-    "archivo": "contenido/republica-dominicana/cotorra-hispaniola/fotos/foto01.jpg",
-    "credito": "Foto: Franklin Howley-Dumit Serulle / iNaturalist (CC BY-NC)",
-    "no_comercial": true
+    "enlace": "https://www.inaturalist.org/observations/145314462",
+    "favoritos": 1,
+    "lugar": "Dominican Republic",
+    "apta_fondo": false,
+    "archivo": "contenido/republica-dominicana/cotorra-hispaniola/fotos/foto53.jpg",
+    "credito": "Foto: Pedro Genaro Rodriguez / iNaturalist (CC BY-NC)",
+    "no_comercial": true,
+    "nota": "lienzo ampliado arriba y abajo con el propio fondo difuminado (sin ampliar el ave)"
   }
 ]

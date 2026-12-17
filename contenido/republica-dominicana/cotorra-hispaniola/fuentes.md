@@ -10,6 +10,6 @@
 - Su hogar (slide 4): Brayan Morillo, CC BY-NC, República Dominicana — https://www.inaturalist.org/observations/337252550 (foto de más calidad, fondo desenfocado).
 
 ## Fotos (15-dic-2026)
-- Portada (cambiada el 17-dic a pedido de la dueña): Franklin Howley-Dumit Serulle · Dato curioso y cierre: Pedro Genaro Rodriguez · Su hogar: Brayan Morillo · Conservación: Tatiana Svidskaia; todas vía iNaturalist (CC BY-NC).
+- Portada (elegida por la dueña el 17-dic; lienzo ampliado arriba y abajo con su propio fondo difuminado, sin ampliar el ave): Pedro Genaro Rodriguez, https://www.inaturalist.org/observations/145314462 · Dato curioso y cierre: Pedro Genaro Rodriguez · Su hogar: Brayan Morillo · Conservación: Tatiana Svidskaia; todas vía iNaturalist (CC BY-NC).
 - Mapa rehecho solo con República Dominicana (599 registros de GBIF).
 Post con fotos CC BY-NC: cambiar antes de cualquier uso comercial.

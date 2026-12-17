@@ -9,13 +9,13 @@
   "slides": [
     {
       "tipo": "portada",
-      "foto": "fotos/foto01.jpg",
-      "encuadre": "50% 30%",
+      "foto": "fotos/foto53.jpg",
+      "encuadre": "50% 50%",
       "etiqueta": "República Dominicana/La Hispaniola",
       "titulo": "Su mayor amenaza",
       "titulo2": "es terminar en una jaula",
       "cientifico": "Especie endémica · Cotorra de La Hispaniola · Amazona ventralis",
-      "credito": "Foto: Franklin Howley-Dumit Serulle / iNaturalist (CC BY-NC)"
+      "credito": "Foto: Pedro Genaro Rodriguez / iNaturalist (CC BY-NC)"
     },
     {
       "tipo": "texto",
