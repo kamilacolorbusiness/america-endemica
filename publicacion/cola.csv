@@ -4,7 +4,7 @@ id,fecha_hora,pais,slug,formato,estado,permalink,notas
 3,2026-12-15 10:00,mexico,ajolote,carrusel,publicado,https://www.instagram.com/p/Dg-hEZmjPYl/,fotos CC BY-NC
 4,2026-12-15 18:00,republica-dominicana,cigua-palmera,carrusel,publicado,https://www.instagram.com/p/Dg_Yvdnn3tC/,"fotos CC BY-NC; la API devolvió ""acción bloqueada"" (2207051) pero el post sí se publicó"
 5,2026-12-16 10:00,republica-dominicana,iguana-rinoceronte,carrusel,publicado,https://www.instagram.com/p/DhBHT4klN6i/,"fotos CC BY-NC; la API dio error ({""message"": ""Application request limit reached"", ""code"": 4, ""type"": ""OAuthExcept) pero se publicó"
-6,2026-12-16 18:00,mexico,mariposa-monarca,carrusel,aprobado,,fotos CC BY-NC
+6,2026-12-16 18:00,mexico,mariposa-monarca,carrusel,publicado,https://www.instagram.com/p/DhB8-M9nqCE/,"fotos CC BY-NC; la API dio error ({""message"": ""Application request limit reached"", ""code"": 4, ""type"": ""OAuthExcept) pero se publicó"
 7,2026-12-17 10:00,republica-dominicana,cotorra-hispaniola,carrusel,borrador,,fotos CC BY-NC
 8,2026-12-17 18:00,mexico,lagarto-enchaquirado,carrusel,borrador,,fotos CC BY-NC
 9,2026-12-18 10:00,republica-dominicana,iguana-ricord,carrusel,borrador,,fotos CC BY-NC
