@@ -43,3 +43,6 @@ Una tarea programada de Claude (scheduled task) a las 10:00 y a las 18:00 abre u
 - `publicar_siguiente.py` comprueba antes de publicar que el slug no esté ya `publicado` en la cola y que en los últimos 50 posts de la cuenta no haya uno con la misma primera línea del caption ni con el mismo nombre científico. Si lo hay, no publica, marca el post como `duplicado` y sale con código 2: avisar a la dueña.
 - Solo debe existir **una** tarea programada de publicación, que trabaja en la rama `main`. Antes de crear otra, revisar las existentes (list_triggers).
 - Al planificar (`planificador-contenido`), no elegir especies o combinaciones que ya estén publicadas.
+
+## Recordatorio antes de cada publicación (regla de la dueña, 17-dic-2026)
+- Una tarea programada avisa a la dueña ~1 hora antes de las 10:00 y de las 18:00 (MT) con la vista previa y el caption del post de esa franja si sigue en `borrador`, más la lista de los demás pendientes.
