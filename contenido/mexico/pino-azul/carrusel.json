@@ -1,0 +1,66 @@
+{
+  "especie": "Pino azul",
+  "pais": "México",
+  "idiomas": [
+    "es"
+  ],
+  "handle": "@americaendemica",
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "fotos/foto06.jpeg",
+      "encuadre": "50% center",
+      "etiqueta": "México",
+      "titulo": "El pino azul",
+      "titulo2": "de los piñones gigantes",
+      "cientifico": "Especie endémica · Pino azul · Pinus maximartinezii",
+      "credito": "Foto: Jeff Bisbee / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "texto",
+      "foto": "fotos/foto14.jpeg",
+      "encuadre": "50% center",
+      "etiqueta": "Dato curioso",
+      "texto": "Sus piñas son enormes y pesadas, y sus piñones están entre los más grandes de todos los pinos del mundo.",
+      "credito": "Foto: Dante S. Figueroa / iNaturalist (CC BY-SA)"
+    },
+    {
+      "tipo": "mapa",
+      "mapa": "mapa.svg",
+      "etiqueta": "Dónde vive",
+      "titulo": "Único en el mundo",
+      "texto": "Solo vive en México: en la Sierra de Morones, en Zacatecas, y en una pequeña zona de Durango.",
+      "credito": "Ubicación según registros de GBIF.org"
+    },
+    {
+      "tipo": "texto",
+      "foto": "fotos/foto02.jpeg",
+      "encuadre": "50% center",
+      "etiqueta": "Su hogar",
+      "texto": "Laderas secas y pedregosas de la sierra, donde crece junto a encinos. Su follaje tiene un tono verde azulado.",
+      "credito": "Foto: M. Socorro González Elizondo / iNaturalist (CC BY-SA)"
+    },
+    {
+      "tipo": "conservacion",
+      "foto": "fotos/foto05.jpeg",
+      "encuadre": "50% center",
+      "estado": "EN",
+      "etiqueta": "Estado de conservación",
+      "texto": "Los incendios, el ganado y la recolección de sus piñones hacen que nazcan pocos árboles nuevos.",
+      "credito": "Foto: Jeff Bisbee / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "cierre",
+      "foto": "fotos/foto13.jpeg",
+      "encuadre": "40% center",
+      "etiqueta": "Por qué conservarlo",
+      "texto": "Es un árbol único en el mundo: si desaparece de estas sierras, desaparece del planeta.",
+      "cta": [
+        "Guarda este post",
+        "Compártelo con alguien que ame la naturaleza",
+        "Síguenos: una especie nueva cada día"
+      ],
+      "credito": "Foto: Dante S. Figueroa / iNaturalist (CC BY-SA)"
+    }
+  ]
+}
