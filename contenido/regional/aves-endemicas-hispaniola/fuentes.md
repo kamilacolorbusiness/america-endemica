@@ -8,3 +8,7 @@ Estados UICN de las 5 especies confirmados vía GBIF (iucnRedListCategory): carp
 - Gavilán de La Hispaniola (Buteo ridgwayi): En Peligro Crítico; mínimo 427 individuos (2019); mayoría en Los Haitises; población en recuperación por The Peregrine Fund: BirdLife https://datazone.birdlife.org/species/factsheet/ridgways-hawk-buteo-ridgwayi/text · Bird Conservation International https://cambridge.org/core/journals/bird-conservation-international/article/breeding-ecology-and-predictors-of-nest-success-in-the-critically-endangered-ridgways-hawk-buteo-ridgwayi/5E163F880833473345CC399C730711AF
 - Zumbador esmeralda (Riccordia swainsonii, antes Chlorostilbon swainsonii): endémico de La Hispaniola; los otros colibríes de la isla (zumbador grande, zumbadorcito) no son endémicos: BirdLife / Birds of the World.
 - Mapa: no se usa (slides por especie).
+
+## Corrección (19-dic-2026)
+- El barrancolí es Todus subulatus (no Priotelus roseigaster, que es el papagayo/trogón). Endémico de La Hispaniola, LC; anida en túneles que excava en barrancos de tierra: BirdLife DataZone (Broad-billed Tody), Birds of the World.
+- Fotos barrancolí: Aitor / iNaturalist (CC BY) en su slide; Franklin Howley-Dumit Serulle / iNaturalist (CC BY-NC) en la portada.

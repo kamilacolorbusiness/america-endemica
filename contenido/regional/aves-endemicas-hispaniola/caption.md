@@ -1,10 +1,10 @@
-¿Cuántas de estas aves has visto? Todas solo viven en República Dominicana/La Hispaniola 🐦🌴
+¿Cuál de estas aves has visto? Todas son únicas de República Dominicana/La Hispaniola 🐦🌴
 
 🪶 Carpintero de La Hispaniola: anida en colonias; en un solo árbol se han contado hasta 26 huecos hechos por el grupo.
-❤️ Barrancolí: pecho rojo y espalda verde brillante. Anida en huecos de árboles, muchas veces los que dejan los carpinteros.
+💚 Barrancolí: pequeño, verde brillante y con la garganta roja. Hace su nido cavando un túnel en los barrancos de tierra: de ahí su nombre.
 🦎 Pájaro bobo: caza lagartijas e insectos grandes saltando entre las ramas, sin prisa.
 🦅 Gavilán de La Hispaniola: una de las rapaces más amenazadas del mundo. Quedan unos pocos cientos, sobre todo en Los Haitises, y gracias a la conservación empieza a recuperarse.
-💚 Zumbador esmeralda: el único colibrí que solo existe en la isla.
+✨ Zumbador esmeralda: el único colibrí que solo existe en la isla.
 
 Si desaparecen de aquí, desaparecen del planeta. Cuidar sus bosques es cuidarlas a todas 💚
 
