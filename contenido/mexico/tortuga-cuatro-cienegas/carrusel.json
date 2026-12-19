@@ -1,0 +1,66 @@
+{
+  "especie": "Tortuga de Cuatro Ciénegas",
+  "pais": "México",
+  "idiomas": [
+    "es"
+  ],
+  "handle": "@americaendemica",
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "fotos/foto29.jpg",
+      "encuadre": "100% center",
+      "etiqueta": "México",
+      "titulo": "La única tortuga de caja",
+      "titulo2": "que vive en el agua",
+      "cientifico": "Especie endémica · Tortuga de Cuatro Ciénegas · Terrapene coahuila",
+      "credito": "Foto: Gerry Salmon / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "texto",
+      "foto": "fotos/foto01.jpeg",
+      "encuadre": "70% center",
+      "etiqueta": "Dato curioso",
+      "texto": "Las demás tortugas de caja viven en tierra. Ella pasa casi toda su vida en el agua, comiendo plantas acuáticas e insectos.",
+      "credito": "Foto: Jesús Lenin Lara-Galván / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "mapa",
+      "mapa": "mapa.svg",
+      "etiqueta": "Dónde vive",
+      "titulo": "Única en el mundo",
+      "texto": "Solo vive en México, en el valle de Cuatro Ciénegas, en pleno desierto de Coahuila.",
+      "credito": "Ubicación según registros de GBIF.org"
+    },
+    {
+      "tipo": "texto",
+      "foto": "fotos/foto02.jpg",
+      "encuadre": "45% center",
+      "etiqueta": "Su hogar",
+      "texto": "Pozas, ciénegas y canales de agua cristalina y poco profunda, rodeados de desierto.",
+      "credito": "Foto: crotrox / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "conservacion",
+      "foto": "fotos/foto10.jpeg",
+      "encuadre": "70% center",
+      "estado": "EN",
+      "etiqueta": "Estado de conservación",
+      "texto": "Solo vive en un valle, y la extracción de agua para la agricultura está secando las ciénegas de las que depende.",
+      "credito": "Foto: Francisco J. Muñoz Nolasco / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "cierre",
+      "foto": "fotos/foto26.jpg",
+      "encuadre": "60% center",
+      "etiqueta": "Por qué conservarla",
+      "texto": "Cuidar el agua de Cuatro Ciénegas es cuidarla a ella y a muchas otras especies que solo existen allí.",
+      "cta": [
+        "Guarda este post",
+        "Compártelo con alguien que ame la naturaleza",
+        "Síguenos: una especie nueva cada día"
+      ],
+      "credito": "Foto: Gustavo Alfredo Chávez Flores / iNaturalist (CC BY)"
+    }
+  ]
+}

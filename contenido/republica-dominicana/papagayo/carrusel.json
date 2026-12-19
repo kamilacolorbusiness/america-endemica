@@ -1,0 +1,66 @@
+{
+  "especie": "Papagayo de La Hispaniola",
+  "pais": "República Dominicana/La Hispaniola",
+  "idiomas": [
+    "es"
+  ],
+  "handle": "@americaendemica",
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "fotos/foto21.jpeg",
+      "encuadre": "40% center",
+      "etiqueta": "República Dominicana/La Hispaniola",
+      "titulo": "Rojo, verde y azul:",
+      "titulo2": "el papagayo de la isla",
+      "cientifico": "Especie endémica · Papagayo · Priotelus roseigaster",
+      "credito": "Foto: Chaffee Monell / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "texto",
+      "foto": "fotos/foto07.jpg",
+      "encuadre": "40% center",
+      "etiqueta": "Dato curioso",
+      "texto": "Aunque se llama papagayo, no es un loro: es un trogón. Anida en huecos de árboles, muchas veces los que dejan los carpinteros.",
+      "credito": "Foto: David Chernack / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "mapa",
+      "mapa": "mapa.svg",
+      "etiqueta": "Dónde vive",
+      "titulo": "Único en el mundo",
+      "texto": "Solo vive en República Dominicana/La Hispaniola, en los bosques de sus montañas.",
+      "credito": "Ubicación según registros de GBIF.org"
+    },
+    {
+      "tipo": "texto",
+      "foto": "fotos/foto09.jpg",
+      "encuadre": "40% center",
+      "etiqueta": "Su hogar",
+      "texto": "Bosques húmedos de montaña y pinares, en sierras como Bahoruco y la Cordillera Central.",
+      "credito": "Foto: John Sterling / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "conservacion",
+      "foto": "fotos/foto16.jpeg",
+      "encuadre": "45% center",
+      "estado": "LC",
+      "etiqueta": "Estado de conservación",
+      "texto": "Todavía es común, pero la tala de los bosques de montaña está reduciendo poco a poco sus poblaciones.",
+      "credito": "Foto: doug_clarke / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "cierre",
+      "foto": "fotos/foto14.jpg",
+      "encuadre": "55% center",
+      "etiqueta": "Por qué conservarlo",
+      "texto": "Come insectos y frutos, y al esparcir semillas ayuda a mantener vivos los bosques de la isla.",
+      "cta": [
+        "Guarda este post",
+        "Compártelo con alguien que ame la naturaleza",
+        "Síguenos: una especie nueva cada día"
+      ],
+      "credito": "Foto: Joshua LaPergola / iNaturalist (CC BY-NC-SA)"
+    }
+  ]
+}
