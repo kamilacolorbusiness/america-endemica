@@ -12,4 +12,4 @@ id,fecha_hora,pais,slug,formato,estado,permalink,notas
 11,2026-12-19 10:00,regional,aves-endemicas-hispaniola,carrusel,reemplazado,https://www.instagram.com/p/DhI1LEEjZoG/,"fotos CC BY-NC; la API dio error ({""message"": ""Application request limit reached"", ""code"": 4, ""type"": ""OAuthExcept) pero se publicó; barrancolí con especie equivocada: reemplazado por id 14 (la dueña borra este post)"
 12,2026-12-19 18:00,regional,aves-endemicas-mexico,carrusel,aprobado,,fotos CC BY-NC
 13,2026-12-20 18:00,mexico,pino-azul,carrusel,borrador,,fotos CC BY-NC y CC BY-SA
-14,2026-12-19 10:30,regional,aves-endemicas-hispaniola-v2,carrusel,aprobado,,corrección del id 11 pedida por la dueña (barrancolí = Todus subulatus)
+14,2026-12-19 10:30,regional,aves-endemicas-hispaniola-v2,carrusel,publicado,https://www.instagram.com/p/DhJDWlCjJ0y/,"corrección del id 11 pedida por la dueña (barrancolí = Todus subulatus); la API dio error ({""message"": ""Application request limit reached"", ""code"": 4, ""type"": ""OAuthExcept) pero se publicó"
