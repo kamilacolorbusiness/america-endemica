@@ -1,0 +1,66 @@
+{
+  "especie": "Mapache de Cozumel",
+  "pais": "México",
+  "idiomas": [
+    "es"
+  ],
+  "handle": "@americaendemica",
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "fotos/foto05.jpg",
+      "encuadre": "50% 20%",
+      "etiqueta": "México",
+      "titulo": "El mapache más pequeño",
+      "titulo2": "vive en una sola isla",
+      "cientifico": "Especie endémica · Mapache de Cozumel · Procyon pygmaeus",
+      "credito": "Foto: Steve Wagner / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "texto",
+      "foto": "fotos/foto07.jpeg",
+      "encuadre": "50% center",
+      "etiqueta": "Dato curioso",
+      "texto": "Pesa unos 3 a 4 kg: casi la mitad que los mapaches del continente. Tiene la cola dorada y come sobre todo cangrejos.",
+      "credito": "Foto: Rich Hoyer / iNaturalist (CC BY-NC-SA)"
+    },
+    {
+      "tipo": "mapa",
+      "mapa": "mapa.svg",
+      "etiqueta": "Dónde vive",
+      "titulo": "Único en el mundo",
+      "texto": "Solo vive en México, en la isla de Cozumel, frente a la costa de Quintana Roo.",
+      "credito": "Ubicación según registros de GBIF.org"
+    },
+    {
+      "tipo": "texto",
+      "foto": "fotos/foto12.jpeg",
+      "encuadre": "60% center",
+      "etiqueta": "Su hogar",
+      "texto": "Manglares, humedales y selvas de la costa de Cozumel, donde abundan los cangrejos que más le gustan.",
+      "credito": "Foto: Rich Hoyer / iNaturalist (CC BY-NC-SA)"
+    },
+    {
+      "tipo": "conservacion",
+      "foto": "fotos/foto01.jpg",
+      "encuadre": "50% center",
+      "estado": "CR",
+      "etiqueta": "Estado de conservación",
+      "texto": "Quedan muy pocos. Lo amenazan la pérdida de manglares por el desarrollo turístico, los huracanes, las carreteras y los perros y gatos.",
+      "credito": "Foto: Gak Stonn / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "cierre",
+      "foto": "fotos/foto30.jpg",
+      "encuadre": "50% center",
+      "etiqueta": "Por qué conservarlo",
+      "texto": "Si desaparece de Cozumel, desaparece del planeta. Cuidar los manglares de la isla es cuidarlo a él.",
+      "cta": [
+        "Guarda este post",
+        "Compártelo con alguien que ame la naturaleza",
+        "Síguenos: una especie nueva cada día"
+      ],
+      "credito": "Foto: carlos_cornejo / iNaturalist (CC BY-NC)"
+    }
+  ]
+}

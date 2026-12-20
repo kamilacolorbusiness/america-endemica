@@ -1,0 +1,66 @@
+{
+  "especie": "Rosa de Bayahíbe",
+  "pais": "República Dominicana/La Hispaniola",
+  "idiomas": [
+    "es"
+  ],
+  "handle": "@americaendemica",
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "fotos/foto06.jpg",
+      "encuadre": "50% 20%",
+      "etiqueta": "República Dominicana/La Hispaniola",
+      "titulo": "Parece una rosa,",
+      "titulo2": "pero es un cactus",
+      "cientifico": "Flor nacional · Especie endémica · Leuenbergeria quisqueyana",
+      "credito": "Foto: eheckscher / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "texto",
+      "foto": "fotos/foto16.jpg",
+      "encuadre": "50% center",
+      "etiqueta": "Dato curioso",
+      "texto": "Es un cactus con hojas verdaderas: verdes y carnosas. Su tronco se cubre de espinas largas, hasta 120 en cada punto.",
+      "credito": "Foto: Djibo Zanzot / iNaturalist (CC BY-SA)"
+    },
+    {
+      "tipo": "mapa",
+      "mapa": "mapa.svg",
+      "etiqueta": "Dónde vive",
+      "titulo": "Única en el mundo",
+      "texto": "Solo vive en República Dominicana, en el bosque seco de la costa sureste, cerca de Bayahíbe.",
+      "credito": "Ubicación según registros de GBIF.org"
+    },
+    {
+      "tipo": "texto",
+      "foto": "fotos/foto03.jpg",
+      "encuadre": "50% center",
+      "etiqueta": "Su hogar",
+      "texto": "El bosque seco de la costa, sobre roca caliza y arena, junto al mar Caribe.",
+      "credito": "Foto: Jeffrey H. Skevington / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "conservacion",
+      "foto": "fotos/foto29.jpeg",
+      "encuadre": "45% center",
+      "estado": "CR",
+      "etiqueta": "Estado de conservación",
+      "texto": "Se conoce una sola población silvestre. Perdió gran parte de su hábitat y durante años se cortaron plantas por sus espinas.",
+      "credito": "Foto: Henry Abreu Dominguez / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "cierre",
+      "foto": "fotos/foto24.jpg",
+      "encuadre": "50% center",
+      "etiqueta": "Por qué conservarla",
+      "texto": "Desde 2011 es la flor nacional dominicana y está protegida por ley. Proteger su bosque seco es mantenerla viva.",
+      "cta": [
+        "Guarda este post",
+        "Compártelo con alguien que ame la naturaleza",
+        "Síguenos: una especie nueva cada día"
+      ],
+      "credito": "Foto: hispaniolensis / iNaturalist (CC BY-NC)"
+    }
+  ]
+}
