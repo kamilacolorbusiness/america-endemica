@@ -1,6 +1,6 @@
 Parece una rosa, pero es un cactus 🌸🌵 Y es la flor nacional de República Dominicana
 
-La rosa de Bayahíbe (Leuenbergeria quisqueyana) es endémica de República Dominicana/La Hispaniola: solo vive en el bosque seco de la costa sureste, cerca de Bayahíbe.
+La rosa de Bayahibe (Leuenbergeria quisqueyana) es endémica de República Dominicana/La Hispaniola: solo vive en el bosque seco de la costa sureste, cerca de Bayahibe.
 
 Dato que sorprende: es uno de los pocos cactus que tienen hojas verdaderas, verdes y carnosas. Su tronco se cubre de espinas largas, y sus flores rosadas miden de 5 a 7 cm.
 

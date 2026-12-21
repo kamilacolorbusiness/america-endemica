@@ -1,5 +1,5 @@
 {
-  "especie": "Rosa de Bayahíbe",
+  "especie": "Rosa de Bayahibe",
   "pais": "República Dominicana/La Hispaniola",
   "idiomas": [
     "es"
@@ -13,7 +13,7 @@
       "etiqueta": "República Dominicana/La Hispaniola",
       "titulo": "Parece una rosa,",
       "titulo2": "pero es un cactus",
-      "cientifico": "Flor nacional · Especie endémica · Leuenbergeria quisqueyana",
+      "cientifico": "Flor nacional · Rosa de Bayahibe · Leuenbergeria quisqueyana",
       "credito": "Foto: eheckscher / iNaturalist (CC BY-NC)"
     },
     {
@@ -21,7 +21,7 @@
       "foto": "fotos/foto16.jpg",
       "encuadre": "50% center",
       "etiqueta": "Dato curioso",
-      "texto": "Es un cactus con hojas verdaderas: verdes y carnosas. Su tronco se cubre de espinas largas, hasta 120 en cada punto.",
+      "texto": "La rosa de Bayahibe es un cactus con hojas verdaderas, verdes y carnosas. Su tronco se cubre de espinas largas.",
       "credito": "Foto: Djibo Zanzot / iNaturalist (CC BY-SA)"
     },
     {
@@ -29,7 +29,7 @@
       "mapa": "mapa.svg",
       "etiqueta": "Dónde vive",
       "titulo": "Única en el mundo",
-      "texto": "Solo vive en República Dominicana, en el bosque seco de la costa sureste, cerca de Bayahíbe.",
+      "texto": "Solo vive en República Dominicana, en el bosque seco de la costa sureste, cerca de Bayahibe.",
       "credito": "Ubicación según registros de GBIF.org"
     },
     {
@@ -54,7 +54,7 @@
       "foto": "fotos/foto24.jpg",
       "encuadre": "50% center",
       "etiqueta": "Por qué conservarla",
-      "texto": "Desde 2011 es la flor nacional dominicana y está protegida por ley. Proteger su bosque seco es mantenerla viva.",
+      "texto": "Desde 2011, la rosa de Bayahibe es la flor nacional dominicana y está protegida por ley. Proteger su bosque es mantenerla viva.",
       "cta": [
         "Guarda este post",
         "Compártelo con alguien que ame la naturaleza",

@@ -1,6 +1,6 @@
-# Fuentes · Rosa de Bayahíbe (Leuenbergeria quisqueyana, antes Pereskia quisqueyana)
+# Fuentes · Rosa de Bayahibe (Leuenbergeria quisqueyana, antes Pereskia quisqueyana)
 
-- Endémica de República Dominicana, costa sureste (Bayahíbe); una sola población silvestre conocida; cactus con hojas verdaderas; hasta 120 espinas por areola en el tronco; flor rosada de 5–7 cm; bosque seco costero sobre caliza y arena; En Peligro Crítico (UICN, Gann & Griffith 2013); amenazas: pérdida de hábitat y corte de plantas por sus espinas: Wikipedia ES https://es.wikipedia.org/wiki/Leuenbergeria_quisqueyana ; Wikipedia EN https://en.wikipedia.org/wiki/Leuenbergeria_quisqueyana
+- Endémica de República Dominicana, costa sureste (Bayahibe); una sola población silvestre conocida; cactus con hojas verdaderas; hasta 120 espinas por areola en el tronco; flor rosada de 5–7 cm; bosque seco costero sobre caliza y arena; En Peligro Crítico (UICN, Gann & Griffith 2013); amenazas: pérdida de hábitat y corte de plantas por sus espinas: Wikipedia ES https://es.wikipedia.org/wiki/Leuenbergeria_quisqueyana ; Wikipedia EN https://en.wikipedia.org/wiki/Leuenbergeria_quisqueyana
 - Flor nacional por la Ley No. 146-11 (2011), que también la protege.
 - Mapa: registros con coordenadas de GBIF.org en República Dominicana (40).
 
