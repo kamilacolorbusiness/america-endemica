@@ -1,5 +1,5 @@
 {
-  "especie": "Papagayo de La Hispaniola",
+  "especie": "Trogón de La Hispaniola",
   "pais": "República Dominicana/La Hispaniola",
   "idiomas": [
     "es"
@@ -12,8 +12,8 @@
       "encuadre": "40% center",
       "etiqueta": "República Dominicana/La Hispaniola",
       "titulo": "Rojo, verde y azul:",
-      "titulo2": "el papagayo de la isla",
-      "cientifico": "Especie endémica · Papagayo · Priotelus roseigaster",
+      "titulo2": "el trogón de la isla",
+      "cientifico": "Especie endémica · Trogón de La Hispaniola · Priotelus roseigaster",
       "credito": "Foto: Chaffee Monell / iNaturalist (CC BY-NC)"
     },
     {
@@ -21,7 +21,7 @@
       "foto": "fotos/foto07.jpg",
       "encuadre": "40% center",
       "etiqueta": "Dato curioso",
-      "texto": "Aunque se llama papagayo, no es un loro: es un trogón. Anida en huecos de árboles, muchas veces los que dejan los carpinteros.",
+      "texto": "Es pariente del quetzal. Anida en huecos de árboles, muchas veces los que dejan los carpinteros.",
       "credito": "Foto: David Chernack / iNaturalist (CC BY-NC)"
     },
     {

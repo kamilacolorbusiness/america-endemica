@@ -1,6 +1,6 @@
-# Fuentes · Papagayo / trogón de La Hispaniola (Priotelus roseigaster; BirdLife: Temnotrogon roseigaster)
+# Fuentes · Trogón de La Hispaniola (Priotelus roseigaster; BirdLife: Temnotrogon roseigaster)
 
-- Endémico de La Hispaniola; nombre local en RD: papagayo (HBW/BirdLife); Preocupación Menor (LC) desde 2018, población en descenso por deforestación: BirdLife DataZone https://datazone.birdlife.org/species/factsheet/hispaniolan-trogon-temnotrogon-roseigaster/text
+- Endémico de La Hispaniola; Preocupación Menor (LC) desde 2018, población en descenso por deforestación: BirdLife DataZone https://datazone.birdlife.org/species/factsheet/hispaniolan-trogon-temnotrogon-roseigaster/text
 - Anida en cavidades de árboles (a menudo de carpinteros); bosques de montaña húmedos y pinares; come insectos y frutos: Wikipedia "Hispaniolan trogon" https://en.wikipedia.org/wiki/Hispaniolan_trogon ; Birds of the World.
 - Mapa: registros con coordenadas de GBIF.org en República Dominicana (591).
 

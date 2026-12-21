@@ -13,7 +13,7 @@ id,fecha_hora,pais,slug,formato,estado,permalink,notas
 12,2026-12-19 18:00,regional,aves-endemicas-mexico,carrusel,publicado,https://www.instagram.com/p/DhJrWLCpBcx/,"fotos CC BY-NC; la API dio error ({""message"": ""Application request limit reached"", ""code"": 4, ""type"": ""OAuthExcept) pero se publicó"
 13,2026-12-23 18:00,mexico,pino-azul,carrusel,borrador,,fotos CC BY-NC y CC BY-SA; reprogramado (no se aprobó para el 20-dic)
 14,2026-12-19 10:30,regional,aves-endemicas-hispaniola-v2,carrusel,publicado,https://www.instagram.com/p/DhJDWlCjJ0y/,"corrección del id 11 pedida por la dueña (barrancolí = Todus subulatus); la API dio error ({""message"": ""Application request limit reached"", ""code"": 4, ""type"": ""OAuthExcept) pero se publicó"
-15,2026-12-23 10:00,republica-dominicana,papagayo,carrusel,borrador,,fotos CC BY-NC; reprogramado (no se aprobó para el 21-dic)
+15,2026-12-23 10:00,republica-dominicana,trogon-hispaniola,carrusel,borrador,,fotos CC BY-NC; reprogramado (no se aprobó para el 21-dic); renombrado a trogón de La Hispaniola (pedido de la dueña)
 16,2026-12-21 18:00,mexico,tortuga-cuatro-cienegas,carrusel,borrador,,fotos CC BY-NC
 17,2026-12-22 10:00,republica-dominicana,rosa-de-bayahibe,carrusel,borrador,,fotos CC BY-NC
 18,2026-12-22 18:00,mexico,mapache-cozumel,carrusel,borrador,,fotos CC BY-NC
