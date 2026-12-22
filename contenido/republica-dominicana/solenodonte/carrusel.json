@@ -1,0 +1,66 @@
+{
+  "especie": "Solenodonte",
+  "pais": "República Dominicana/La Hispaniola",
+  "idiomas": [
+    "es"
+  ],
+  "handle": "@americaendemica",
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "fotos/foto01.jpg",
+      "credito": "Foto: Royle Safaris / iNaturalist (CC BY-NC)",
+      "encuadre": "35% center",
+      "etiqueta": "República Dominicana/La Hispaniola",
+      "titulo": "Venenoso y antiguo:",
+      "titulo2": "así es el solenodonte",
+      "cientifico": "Especie endémica · Solenodonte · Solenodon paradoxus"
+    },
+    {
+      "tipo": "texto",
+      "foto": "fotos/foto03.jpg",
+      "credito": "Foto: Amiel Hopkins / iNaturalist (CC BY-NC)",
+      "encuadre": "65% center",
+      "etiqueta": "Dato curioso",
+      "texto": "Su saliva es venenosa: baja por un canal en sus dientes de abajo. Por eso se llama solenodonte, \"diente con surco\"."
+    },
+    {
+      "tipo": "mapa",
+      "mapa": "mapa.svg",
+      "etiqueta": "Dónde vive",
+      "titulo": "Único en el mundo",
+      "texto": "Solo vive en República Dominicana/La Hispaniola, en bosques húmedos y zonas boscosas.",
+      "credito": "Ubicación según registros de GBIF.org"
+    },
+    {
+      "tipo": "texto",
+      "foto": "fotos/foto19.jpeg",
+      "credito": "Foto: Royle Safaris / iNaturalist (CC BY-NC)",
+      "encuadre": "60% center",
+      "etiqueta": "Su hogar",
+      "texto": "De noche sale de su madriguera a buscar insectos, ciempiés, lombrices y caracoles entre las hojas del bosque."
+    },
+    {
+      "tipo": "conservacion",
+      "foto": "fotos/foto02.jpg",
+      "credito": "Foto: Amiel Hopkins / iNaturalist (CC BY-NC)",
+      "encuadre": "45% center",
+      "estado": "LC",
+      "etiqueta": "Estado de conservación",
+      "texto": "Su linaje tiene unos 74 millones de años. Hoy lo amenazan la tala de los bosques y los perros, gatos y mangostas."
+    },
+    {
+      "tipo": "cierre",
+      "foto": "fotos/foto09.jpg",
+      "credito": "Foto: bretthartl / iNaturalist (CC BY-NC)",
+      "encuadre": "60% center",
+      "etiqueta": "Por qué conservarlo",
+      "texto": "Es un fósil viviente: su familia sobrevivió a la era de los dinosaurios. Cuidar los bosques de la isla es cuidarlo a él.",
+      "cta": [
+        "Guarda este post",
+        "Compártelo con alguien que ame la naturaleza",
+        "Síguenos: una especie nueva cada día"
+      ]
+    }
+  ]
+}

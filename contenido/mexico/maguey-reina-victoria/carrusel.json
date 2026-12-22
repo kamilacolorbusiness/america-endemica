@@ -1,0 +1,66 @@
+{
+  "especie": "Maguey Reina Victoria",
+  "pais": "México",
+  "idiomas": [
+    "es"
+  ],
+  "handle": "@americaendemica",
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "fotos/foto27.jpeg",
+      "credito": "Foto: iit / iNaturalist (CC BY-NC)",
+      "encuadre": "50% 30%",
+      "etiqueta": "México",
+      "titulo": "Una reina del desierto",
+      "titulo2": "que solo vive en México",
+      "cientifico": "Especie endémica · Maguey Reina Victoria · Agave victoriae-reginae"
+    },
+    {
+      "tipo": "texto",
+      "foto": "fotos/foto18.jpeg",
+      "credito": "Foto: Antonio Sarabia / iNaturalist (CC BY-NC)",
+      "encuadre": "50% center",
+      "etiqueta": "Dato curioso",
+      "texto": "Sus hojas gruesas llevan líneas blancas, como dibujadas a mano. Florece una sola vez en su vida y después muere."
+    },
+    {
+      "tipo": "mapa",
+      "mapa": "mapa.svg",
+      "etiqueta": "Dónde vive",
+      "titulo": "Único en el mundo",
+      "texto": "Solo vive en México, en el desierto chihuahuense de Coahuila, Nuevo León y Durango.",
+      "credito": "Ubicación según registros de GBIF.org"
+    },
+    {
+      "tipo": "texto",
+      "foto": "fotos/foto10.jpeg",
+      "credito": "Foto: Mixael Martinez / iNaturalist (CC BY-NC)",
+      "encuadre": "70% center",
+      "etiqueta": "Su hogar",
+      "texto": "Laderas y acantilados de roca caliza, en cerros y sierras del desierto."
+    },
+    {
+      "tipo": "conservacion",
+      "foto": "fotos/foto26.jpg",
+      "credito": "Foto: Flaviano Zubieta / iNaturalist (CC BY-NC)",
+      "encuadre": "50% center",
+      "estado": "LC",
+      "etiqueta": "Estado de conservación",
+      "texto": "Hoy su población es estable, pero se arranca de forma ilegal para venderla como planta de jardín. Su comercio está regulado por CITES."
+    },
+    {
+      "tipo": "cierre",
+      "foto": "fotos/foto29.jpg",
+      "credito": "Foto: osmaraa / iNaturalist (CC BY-NC)",
+      "encuadre": "50% center",
+      "etiqueta": "Por qué conservarlo",
+      "texto": "Lleva el nombre de la reina Victoria, pero es mexicana. Si compras uno, que sea cultivado, nunca sacado del campo.",
+      "cta": [
+        "Guarda este post",
+        "Compártelo con alguien que ame la naturaleza",
+        "Síguenos: una especie nueva cada día"
+      ]
+    }
+  ]
+}
