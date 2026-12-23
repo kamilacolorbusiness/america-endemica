@@ -1,0 +1,66 @@
+{
+  "especie": "Oyamel",
+  "pais": "México",
+  "idiomas": [
+    "es"
+  ],
+  "handle": "@americaendemica",
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "fotos/foto05.jpeg",
+      "credito": "Foto: Jeff Bisbee / iNaturalist (CC BY-NC)",
+      "encuadre": "50% center",
+      "etiqueta": "México",
+      "titulo": "El árbol de Navidad",
+      "titulo2": "de los bosques de México",
+      "cientifico": "Especie nativa · Oyamel · Abies religiosa"
+    },
+    {
+      "tipo": "texto",
+      "foto": "fotos/foto10.jpeg",
+      "credito": "Foto: Jeff Bisbee / iNaturalist (CC BY-NC)",
+      "encuadre": "50% center",
+      "etiqueta": "Dato curioso",
+      "texto": "Se llama religiosa porque sus ramas se usaban para adornar iglesias y fiestas. En México también le dicen árbol de Navidad."
+    },
+    {
+      "tipo": "mapa",
+      "mapa": "mapa.svg",
+      "etiqueta": "Dónde vive",
+      "titulo": "Bosques de montaña",
+      "texto": "Vive en las montañas del centro y sur de México y en el oeste de Guatemala, entre 2,100 y 4,100 m de altura.",
+      "credito": "Ubicación según registros de GBIF.org"
+    },
+    {
+      "tipo": "texto",
+      "foto": "fotos/foto26.jpeg",
+      "credito": "Foto: Martín Sánchez Vilchis / iNaturalist (CC BY-NC)",
+      "encuadre": "50% center",
+      "etiqueta": "Su hogar",
+      "texto": "En sus bosques de Michoacán y el Estado de México pasan el invierno millones de mariposas monarca."
+    },
+    {
+      "tipo": "conservacion",
+      "foto": "fotos/foto24.jpeg",
+      "credito": "Foto: Bodo Nuñez Oberg / iNaturalist (CC BY-NC)",
+      "encuadre": "50% center",
+      "estado": "LC",
+      "etiqueta": "Estado de conservación",
+      "texto": "Puede medir hasta 50 m. La tala y el cambio climático amenazan sus bosques: podrían reducirse mucho este siglo."
+    },
+    {
+      "tipo": "cierre",
+      "foto": "fotos/foto13.jpg",
+      "credito": "Foto: Martin Gil Gallo / iNaturalist (CC BY-NC)",
+      "encuadre": "50% center",
+      "etiqueta": "Por qué conservarlo",
+      "texto": "Cuidar los bosques de oyamel es cuidar el agua de las montañas y el refugio de invierno de la monarca.",
+      "cta": [
+        "Guarda este post",
+        "Compártelo con alguien que ame la naturaleza",
+        "Síguenos: una especie nueva cada día"
+      ]
+    }
+  ]
+}

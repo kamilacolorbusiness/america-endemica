@@ -1,0 +1,66 @@
+{
+  "especie": "Jutía de La Hispaniola",
+  "pais": "República Dominicana/La Hispaniola",
+  "idiomas": [
+    "es"
+  ],
+  "handle": "@americaendemica",
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "fotos/foto08.jpg",
+      "credito": "Foto: bretthartl / iNaturalist (CC BY-NC)",
+      "encuadre": "40% center",
+      "etiqueta": "República Dominicana/La Hispaniola",
+      "titulo": "Un roedor que vive",
+      "titulo2": "en las copas de los árboles",
+      "cientifico": "Especie endémica · Jutía de La Hispaniola · Plagiodontia aedium"
+    },
+    {
+      "tipo": "texto",
+      "foto": "fotos/foto11.jpeg",
+      "credito": "Foto: Cathy Pasterczyk / iNaturalist (CC BY-NC)",
+      "encuadre": "20% center",
+      "etiqueta": "Dato curioso",
+      "texto": "Junto con el solenodonte, es uno de los dos únicos mamíferos terrestres nativos que sobreviven en la isla."
+    },
+    {
+      "tipo": "mapa",
+      "mapa": "mapa.svg",
+      "etiqueta": "Dónde vive",
+      "titulo": "Única en el mundo",
+      "texto": "Solo vive en República Dominicana/La Hispaniola, en bosques secos y húmedos, desde la costa hasta unos 2,000 m.",
+      "credito": "Ubicación según registros de GBIF.org"
+    },
+    {
+      "tipo": "texto",
+      "foto": "fotos/foto09.jpg",
+      "credito": "Foto: gavin_miller / iNaturalist (CC BY-NC)",
+      "encuadre": "35% center",
+      "etiqueta": "Su hogar",
+      "texto": "De día se esconde en huecos de árboles o madrigueras. De noche trepa por las ramas para comer hojas, frutos y corteza."
+    },
+    {
+      "tipo": "conservacion",
+      "foto": "fotos/foto12.jpeg",
+      "credito": "Foto: Cathy Pasterczyk / iNaturalist (CC BY-NC)",
+      "encuadre": "60% center",
+      "estado": "LC",
+      "etiqueta": "Estado de conservación",
+      "texto": "Sus poblaciones bajan por la tala de los bosques, la caza y los perros, gatos y mangostas."
+    },
+    {
+      "tipo": "cierre",
+      "foto": "fotos/foto02.jpg",
+      "credito": "Foto: Amiel Hopkins / iNaturalist (CC BY-NC)",
+      "encuadre": "55% center",
+      "etiqueta": "Por qué conservarla",
+      "texto": "Es una de las últimas sobrevivientes de los mamíferos antiguos de la isla. Cuidar sus bosques es cuidarla a ella.",
+      "cta": [
+        "Guarda este post",
+        "Compártelo con alguien que ame la naturaleza",
+        "Síguenos: una especie nueva cada día"
+      ]
+    }
+  ]
+}
