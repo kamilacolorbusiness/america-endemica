@@ -3,4 +3,4 @@
 - Endémico de La Hispaniola (verde con garganta roja; nombre local barrancolí): BirdLife DataZone / Wikipedia "Broad-billed tody" https://en.wikipedia.org/wiki/Broad-billed_tody
 
 ## Foto (iNaturalist)
-- Franklin Howley-Dumit Serulle (CC BY-NC). Post con foto CC BY-NC: cambiar antes de cualquier uso comercial.
+- steve b (CC0), observación de iNaturalist 336280893 (grado de investigación, Sabana de la Mar, RD).

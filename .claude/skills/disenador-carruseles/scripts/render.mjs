@@ -59,7 +59,7 @@ const bloqueTexto = (s, cls = '') => `
   ${t(s, 'texto') ? `<p class="texto ${cls}" style="margin-top:${t(s, 'titulo') ? 28 : 0}px">${esc(t(s, 'texto'))}</p>` : ''}
   ${trP(s, 'texto')}`;
 const tituloDoc = (s) => `
-  <div class="titulo-doc ${s.invertido ? 'invertido' : ''}">
+  <div class="titulo-doc ${s.invertido ? 'invertido' : ''}"${s.titulo_px ? ` style="font-size:${s.titulo_px}px"` : ''}>
     <span class="l1">${esc(t(s, 'titulo'))}</span>
     ${t(s, 'titulo2') ? `<span class="l2">${esc(t(s, 'titulo2'))}</span>` : ''}
   </div>

@@ -8,13 +8,14 @@
   "slides": [
     {
       "tipo": "portada",
-      "foto": "fotos/foto02.jpg",
-      "encuadre": "38% center",
+      "foto": "fotos/foto10.jpg",
+      "encuadre": "45% center",
       "etiqueta": "",
       "titulo": "¡Feliz Navidad!",
       "titulo2": "",
       "cientifico": "",
-      "credito": "Foto: Franklin Howley-Dumit Serulle / iNaturalist (CC BY-NC)"
+      "credito": "Foto: steve b / iNaturalist (CC0)",
+      "titulo_px": 128
     }
   ]
 }
