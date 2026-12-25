@@ -1,0 +1,66 @@
+{
+  "especie": "Iguana negra de cola espinosa",
+  "pais": "México",
+  "idiomas": [
+    "es"
+  ],
+  "handle": "@americaendemica",
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "fotos/foto02.jpeg",
+      "encuadre": "50% 30%",
+      "etiqueta": "México",
+      "titulo": "Una iguana con espinas",
+      "titulo2": "que solo vive en México",
+      "cientifico": "Especie endémica · Iguana negra de cola espinosa · Ctenosaura pectinata",
+      "credito": "Foto: Eber Barraza / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "texto",
+      "foto": "fotos/foto14.jpg",
+      "encuadre": "50% center",
+      "etiqueta": "Dato curioso",
+      "texto": "Puede medir hasta 1.3 metros con la cola. De joven come sobre todo insectos; de adulta, hojas, flores y frutos.",
+      "credito": "Foto: fernando0c / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "mapa",
+      "mapa": "mapa.svg",
+      "etiqueta": "Dónde vive",
+      "titulo": "Única en el mundo",
+      "texto": "Solo vive en México, en las tierras bajas del Pacífico, de Sonora y Sinaloa hasta Chiapas, y en la cuenca del río Balsas.",
+      "credito": "Ubicación según registros de GBIF.org"
+    },
+    {
+      "tipo": "texto",
+      "foto": "fotos/foto01.jpeg",
+      "encuadre": "50% center",
+      "etiqueta": "Su hogar",
+      "texto": "Selvas secas y zonas rocosas con muchas grietas, donde toma el sol y se esconde rápido si siente peligro.",
+      "credito": "Foto: jfpinonr / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "conservacion",
+      "foto": "fotos/foto27.jpeg",
+      "encuadre": "60% center",
+      "estado": "LC",
+      "etiqueta": "Estado de conservación",
+      "texto": "Preocupación menor según la UICN, pero en México está Amenazada (NOM-059). La caza ilegal y la pérdida de su hábitat la ponen en riesgo.",
+      "credito": "Foto: Forest_13 / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "cierre",
+      "foto": "fotos/foto25.jpeg",
+      "encuadre": "50% center",
+      "etiqueta": "Por qué conservarla",
+      "texto": "Si desaparece de México, desaparece del planeta. Cuidar las selvas secas, y no cazarla ni comprarla como mascota, es protegerla.",
+      "cta": [
+        "Guarda este post",
+        "Compártelo con alguien que ame la naturaleza",
+        "Síguenos: una especie nueva cada día"
+      ],
+      "credito": "Foto: Juan Rafael Rodríguez Razgado / iNaturalist (CC BY)"
+    }
+  ]
+}
