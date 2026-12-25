@@ -131,7 +131,7 @@ def main():
             print("\n--- caption ---\n" + caption)
             return
         try:
-            res = ig_api.publicar_carrusel(urls, caption)
+            res = ig_api.publicar_imagen(urls[0], caption) if len(urls) == 1 else ig_api.publicar_carrusel(urls, caption)
         except ig_api.IGError as e:
             # A veces la API da error pero el post sí se publica: comprobarlo antes de marcar error
             # (y nunca reintentar a ciegas, para no duplicar).

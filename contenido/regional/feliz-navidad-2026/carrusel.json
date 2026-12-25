@@ -1,0 +1,20 @@
+{
+  "especie": "Barrancolí",
+  "pais": "República Dominicana/La Hispaniola",
+  "idiomas": [
+    "es"
+  ],
+  "handle": "@americaendemica",
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "fotos/foto02.jpg",
+      "encuadre": "38% center",
+      "etiqueta": "República Dominicana/La Hispaniola",
+      "titulo": "¡Feliz Navidad!",
+      "titulo2": "",
+      "cientifico": "Barrancolí · Todus subulatus · especie endémica",
+      "credito": "Foto: Franklin Howley-Dumit Serulle / iNaturalist (CC BY-NC)"
+    }
+  ]
+}
