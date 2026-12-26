@@ -1,0 +1,66 @@
+{
+  "especie": "Víbora de cascabel de Santa Catalina",
+  "pais": "México",
+  "idiomas": [
+    "es"
+  ],
+  "handle": "@americaendemica",
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "fotos/foto18.jpg",
+      "encuadre": "40% center",
+      "etiqueta": "México",
+      "titulo": "Una serpiente de cascabel",
+      "titulo2": "sin cascabel",
+      "cientifico": "Especie endémica · Víbora de cascabel de Santa Catalina · Crotalus catalinensis",
+      "credito": "Foto: RAPTOR ECOSYSTEM / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "texto",
+      "foto": "fotos/foto16.jpg",
+      "encuadre": "35% center",
+      "etiqueta": "Dato curioso",
+      "texto": "En cada muda pierde el segmento de la cola que forma el cascabel, así que nunca puede sonar. En su isla no hay grandes depredadores ni animales de pezuña a los que advertir.",
+      "credito": "Foto: Jorge Velez-Juarbe / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "mapa",
+      "mapa": "mapa.svg",
+      "etiqueta": "Dónde vive",
+      "titulo": "Única en el mundo",
+      "texto": "Solo vive en México, en la isla Santa Catalina, en el golfo de California (Baja California Sur).",
+      "credito": "Ubicación según registros de GBIF.org"
+    },
+    {
+      "tipo": "texto",
+      "foto": "fotos/foto19.jpg",
+      "encuadre": "45% center",
+      "etiqueta": "Su hogar",
+      "texto": "Rocas y matorral de su pequeña isla, donde a veces trepa a los arbustos. Es nocturna, mide hasta 73 cm y come sobre todo un ratón que también es endémico de la isla.",
+      "credito": "Foto: RAPTOR ECOSYSTEM / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "conservacion",
+      "foto": "fotos/foto01.jpg",
+      "encuadre": "45% center",
+      "estado": "CR",
+      "etiqueta": "Estado de conservación",
+      "texto": "En peligro crítico según la UICN. Su mundo es una sola isla pequeña, y la amenazan la colecta ilegal y que la maten por miedo.",
+      "credito": "Foto: Ginni Callahan / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "cierre",
+      "foto": "fotos/foto23.jpeg",
+      "encuadre": "50% center",
+      "etiqueta": "Por qué conservarla",
+      "texto": "No hay otra serpiente igual en el planeta. Si desaparece de Santa Catalina, desaparece para siempre.",
+      "cta": [
+        "Guarda este post",
+        "Compártelo con alguien que ame la naturaleza",
+        "Síguenos: una especie nueva cada día"
+      ],
+      "credito": "Foto: Jesus Gordolomi Butterball RC / iNaturalist (CC BY-NC)"
+    }
+  ]
+}

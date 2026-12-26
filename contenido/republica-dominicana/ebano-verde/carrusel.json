@@ -1,0 +1,66 @@
+{
+  "especie": "Ébano verde",
+  "pais": "República Dominicana/La Hispaniola",
+  "idiomas": [
+    "es"
+  ],
+  "handle": "@americaendemica",
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "fotos/foto29.jpeg",
+      "encuadre": "50% 45%",
+      "etiqueta": "República Dominicana/La Hispaniola",
+      "titulo": "Una magnolia",
+      "titulo2": "que solo crece en RD",
+      "cientifico": "Especie endémica · Ébano verde · Magnolia pallescens",
+      "credito": "Foto: paolasoto / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "texto",
+      "foto": "fotos/foto20.jpg",
+      "encuadre": "50% 55%",
+      "etiqueta": "Dato curioso",
+      "texto": "Su madera es dura, fina y de color oliva, muy apreciada en ebanistería. Por eso la talaron tanto que hoy está en peligro.",
+      "credito": "Foto: Susan Fawcett / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "mapa",
+      "mapa": "mapa.svg",
+      "etiqueta": "Dónde vive",
+      "titulo": "Única en el mundo",
+      "texto": "Solo crece en República Dominicana, en los bosques húmedos de la Cordillera Central, entre Jarabacoa y Constanza.",
+      "credito": "Ubicación según registros de GBIF.org"
+    },
+    {
+      "tipo": "texto",
+      "foto": "fotos/foto02.jpg",
+      "encuadre": "50% center",
+      "etiqueta": "Su hogar",
+      "texto": "Un árbol de hasta 19 metros. Da flores blancas de junio a septiembre y frutos con semillas rojas.",
+      "credito": "Foto: Alcides L. Morales-Pérez / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "conservacion",
+      "foto": "fotos/foto01.jpeg",
+      "encuadre": "50% 40%",
+      "estado": "EN",
+      "etiqueta": "Estado de conservación",
+      "texto": "En peligro según la UICN. La tala por su valiosa madera redujo mucho sus poblaciones.",
+      "credito": "Foto: Oniel Álvarez-Abreu / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "cierre",
+      "foto": "fotos/foto05.jpeg",
+      "encuadre": "50% center",
+      "etiqueta": "Por qué conservarla",
+      "texto": "Desde 1989 la Reserva Científica Ébano Verde protege sus bosques. Si desaparece de RD, desaparece del planeta.",
+      "cta": [
+        "Guarda este post",
+        "Compártelo con alguien que ame la naturaleza",
+        "Síguenos: una especie nueva cada día"
+      ],
+      "credito": "Foto: Jazmin Melo / iNaturalist (CC BY-NC)"
+    }
+  ]
+}
