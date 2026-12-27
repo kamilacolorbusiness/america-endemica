@@ -1,0 +1,66 @@
+{
+  "especie": "Lechuza cara ceniza",
+  "pais": "República Dominicana/La Hispaniola",
+  "idiomas": [
+    "es"
+  ],
+  "handle": "@americaendemica",
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "fotos/foto01.jpg",
+      "encuadre": "50% 30%",
+      "etiqueta": "República Dominicana/La Hispaniola",
+      "titulo": "La lechuza",
+      "titulo2": "de cara gris plateada",
+      "cientifico": "Especie nativa · Lechuza cara ceniza · Tyto glaucops",
+      "credito": "Foto: Pedro Genaro Rodriguez / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "texto",
+      "foto": "fotos/foto16.jpg",
+      "encuadre": "50% center",
+      "etiqueta": "Dato curioso",
+      "texto": "Su disco facial gris plateado la distingue de la lechuza común, que llegó a la isla hacia 1950. Hoy comparten más de 90 presas.",
+      "credito": "Foto: Dan Riley / iNaturalist (CC BY)"
+    },
+    {
+      "tipo": "mapa",
+      "mapa": "mapa.svg",
+      "etiqueta": "Dónde vive",
+      "titulo": "Una lechuza del Caribe",
+      "texto": "Vive en República Dominicana/La Hispaniola, desde las costas hasta unos 2,000 metros. Otras poblaciones viven en algunas islas de las Antillas Menores.",
+      "credito": "Ubicación según registros de GBIF.org"
+    },
+    {
+      "tipo": "texto",
+      "foto": "fotos/foto18.jpg",
+      "encuadre": "50% center",
+      "etiqueta": "Su hogar",
+      "texto": "Bosques, matorrales, fincas y hasta pueblos. Anida en huecos de árboles, acantilados, campanarios y casas abandonadas.",
+      "credito": "Foto: Leslie Flint / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "conservacion",
+      "foto": "fotos/foto23.jpg",
+      "encuadre": "50% center",
+      "estado": "LC",
+      "etiqueta": "Estado de conservación",
+      "texto": "Preocupación menor según la UICN: su población se considera estable. Cazadora nocturna de ratones, murciélagos, aves, ranas y lagartos.",
+      "credito": "Foto: Kevin Brix / iNaturalist (CC BY-SA)"
+    },
+    {
+      "tipo": "cierre",
+      "foto": "fotos/foto10.jpg",
+      "encuadre": "55% center",
+      "etiqueta": "Por qué conservarla",
+      "texto": "Gran parte de lo que caza son ratones y ratas. Respetar sus nidos y no perseguirla es protegerla.",
+      "cta": [
+        "Guarda este post",
+        "Compártelo con alguien que ame la naturaleza",
+        "Síguenos: una especie nueva cada día"
+      ],
+      "credito": "Foto: John Sterling / iNaturalist (CC BY-NC)"
+    }
+  ]
+}

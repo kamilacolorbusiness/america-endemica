@@ -1,0 +1,66 @@
+{
+  "especie": "Pata de elefante",
+  "pais": "México",
+  "idiomas": [
+    "es"
+  ],
+  "handle": "@americaendemica",
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "fotos/foto16.jpeg",
+      "encuadre": "50% 20%",
+      "etiqueta": "México",
+      "titulo": "Parece una palmera,",
+      "titulo2": "pero no lo es",
+      "cientifico": "Especie endémica · Pata de elefante · Beaucarnea recurvata",
+      "credito": "Foto: Kenia Reyes / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "texto",
+      "foto": "fotos/foto05.jpg",
+      "encuadre": "50% 70%",
+      "etiqueta": "Dato curioso",
+      "texto": "Su tronco se hincha en la base como la pata de un elefante: ahí guarda agua para los meses secos. No es palmera: es pariente de los agaves.",
+      "credito": "Foto: salejandre / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "mapa",
+      "mapa": "mapa.svg",
+      "etiqueta": "Dónde vive",
+      "titulo": "Única en el mundo",
+      "texto": "En estado silvestre solo crece en el oriente de México, sobre todo en Veracruz.",
+      "credito": "Ubicación según registros de GBIF.org"
+    },
+    {
+      "tipo": "texto",
+      "foto": "fotos/foto22.jpeg",
+      "encuadre": "50% 50%",
+      "etiqueta": "Su hogar",
+      "texto": "Selvas bajas que pierden las hojas en secas, sobre suelos rocosos y acantilados. Sus hojas largas y curvas pueden medir hasta 1.8 metros.",
+      "credito": "Foto: Tereso Hernández Morales / iNaturalist (CC BY)"
+    },
+    {
+      "tipo": "conservacion",
+      "foto": "fotos/foto12.jpeg",
+      "encuadre": "50% center",
+      "estado": "CR",
+      "etiqueta": "Estado de conservación",
+      "texto": "En peligro crítico según la UICN y Amenazada en México (NOM-059). La sacan del campo para venderla como planta de ornato y su selva se está perdiendo.",
+      "credito": "Foto: Gerobuam Hernandez / iNaturalist (CC BY-NC-SA)"
+    },
+    {
+      "tipo": "cierre",
+      "foto": "fotos/foto17.jpeg",
+      "encuadre": "50% center",
+      "etiqueta": "Por qué conservarla",
+      "texto": "Está en casas de todo el mundo, pero en la naturaleza casi desaparece. Si compras una, que sea de vivero, nunca sacada del campo.",
+      "cta": [
+        "Guarda este post",
+        "Compártelo con alguien que ame la naturaleza",
+        "Síguenos: una especie nueva cada día"
+      ],
+      "credito": "Foto: Kenia Reyes / iNaturalist (CC BY-NC)"
+    }
+  ]
+}
