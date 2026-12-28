@@ -1,0 +1,66 @@
+{
+  "especie": "Rana amarilla de La Hispaniola",
+  "pais": "República Dominicana/La Hispaniola",
+  "idiomas": [
+    "es"
+  ],
+  "handle": "@americaendemica",
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "fotos/foto02.jpg",
+      "encuadre": "50% 45%",
+      "etiqueta": "República Dominicana/La Hispaniola",
+      "titulo": "Una rana amarilla",
+      "titulo2": "con rayas de colores",
+      "cientifico": "Especie endémica · Rana amarilla de La Hispaniola · Osteopilus pulchrilineatus",
+      "credito": "Foto: Ramón Joel Espinal Acevedo / iNaturalist (CC0)"
+    },
+    {
+      "tipo": "texto",
+      "foto": "fotos/foto07.jpeg",
+      "encuadre": "50% 40%",
+      "etiqueta": "Dato curioso",
+      "texto": "Se reconoce por 3 rayas en la espalda, que pueden ser amarillas, verdes, cafés o color canela. Mide apenas unos 4 cm.",
+      "credito": "Foto: Martin Reith / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "mapa",
+      "mapa": "mapa.svg",
+      "etiqueta": "Dónde vive",
+      "titulo": "Única en el mundo",
+      "texto": "Solo vive en República Dominicana/La Hispaniola.",
+      "credito": "Ubicación según registros de GBIF.org"
+    },
+    {
+      "tipo": "texto",
+      "foto": "fotos/foto05.jpg",
+      "encuadre": "50% 40%",
+      "etiqueta": "Su hogar",
+      "texto": "Bosques húmedos, orillas de ríos, manglares y pantanos. Los machos cantan de noche en charcas que se forman tras las lluvias fuertes.",
+      "credito": "Foto: beachybryan / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "conservacion",
+      "foto": "fotos/foto03.jpeg",
+      "encuadre": "50% center",
+      "estado": "VU",
+      "etiqueta": "Estado de conservación",
+      "texto": "Vulnerable según la UICN. Sus poblaciones están fragmentadas y la amenazan la pérdida de bosques, la minería, la ganadería y la contaminación de los ríos.",
+      "credito": "Foto: Martin Reith / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "cierre",
+      "foto": "fotos/foto06.jpg",
+      "encuadre": "50% 40%",
+      "etiqueta": "Por qué conservarla",
+      "texto": "Cuidar sus bosques y mantener limpios los ríos y charcas es protegerla. Si desaparece de la isla, desaparece del planeta.",
+      "cta": [
+        "Guarda este post",
+        "Compártelo con alguien que ame la naturaleza",
+        "Síguenos: una especie nueva cada día"
+      ],
+      "credito": "Foto: beachybryan / iNaturalist (CC BY-NC)"
+    }
+  ]
+}
