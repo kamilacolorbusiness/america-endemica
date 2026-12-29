@@ -1,0 +1,65 @@
+{
+  "especie": "Dalia roja",
+  "pais": "México",
+  "idiomas": [
+    "es"
+  ],
+  "handle": "@americaendemica",
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "fotos/foto09.jpeg",
+      "encuadre": "50% 40%",
+      "etiqueta": "México",
+      "titulo": "La flor nacional",
+      "titulo2": "de México",
+      "cientifico": "Flor nacional · Dalia roja · Dahlia coccinea",
+      "credito": "Foto: Gabriel Juárez Diego / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "texto",
+      "foto": "fotos/foto11.jpg",
+      "encuadre": "50% 50%",
+      "etiqueta": "Dato curioso",
+      "texto": "Los mexicas la llamaban cocoxóchitl: \"flor de tallo hueco\". Comían sus raíces tuberosas, y esta especie es una de las abuelas de las dalias de jardín de todo el mundo.",
+      "credito": "Foto: Rubén Mánuel-Briseño / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "mapa",
+      "mapa": "mapa.svg",
+      "etiqueta": "Dónde vive",
+      "titulo": "Una flor mexicana",
+      "texto": "Crece silvestre en casi todo México, de Chihuahua y Tamaulipas hacia el sur, y llega hasta Guatemala.",
+      "credito": "Ubicación según registros de GBIF.org"
+    },
+    {
+      "tipo": "texto",
+      "foto": "fotos/foto06.jpg",
+      "encuadre": "50% 40%",
+      "etiqueta": "Su hogar",
+      "texto": "Claros de bosques de pino y encino, selvas secas, pastizales y orillas de cultivos, de 500 a más de 3,000 metros. Sus flores pueden ser rojas, naranjas o amarillas.",
+      "credito": "Foto: Elizabeth Torres Bahena / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "texto",
+      "foto": "fotos/foto13.jpg",
+      "encuadre": "50% 45%",
+      "etiqueta": "Un símbolo nacional",
+      "texto": "Desde 1963 la dalia es símbolo de la floricultura nacional por decreto presidencial. Estado de conservación: la UICN aún no ha evaluado a la dalia roja.",
+      "credito": "Foto: Amalia Estrada / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "cierre",
+      "foto": "fotos/foto10.jpeg",
+      "encuadre": "50% 45%",
+      "etiqueta": "Por qué conservarla",
+      "texto": "Las dalias silvestres guardan la diversidad que dio origen a todas las de jardín. Cuidar los bosques de México es cuidarlas.",
+      "cta": [
+        "Guarda este post",
+        "Compártelo con alguien que ame la naturaleza",
+        "Síguenos: una especie nueva cada día"
+      ],
+      "credito": "Foto: Gabriel Juárez Diego / iNaturalist (CC BY-NC)"
+    }
+  ]
+}

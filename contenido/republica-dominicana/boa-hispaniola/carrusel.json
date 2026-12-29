@@ -1,0 +1,66 @@
+{
+  "especie": "Boa de La Hispaniola",
+  "pais": "República Dominicana/La Hispaniola",
+  "idiomas": [
+    "es"
+  ],
+  "handle": "@americaendemica",
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "fotos/foto03.jpeg",
+      "encuadre": "45% 35%",
+      "etiqueta": "República Dominicana/La Hispaniola",
+      "titulo": "La boa que trepa",
+      "titulo2": "los árboles de la isla",
+      "cientifico": "Especie endémica · Boa de La Hispaniola · Chilabothrus striatus",
+      "credito": "Foto: spfaller / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "texto",
+      "foto": "fotos/foto20.jpg",
+      "encuadre": "50% 30%",
+      "etiqueta": "Dato curioso",
+      "texto": "No pone huevos: las crías nacen vivas. De pequeña caza lagartijas, y cuando crece pasa a comer aves y roedores.",
+      "credito": "Foto: Ramón Joel Espinal Acevedo / iNaturalist (CC0)"
+    },
+    {
+      "tipo": "mapa",
+      "mapa": "mapa.svg",
+      "etiqueta": "Dónde vive",
+      "titulo": "Única en el mundo",
+      "texto": "Solo vive en República Dominicana/La Hispaniola y sus islas cercanas, como Saona, desde la costa hasta unos 1,200 metros.",
+      "credito": "Ubicación según registros de GBIF.org"
+    },
+    {
+      "tipo": "texto",
+      "foto": "fotos/foto14.jpg",
+      "encuadre": "50% 45%",
+      "etiqueta": "Su hogar",
+      "texto": "Pinares, bosques secos, pantanos, matorrales y hasta cafetales y cacaotales. Pasa parte de su vida en los árboles.",
+      "credito": "Foto: irvintorres / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "conservacion",
+      "foto": "fotos/foto12.jpg",
+      "encuadre": "50% 40%",
+      "estado": "LC",
+      "etiqueta": "Estado de conservación",
+      "texto": "Preocupación menor según la UICN: su población es estable. Aun así, se capturan ejemplares silvestres para el comercio de mascotas.",
+      "credito": "Foto: Quentin Paynter / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "cierre",
+      "foto": "fotos/foto21.jpg",
+      "encuadre": "50% 30%",
+      "etiqueta": "Por qué conservarla",
+      "texto": "Es parte de la fauna que solo existe en esta isla. Si la ves, déjala tranquila, y nunca compres boas sacadas del monte.",
+      "cta": [
+        "Guarda este post",
+        "Compártelo con alguien que ame la naturaleza",
+        "Síguenos: una especie nueva cada día"
+      ],
+      "credito": "Foto: Ramón Joel Espinal Acevedo / iNaturalist (CC0)"
+    }
+  ]
+}
