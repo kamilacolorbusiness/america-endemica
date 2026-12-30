@@ -1,0 +1,65 @@
+{
+  "especie": "Biznaga de dulce",
+  "pais": "México",
+  "idiomas": [
+    "es"
+  ],
+  "handle": "@americaendemica",
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "fotos/foto07.jpg",
+      "encuadre": "50% 30%",
+      "etiqueta": "México",
+      "titulo": "El cactus barril",
+      "titulo2": "más grande del mundo",
+      "cientifico": "Especie endémica · Biznaga de dulce · Echinocactus platyacanthus",
+      "credito": "Foto: Andrés Aguirre Z. / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "texto",
+      "foto": "fotos/foto06.jpg",
+      "encuadre": "50% 50%",
+      "etiqueta": "Dato curioso",
+      "texto": "Su corona está cubierta de una lana amarillenta. De ahí brotan sus flores amarillas, que solo dan las plantas grandes y maduras.",
+      "credito": "Foto: Dumois / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "mapa",
+      "mapa": "mapa.svg",
+      "etiqueta": "Dónde vive",
+      "titulo": "Única en el mundo",
+      "texto": "Solo vive en México: en zonas áridas del centro y noreste del país, como Puebla, Hidalgo, Querétaro, San Luis Potosí, Coahuila y Nuevo León."
+    },
+    {
+      "tipo": "texto",
+      "foto": "fotos/foto16.jpg",
+      "encuadre": "50% 45%",
+      "etiqueta": "Su hogar",
+      "texto": "Matorrales secos y desiertos sobre suelos calizos, de 1,100 a 2,400 metros. Crece muy lento: puede alcanzar 2.5 metros de altura y vivir más de cien años.",
+      "credito": "Foto: John Sullivan / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "conservacion",
+      "foto": "fotos/foto04.jpeg",
+      "encuadre": "50% 50%",
+      "estado": "NT",
+      "etiqueta": "Estado de conservación",
+      "texto": "Casi amenazada según la UICN. Su pulpa se usa para hacer acitrón, el dulce de la rosca de reyes, y la recolección ilegal la pone en riesgo.",
+      "credito": "Foto: Leticia Soriano Flores / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "cierre",
+      "foto": "fotos/foto13.jpeg",
+      "encuadre": "50% 40%",
+      "etiqueta": "Por qué conservarla",
+      "texto": "Una biznaga grande tarda décadas en crecer. Disfruta la rosca sin acitrón de biznaga silvestre: deja que sigan en el desierto.",
+      "cta": [
+        "Guarda este post",
+        "Compártelo con alguien que ame la naturaleza",
+        "Síguenos: una especie nueva cada día"
+      ],
+      "credito": "Foto: Kevin S. Torres Paz / iNaturalist (CC BY-NC)"
+    }
+  ]
+}

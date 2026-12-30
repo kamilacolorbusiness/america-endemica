@@ -1,0 +1,65 @@
+{
+  "especie": "Pino criollo",
+  "pais": "República Dominicana/La Hispaniola",
+  "idiomas": [
+    "es"
+  ],
+  "handle": "@americaendemica",
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "fotos/foto08.jpg",
+      "encuadre": "50% 50%",
+      "etiqueta": "República Dominicana/La Hispaniola",
+      "titulo": "El pino que cubre",
+      "titulo2": "las montañas de la isla",
+      "cientifico": "Especie endémica · Pino criollo · Pinus occidentalis",
+      "credito": "Foto: Zac Peterson / iNaturalist (CC BY)"
+    },
+    {
+      "tipo": "texto",
+      "foto": "fotos/foto13.jpg",
+      "encuadre": "50% 55%",
+      "etiqueta": "Dato curioso",
+      "texto": "Es el único pino nativo de la isla. Sus piñas son casi el único alimento del pico cruzado de La Hispaniola, un ave que también solo vive aquí.",
+      "credito": "Foto: Ramón A. Ramírez-Ortiz / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "mapa",
+      "mapa": "mapa.svg",
+      "etiqueta": "Dónde vive",
+      "titulo": "Única en el mundo",
+      "texto": "Solo crece en República Dominicana/La Hispaniola: forma pinares en la Cordillera Central, la Sierra de Neiba y la Sierra de Bahoruco."
+    },
+    {
+      "tipo": "texto",
+      "foto": "fotos/foto09.jpg",
+      "encuadre": "50% 50%",
+      "etiqueta": "Su hogar",
+      "texto": "Montañas de suelos pobres y ácidos, hasta más de 3,000 metros, cerca del Pico Duarte. Puede medir 30 metros, y sus agujas crecen en grupos de 3 a 5.",
+      "credito": "Foto: Herbario Erik Leonard Ekman / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "conservacion",
+      "foto": "fotos/foto18.jpg",
+      "encuadre": "50% 40%",
+      "estado": "EN",
+      "etiqueta": "Estado de conservación",
+      "texto": "En peligro según la UICN. La tala redujo sus bosques a una pequeña parte de lo que fueron. De su resina sale la cuaba, y el famoso jabón de cuaba.",
+      "credito": "Foto: Zac Peterson / iNaturalist (CC BY)"
+    },
+    {
+      "tipo": "cierre",
+      "foto": "fotos/foto11.jpg",
+      "encuadre": "50% 40%",
+      "etiqueta": "Por qué conservarlo",
+      "texto": "Sus pinares protegen el agua y la fauna de las montañas. Visita los parques nacionales, como el Armando Bermúdez, y cuida el bosque del fuego.",
+      "cta": [
+        "Guarda este post",
+        "Compártelo con alguien que ame la naturaleza",
+        "Síguenos: una especie nueva cada día"
+      ],
+      "credito": "Foto: thaish / iNaturalist (CC BY-NC)"
+    }
+  ]
+}
