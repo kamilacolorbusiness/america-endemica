@@ -1,0 +1,37 @@
+{
+  "especie": "Colorín sietecolores",
+  "pais": "México",
+  "idiomas": [
+    "es"
+  ],
+  "handle": "@americaendemica",
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "fotos/foto10.jpeg",
+      "encuadre": "50% 35%",
+      "etiqueta": "",
+      "titulo": "¡Feliz Año Nuevo!",
+      "titulo2": "",
+      "cientifico": "",
+      "credito": "Foto: Octavio Lemuel Cruz Santiago / iNaturalist (CC BY-NC)",
+      "titulo_px": 118,
+      "fuegos": [
+        {
+          "x": 800,
+          "y": 250,
+          "r": 175,
+          "color": "#F2C94C",
+          "rayos": 24
+        },
+        {
+          "x": 800,
+          "y": 250,
+          "r": 105,
+          "color": "#FF7A59",
+          "rayos": 16
+        }
+      ]
+    }
+  ]
+}

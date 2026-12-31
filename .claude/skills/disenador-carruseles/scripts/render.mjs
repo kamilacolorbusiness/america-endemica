@@ -65,9 +65,26 @@ const tituloDoc = (s) => `
   </div>
   ${tr(s, 'titulo') ? `<p class="traduccion">${esc(tr(s, 'titulo'))} ${esc(tr(s, 'titulo2') || '')}</p>` : ''}`;
 
+// Fuegos artificiales decorativos (opcional): s.fuegos = [{x, y, r, color}] en px de la slide (1080x1350)
+const fuegos = (s) => {
+  if (!Array.isArray(s.fuegos) || !s.fuegos.length) return '';
+  const g = s.fuegos.map(({ x, y, r = 120, color = '#F2C94C', rayos = 18 }) => {
+    let out = '';
+    for (let i = 0; i < rayos; i++) {
+      const a = (i / rayos) * Math.PI * 2;
+      const x1 = x + Math.cos(a) * r * 0.28, y1 = y + Math.sin(a) * r * 0.28;
+      const x2 = x + Math.cos(a) * r, y2 = y + Math.sin(a) * r;
+      out += `<line x1="${x1.toFixed(1)}" y1="${y1.toFixed(1)}" x2="${x2.toFixed(1)}" y2="${y2.toFixed(1)}" stroke="${color}" stroke-width="${(r / 40).toFixed(1)}" stroke-linecap="round"/>`;
+      out += `<circle cx="${(x + Math.cos(a) * r * 1.12).toFixed(1)}" cy="${(y + Math.sin(a) * r * 1.12).toFixed(1)}" r="${(r / 28).toFixed(1)}" fill="${color}"/>`;
+    }
+    return `<g opacity="0.95" style="filter:drop-shadow(0 0 ${Math.round(r / 8)}px ${color})">${out}<circle cx="${x}" cy="${y}" r="${(r / 16).toFixed(1)}" fill="#FFF8E1"/></g>`;
+  }).join('');
+  return `<svg style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:2" viewBox="0 0 1080 1350">${g}</svg>`;
+};
+
 const PLANTILLAS = {
   // Una especie: foto a sangre + título en 2 líneas (blanco + amarillo)
-  portada: (s) => `${fondo(s)}
+  portada: (s) => `${fondo(s)}${fuegos(s)}
     <div class="contenido portada-centro">
       ${t(s, 'etiqueta') ? `<div class="etiqueta">${esc(t(s, 'etiqueta'))}</div>` : ''}
       ${tituloDoc(s)}
