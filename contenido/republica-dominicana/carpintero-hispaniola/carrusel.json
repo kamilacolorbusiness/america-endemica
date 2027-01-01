@@ -1,0 +1,73 @@
+{
+  "especie": "Carpintero de La Hispaniola",
+  "pais": "República Dominicana/La Hispaniola",
+  "idiomas": [
+    "es"
+  ],
+  "handle": "@americaendemica",
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "fotos/foto06.jpg",
+      "encuadre": "50% 30%",
+      "etiqueta": "República Dominicana/La Hispaniola",
+      "titulo": "El carpintero",
+      "titulo2": "que vive en colonias",
+      "cientifico": "Especie endémica · Melanerpes striatus",
+      "credito": "Foto: Aitor / iNaturalist (CC BY)"
+    },
+    {
+      "tipo": "texto",
+      "foto": "fotos/foto21.jpg",
+      "encuadre": "50% 40%",
+      "etiqueta": "Dato curioso",
+      "texto": "A diferencia de casi todos los carpinteros, es muy social: hasta 26 parejas pueden anidar en un solo árbol.",
+      "credito": "Foto: bob15noble / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "mapa",
+      "mapa": "mapa.svg",
+      "etiqueta": "Dónde vive",
+      "titulo": "Único en el mundo",
+      "texto": "Solo vive en República Dominicana/La Hispaniola, de los manglares a los pinares, y también en parques de las ciudades."
+    },
+    {
+      "tipo": "texto",
+      "foto": "fotos/foto09.jpg",
+      "encuadre": "50% 35%",
+      "etiqueta": "Su hogar",
+      "texto": "Bosques húmedos y secos, pinares, manglares, palmares, cultivos y parques. Come insectos, arañas, lagartijas, frutas y semillas.",
+      "credito": "Foto: Frank Hartmann / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "texto",
+      "foto": "fotos/foto03.jpg",
+      "encuadre": "50% 50%",
+      "etiqueta": "Un gran arquitecto",
+      "texto": "Macho y hembra excavan el nido juntos. El macho tiene la corona roja; la hembra, negra. Sus huecos viejos son el hogar de cotorras, periquitos y trogones.",
+      "credito": "Foto: Fredy Ruiz / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "conservacion",
+      "foto": "fotos/foto07.jpg",
+      "encuadre": "50% 45%",
+      "estado": "LC",
+      "etiqueta": "Estado de conservación",
+      "texto": "Preocupación menor según la UICN. Por ahora no está amenazado y se adapta bien, hasta a los jardines y parques.",
+      "credito": "Foto: Mariette / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "cierre",
+      "foto": "fotos/foto11.jpg",
+      "encuadre": "50% 30%",
+      "etiqueta": "Por qué conservarlo",
+      "texto": "Sin sus huecos, muchas aves endémicas no tendrían dónde anidar. Deja en pie los árboles y palmas viejos: son sus casas.",
+      "cta": [
+        "Guarda este post",
+        "Compártelo con alguien que ame la naturaleza",
+        "Síguenos: una especie nueva cada día"
+      ],
+      "credito": "Foto: Omar Monzon Carmona / iNaturalist (CC BY-NC)"
+    }
+  ]
+}
