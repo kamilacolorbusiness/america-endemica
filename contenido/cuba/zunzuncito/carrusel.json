@@ -1,0 +1,73 @@
+{
+  "especie": "Zunzuncito",
+  "pais": "Cuba",
+  "idiomas": [
+    "es"
+  ],
+  "handle": "@americaendemica",
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "fotos/foto16.jpeg",
+      "encuadre": "50% 35%",
+      "etiqueta": "Cuba",
+      "titulo": "El ave más pequeña",
+      "titulo2": "del mundo",
+      "cientifico": "Especie endémica · Zunzuncito · Mellisuga helenae",
+      "credito": "Foto: David M. Gascoigne / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "texto",
+      "foto": "fotos/foto09.jpg",
+      "encuadre": "50% 30%",
+      "etiqueta": "Dato curioso",
+      "texto": "Mide apenas 5 o 6 centímetros y pesa unos 2 gramos: menos que una moneda. El macho es aún más pequeño que la hembra.",
+      "credito": "Foto: rthunen / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "mapa",
+      "mapa": "mapa.svg",
+      "etiqueta": "Dónde vive",
+      "titulo": "Único en el mundo",
+      "texto": "Solo vive en Cuba, incluida la Isla de la Juventud. Es más común en la Ciénaga de Zapata."
+    },
+    {
+      "tipo": "texto",
+      "foto": "fotos/foto13.jpg",
+      "encuadre": "50% 35%",
+      "etiqueta": "Su hogar",
+      "texto": "Bosques, humedales, matorrales costeros y pinares, desde la costa hasta unos 1,800 metros de altura.",
+      "credito": "Foto: buffbiologist / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "texto",
+      "foto": "fotos/foto15.jpeg",
+      "encuadre": "50% 30%",
+      "etiqueta": "Un nido diminuto",
+      "texto": "Su nido mide unos 2.5 centímetros, y cada uno de sus dos huevos es del tamaño de un grano de café.",
+      "credito": "Foto: David M. Gascoigne / iNaturalist (CC BY-NC)"
+    },
+    {
+      "tipo": "conservacion",
+      "foto": "fotos/foto10.jpg",
+      "encuadre": "50% 35%",
+      "estado": "NT",
+      "etiqueta": "Estado de conservación",
+      "texto": "Casi amenazado según la UICN. Sus poblaciones bajan por la pérdida y transformación de los bosques donde se alimenta.",
+      "credito": "Foto: avocat / iNaturalist (CC BY)"
+    },
+    {
+      "tipo": "cierre",
+      "foto": "fotos/foto02.jpg",
+      "encuadre": "50% 40%",
+      "etiqueta": "Por qué conservarlo",
+      "texto": "Es una joya que solo existe en Cuba. Cuidar sus bosques y humedales es cuidar al ave más pequeña del planeta.",
+      "cta": [
+        "Guarda este post",
+        "Compártelo con alguien que ame la naturaleza",
+        "Síguenos: una especie nueva cada día"
+      ],
+      "credito": "Foto: egorbirder / iNaturalist (CC BY)"
+    }
+  ]
+}
