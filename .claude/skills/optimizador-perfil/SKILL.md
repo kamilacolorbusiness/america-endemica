@@ -23,7 +23,7 @@ Estructura:
 1. **Gancho** (1 línea, ≤ 125 caracteres, es lo que se ve sin "más"): pregunta o dato sorprendente + 1 emoji del animal.
 2. 2–4 párrafos cortos: dato curioso → dónde vive → amenaza → por qué conservarla. Lenguaje claro, que un niño de 10 años entienda y un adulto disfrute.
 3. **Pregunta para comentar** ("¿Lo conocías?", "¿Qué otra especie de tu país quieres ver?").
-4. CTA: "Guárdalo y compártelo con alguien que ame la naturaleza 💚".
+4. **Una sola CTA, concreta y distinta en cada post**: "Envíaselo a alguien de Bayahibe 💚". No repetir "Guárdalo y compártelo con alguien que ame la naturaleza" (ver `investigacion/playbook-formatos.md`).
 5. Bilingüe según el país (ver tabla de idiomas en `disenador-carruseles`): bloque en español, línea separadora `—`, bloque 🇺🇸/EN o 🇧🇷/PT.
 6. **Sin créditos de fotos en el caption** (decisión de la dueña): el autor y la licencia de cada foto van solo en la slide donde aparece la foto (y en `fuentes.md`).
 7. **Fuentes**: `📚 Fuentes: UICN, CONANP` (cortas).

@@ -33,14 +33,14 @@ En slides bilingües el segundo idioma aparece debajo, más pequeño (lo hace la
 2. **Mapa** (fondo crema; cada país relleno con los **colores de su bandera**; **pin amarillo** en el punto central de los registros de la especie)
    `python3 .claude/skills/disenador-carruseles/scripts/mapa.py <ISO2[,ISO2…]> contenido/<post>/mapa.svg --especie "<nombre científico>" --solo-pais`
    Varias especies: repetir `--especie` (cada pin lleva su número, que coincide con la `leyenda` de la slide). Endémicas de La Hispaniola: `DO,HT`. Revisar que el pin quede en tierra y en el lugar correcto; si no, usar `--encuadre` o revisar los registros. Banderas definidas en `BANDERAS` dentro de `mapa.py` (añadir las de países nuevos).
-3. **Textos**: escribir `carrusel.json` (formato abajo). Reglas:
+3. **Textos**: partir de `guion.md` (agente `guionista-ganchos`) y escribir `carrusel.json` (formato abajo). Reglas:
    - Gancho de portada ≤ 8 palabras, que provoque curiosidad.
    - Máx. ~25 palabras por slide de texto. Frases cortas, tono cercano y educativo, sin tecnicismos (o explicados).
    - Cifras y afirmaciones solo si están verificadas (con fuente en `fuentes.md`).
    - Categoría correcta en la etiqueta de portada: "Especie endémica", "Especie nativa" o "Especie emblemática" (+ "flor/ave/árbol nacional" si aplica).
 4. **Render**: `node .claude/skills/disenador-carruseles/scripts/render.mjs contenido/<post>` → `slides/01.jpg…`. Vista previa: `python3 herramientas/vista_previa.py contenido/<post>` y **revisarla visualmente** (abrir con Read): texto legible sobre la foto, nada tapado, sin cortes raros. Ajustar `encuadre` (p. ej. `"30% center"`) o `posicion` (`"arriba"`, `"centro"`) y volver a renderizar.
 5. **Caption**: escribir `caption.md` con la skill `optimizador-perfil` (o siguiendo su guía): gancho, 2–4 párrafos cortos, pregunta para comentarios, fuentes y hashtags. **Nunca poner los créditos de las fotos en el caption**: van solo en cada slide.
-6. Dejar `fuentes.md` (fuentes de cada dato) y añadir el post a `publicacion/cola.csv` con estado `borrador` (ver skill `publicador-instagram`).
+6. Dejar `fuentes.md` (fuentes de cada dato), pasar la revisión del agente `editor-calidad` (veredicto LISTO) y añadir el post a `publicacion/cola.csv` con estado `borrador` (ver skill `publicador-instagram`).
 
 ## Formatos
 - **Una especie** (`ficha`): estructura estándar de 6 slides (abajo). Carpeta `contenido/<pais>/<slug>/`.

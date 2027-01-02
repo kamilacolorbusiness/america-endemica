@@ -24,6 +24,7 @@ Cada publicación muestra: la especie, el país, su ecosistema, un dato curioso 
 - Original en Google Drive: "Final_Especies_Endemicas_Mexico_RD (2).xlsx". **Nunca sobrescribir el original**; los resultados de verificación van a `datos/especies_verificadas.xlsx`.
 
 ## Flujo de trabajo (skills en `.claude/skills/`)
+0. `equipo-contenido` → dirige el ciclo semanal (medir → decidir → planificar → producir → difundir) y coordina las demás skills y los agentes de `.claude/agents/`: `analista-crecimiento`, `guionista-ganchos`, `editor-calidad` y `difusion-comunidad`. Métricas con `python3 herramientas/metricas.py` → `metricas/`
 1. `investigador-formatos` → investiga formatos que funcionan en Instagram → `investigacion/playbook-formatos.md`
 2. `verificador-datos` → comprueba endemismo, nombre científico, dato curioso y estado UICN → `datos/especies_verificadas.xlsx`
 3. `planificador-contenido` → catálogo de especies + combinaciones (especie, grupo, país, región) + calendario → `datos/catalogo.csv`, `contenido/plan/`
