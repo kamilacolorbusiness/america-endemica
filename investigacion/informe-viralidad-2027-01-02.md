@@ -27,8 +27,18 @@ Cuidado con los compartidos: la relación es clara, pero no prueba la causa. Pue
 | Denuncias ambientales | x68 | [Mongabay: deforestación](https://www.instagram.com/p/DhA5Sllz0co/) | No: no encaja con un público de familias y niños |
 | Jurados, voluntariados, famosos | x12 a x63 | [Pronatura: jurado](https://www.instagram.com/p/DeAG_AVIAHw/) | No, salvo la idea de **colaborar** con artistas |
 
+## Cómo son las portadas virales
+Miradas una a una las 12 portadas de carrusel más virales (máximo 2 por cuenta). Son pocas: sirven como ideas para probar, no como reglas.
+- **Una broma o una provocación, no una descripción.** Humboldt pone una cucaracha en una mano con "Si vamos a influenciarte en algo… que sea en dejar de creer que hay animales feos" y un pequeño "Feo tu ex". Fauna & Flora pone una araña enorme con "No te preocupes, aracnofóbico: no hay arañas en este post* (*sí las hay)". Son las dos más virales de las que podemos imitar.
+- **Un solo animal, grande y nítido, con fondo limpio.** El texto ocupa el hueco libre de la foto y no siempre va abajo.
+- **Una sola idea.** El título manda y apenas hay texto secundario.
+- **El texto juega con la foto** (WWF México sigue la curva de la cola de un jaguar).
+- **7 de las 12 no son imitables:** denuncias, convocatorias, jurados o noticias propias.
+
+**Las nuestras** (revisadas 3: mapache, rana amarilla, rosa de Bayahibe): foto, legibilidad y título están a la altura. Dos diferencias: el título **describe** ("Una rana amarilla con rayas de colores") en vez de sorprender, y lleva debajo una línea con categoría, nombre común y científico que compite con él. El mejor modelo propio es "Parece una rosa, pero es un cactus".
+
 ## Qué no funciona o no está claro
-- **Más de 10 slides:** x0,81. De 2 a 9 no hay diferencia. Nuestros carruseles de 6–7 están bien.
+- **10 slides o más:** x0,81. De 2 a 9 no hay diferencia. Nuestros carruseles de 6–7 están bien.
 - **Navidad y fiestas:** x0,4–0,5. No dedicarles más posts.
 - **Preguntas en la primera línea:** sin efecto (x0,96). No abrir siempre con "¿Sabías que…?".
 - **Hashtags y largo del caption:** diferencias mínimas. 3–5 hashtags está bien.
@@ -42,7 +52,7 @@ Lo que dicen las fuentes externas: el director de Instagram señaló en enero de
 2. **Conseguir los primeros 100 seguidores a mano** (dueña, esta semana). Invitar a familia, amigos y grupos de WhatsApp de naturaleza, docentes y familias de México y República Dominicana. Con 16 seguidores, cada post empieza casi sin público.
 3. **Proponer 2 colaboraciones por semana** (borradores: `community-manager`; envía la dueña). Un post en colaboración aparece a los seguidores de ambas cuentas. Empezar por cuentas medianas: @birdscaribbean (10 mil), @grupojaragua (19 mil), @pronaturamexico (21 mil), y fotógrafos cuyas fotos ya acreditamos. *Funciona si* se publica al menos 1 colaboración en enero.
 4. **Cerrar cada carrusel pidiendo un envío concreto** (`disenador-carruseles`): "Envíaselo a alguien de República Dominicana", en vez de "guarda y comparte". *Funciona si* más de la mitad de los posts tiene algún compartido.
-5. **Cambiar los ganchos** (`disenador-carruseles`): país + "único" + sorpresa o humor. 6 posts con gancho nuevo frente a 6 con el actual.
+5. **Cambiar los ganchos** (`disenador-carruseles`): país + "único" + sorpresa o humor. Probar portadas con una broma o contradicción y solo la categoría bajo el título; los nombres común y científico pasan a la slide 2. 6 posts con gancho nuevo frente a 6 con el actual.
 6. **Una serie semanal "Los incomprendidos de América"** (`planificador-contenido`): arañas, murciélagos, serpientes y mofetas contados con cariño.
 7. **Comentar en 5–10 posts al día** de las cuentas de `investigacion/cuentas.csv`, a mano y aportando un dato (dueña).
 
@@ -60,6 +70,3 @@ Especies del catálogo aún no publicadas. **Datos sin verificar todavía:** pas
 
 ## Decisiones para la dueña
 - **¿Probar 4 reels en enero?** La regla actual es solo carruseles. A favor: nuestro único reel llegó a 522 personas frente a 7, y el estudio externo da más alcance a los reels en cuentas pequeñas. En contra: es un solo caso, no trajo seguidores, y en las cuentas analizadas los reels no generan más interacción. Mientras no lo decidas, seguimos solo con carruseles.
-
-## Pendiente
-- Análisis visual de las portadas virales: no se hizo para reservar cupo de la API a la publicación de las 10:00.
