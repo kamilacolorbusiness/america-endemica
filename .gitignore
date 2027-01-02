@@ -3,3 +3,6 @@ __pycache__/
 .slide*.html
 *.png.tmp
 .env
+
+# Métricas privadas de la cuenta (el repositorio es público); se vuelven a bajar con la API
+investigacion/datos/propias_*.csv

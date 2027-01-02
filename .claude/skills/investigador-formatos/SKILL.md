@@ -11,7 +11,7 @@ Objetivo: producir y mantener `investigacion/playbook-formatos.md`, un documento
 Instagram no deja ver perfiles ni métricas sin iniciar sesión y prohíbe el scraping automatizado. Por eso la investigación combina:
 1. **Búsqueda web** (WebSearch / web-fetch): artículos, estudios de engagement, rankings de cuentas de naturaleza, páginas públicas de las cuentas, notas de prensa, blogs de marketing de contenidos sobre carruseles.
 2. **Material que aporta la dueña de la cuenta**: capturas de pantalla o enlaces de publicaciones en `marca/referencias/`. Leer cada imagen con la herramienta Read y analizarla.
-3. **Métricas de nuestra propia cuenta** (cuando ya publiquemos): `python3 herramientas/ig_api.py posts 30` e `insights <media_id>` para ver qué formatos funcionan con nuestro público. (Las métricas de cuentas ajenas no están disponibles con la conexión que usamos; se estiman con lo que se ve públicamente.)
+3. **Métricas de nuestra propia cuenta** (cuando ya publiquemos): `python3 herramientas/ig_api.py posts 30` e `insights <media_id>` para ver qué formatos funcionan con nuestro público. Para cuentas ajenas, la skill `analista-viralidad` obtiene con la API oficial likes, comentarios, formato, nº de slides y vistas de reels: usar sus datos (`investigacion/datos/`) y su último informe.
 
 Nunca inventar cifras de seguidores o likes. Si un dato no se pudo comprobar, escribir "sin verificar".
 
